@@ -1,0 +1,44 @@
+{
+  "jurisdiction": "MN",
+  "filing_type": "DBA_TRADE_NAME",
+  "scenarios": [
+    {
+      "key": "mn-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "Publication fee",
+          "amount": 230
+        }
+      ],
+      "total_state_fee": 380,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": true,
+      "notes": "Assumed name with separate required publication"
+    },
+    {
+      "key": "mn-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "Publication fee",
+          "amount": 230
+        }
+      ],
+      "total_state_fee": 380,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": true,
+      "notes": "Assumed name with separate required publication"
+    }
+  ]
+}

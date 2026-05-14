@@ -1,0 +1,109 @@
+{
+  "jurisdiction": "ID",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "id-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "additional_fees": [
+        {
+          "description": "credit_card_processing",
+          "amount": 4
+        }
+      ],
+      "total_state_fee": 104,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard online filing of the Foreign Registration Statement for foreign corporations, LLCs, or other entities."
+    },
+    {
+      "key": "id-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "additional_fees": [
+        {
+          "description": "manual_processing_fee",
+          "amount": 20
+        }
+      ],
+      "total_state_fee": 120,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper-mail filing of Foreign Registration Statement; includes $20 manual processing fee."
+    },
+    {
+      "key": "id-corporation-foreign-standard-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 100,
+      "additional_fees": [
+        {
+          "description": "manual_processing_fee",
+          "amount": 20
+        }
+      ],
+      "total_state_fee": 120,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person submission of the Foreign Registration Statement."
+    },
+    {
+      "key": "id-corporation-foreign-next_day-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "additional_fees": [
+        {
+          "description": "manual_processing_fee",
+          "amount": 20
+        },
+        {
+          "description": "expedite_next_day",
+          "amount": 40
+        }
+      ],
+      "total_state_fee": 160,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper-mail filing with next-day expedited processing."
+    },
+    {
+      "key": "id-corporation-foreign-same_day-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "additional_fees": [
+        {
+          "description": "manual_processing_fee",
+          "amount": 20
+        },
+        {
+          "description": "expedite_same_day",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 220,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper-mail filing with same-day expedited processing."
+    }
+  ]
+}

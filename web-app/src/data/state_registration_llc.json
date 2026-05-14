@@ -1,0 +1,2680 @@
+
+{
+    "state_registration_fees": [
+      {
+        "state": "Alabama",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 191.0,
+            "details": "Standard filing 28 days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 291.0,
+            "details": "Expedited 7 days (Paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 236.0,
+            "details": "Standard filing 2 days (Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 184.0,
+            "details": "Standard filing 5 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 184.0,
+            "details": "Standard filing 2 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Alaska",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 250.0,
+            "details": "Standard filing 10 days(Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 250.0,
+            "details": "Standard filing Same day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 350.0,
+            "details": "Standard filing 10 days(Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 350.0,
+            "details": "Standard filing Same day (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 100.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 200.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Arizona",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 50.0,
+            "details": "Standard filing 50 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 85.0,
+            "details": "Expedited 24 days (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 85.0,
+            "details": "Expedited 1 day  (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 150.0,
+            "details": "Standard filing 20 days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 185.0,
+            "details": "Expedited filing 8 days (Paper and online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 150.0,
+            "details": "Standard filing 15 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": false,
+          "type": "not_applicable",
+          "scenarios": []
+        },
+        "foreign_annual_report": {
+          "required": false,
+          "type": "not_applicable",
+          "scenarios": []
+        }
+      },
+      {
+        "state": "Arkansas",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 45.0,
+            "details": "Standard filing 7 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 50.0,
+            "details": "Standard filing 2 days(paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 270.0,
+            "details": "Standard filing 7 days (Online only)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 300.0,
+            "details": "Standard 2 days (Paper Only)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 150.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 150.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "California",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 90.0,
+            "details": "Standard 6 days(Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 440.0,
+            "details": "Expedited 1 day(Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 90.0,
+            "details": "Standard filing 20 days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 125.0,
+            "details": "Standard filing 30 days(online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 475.0,
+            "details": "Expedited 2days (Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 20.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 20.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Colorado",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 50.0,
+            "details": "Standard filing Same day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard filing Same day (Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 10.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 10.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Connecticut",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 120.0,
+            "details": "Standard filing 5 days(Paper or Fax)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 120.0,
+            "details": "Standard filing 7 days (Online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 170.0,
+            "details": "Expedited Same day( Paper or Fax) $170 Expedited filing 1day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 120.0,
+            "details": "Standard filing 5 days (Paper or Fax)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 170.0,
+            "details": "Expedited Same day( Paper or Fax) $120 Standard 3 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 80.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 80.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Delaware",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 110.0,
+            "details": "Standard filing 7 days (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 160.0,
+            "details": "Expedited 3 days (Online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 210.0,
+            "details": "Expedited 1 day (Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 200.0,
+            "details": "Standard filing 7 days (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 250.0,
+            "details": "Expedited 3 days (Online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 300.0,
+            "details": "Expedited 1 day (Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 300.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 300.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "District of Columbia",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 90.0,
+            "details": "Standard filing 15 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 149.0,
+            "details": "Expedited 3 days (online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 199.0,
+            "details": "Expedited 1 day(online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 220.0,
+            "details": "Standard filing 15 days(Online and Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 270.0,
+            "details": "Expedited 3 days (online and paper filing)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 320.0,
+            "details": "Expedited 1 day (online only)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 300.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 300.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Florida",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 125.0,
+            "details": "Standard filing 10 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 125.0,
+            "details": "Standard filing 14 days (Paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 125.0,
+            "details": "Standard filing 2 days (Fax or paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 138.75,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 138.75,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Georgia",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard filing 12 days  (online or paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 200.0,
+            "details": "Expedited 3 days  (Online only)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 225.0,
+            "details": "Standard filing 12 days (Online or paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 325.0,
+            "details": "Expedited 2 days (Online Only)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Hawaii",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 51.0,
+            "details": "Standard filing 5 days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 76.0,
+            "details": "Expedited 3 days (Paper and Online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 51.0,
+            "details": "Standard filing 10 days (Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 51.0,
+            "details": "Standard filing 5 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 76.0,
+            "details": "Expedited 3 days (Paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 53.5,
+            "details": "Standard filing 10 days (Online)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 78.5,
+            "details": "Expedited 3 days (Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 12.5,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 12.5,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Idaho",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 104.0,
+            "details": "Standard filing 15 days (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 145.0,
+            "details": "Expedited 1 day (Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 104.0,
+            "details": "Standard filing 15 days (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 145.0,
+            "details": "Expedited 1 day (Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 0.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 0.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Illinois",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 150.0,
+            "details": "Standard filing 30days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 154.0,
+            "details": "Standard filing 10 days (online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 256.0,
+            "details": "Expedited 3 days (Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 150.0,
+            "details": "Standard filing 45 days (Walk-in)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 250.0,
+            "details": "Expedited 2 days (Walk-in)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 75.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 75.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Indiana",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 98.0,
+            "details": "Standard filing Same day (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 100.0,
+            "details": "Standard filing 7 days (Paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 108.0,
+            "details": "Standard filing Same day (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 125.0,
+            "details": "Standard filing 7 days (Paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 32.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 32.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Iowa",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 50.0,
+            "details": "Standard filing 1 day (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 50.0,
+            "details": "Standard filing 21 days(paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard filing 21 days(paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 100.0,
+            "details": "Standard filing 1 ay (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 30.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 30.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Kansas",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 166.0,
+            "details": "Standard filing Same day (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 165.0,
+            "details": "Standard filing 3days (paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 185.0,
+            "details": "Standard filing 7 days(paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 185.0,
+            "details": "Standard filing 3 days ( Fax)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Kentucky",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 40.0,
+            "details": "Standard filing same day(online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 40.0,
+            "details": "Standard filing 5 days(Paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 90.0,
+            "details": "Standard filing Same day (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 90.0,
+            "details": "Standard filing 5 days(paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 15.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 15.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Louisiana",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 105.0,
+            "details": "Standard filing 2 days(online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 155.0,
+            "details": "standard 2 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 30.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 30.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Maine",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 175.0,
+            "details": "Standard filing 35 days(paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 225.0,
+            "details": "Expedited 10 days (paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 250.0,
+            "details": "Standard filing 30 days(paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 300.0,
+            "details": "Expedited 5 days (paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 85.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 150.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Maryland",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 155.0,
+            "details": "Standard filing 10 days(online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 155.0,
+            "details": "Standard filing 15 days(Paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard filing 56 days(paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 155.0,
+            "details": "Expedited 10 days(online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 300.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 300.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Massachusetts",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 520.0,
+            "details": "Standard filing 1 day(online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 525.0,
+            "details": "Standard filing 5 days (Paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 545.0,
+            "details": "Standard filing 1 day (Fax)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 520.0,
+            "details": "Standard filing 1 day(Fax)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 525.0,
+            "details": "Standard filing 5 days (paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 500.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 500.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Michigan",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 50.0,
+            "details": "Standard filing 30 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 100.0,
+            "details": "Expedited 5 days (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 50.0,
+            "details": "Standard filing 10 days (online)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 100.0,
+            "details": "Expedited Same day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 10.0,
+            "details": "Standard filing 10 Days( paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 110.0,
+            "details": "Expedited 3 days (paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 25.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 25.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Minnesota",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 135.0,
+            "details": "Standard filing 4 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 155.0,
+            "details": "Expedited 2 days (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 155.0,
+            "details": "Standard filing 2 days (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 185.0,
+            "details": "Standard filing 4 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 205.0,
+            "details": "Expedited 2 days (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 205.0,
+            "details": "Standard filing 2 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 0.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 0.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Mississippi",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 54.0,
+            "details": "Standard filing Same day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 258.0,
+            "details": "Standard filing Same day (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 0.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 250.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Missouri",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 52.0,
+            "details": "Standard filing Same day(online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 105.0,
+            "details": "Standard filing 5 days (paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 105.0,
+            "details": "Standard filing 5 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 108.0,
+            "details": "Standard filing 7 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 0.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 0.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Montana",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 35.0,
+            "details": "Standard filing 5 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 55.0,
+            "details": "Priority filing Same day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 70.0,
+            "details": "Standard filing 5 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 90.0,
+            "details": "Priority Same day (online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 170.0,
+            "details": "Expedited Same day(Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 20.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 20.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Nebraska",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 104.0,
+            "details": "Standard filing 10 days (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 113.5,
+            "details": "Standard filing 10 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 120.0,
+            "details": "Standard filing 5days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 25.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 25.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Nevada",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 425.0,
+            "details": "Standard 30 days(Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 550.0,
+            "details": "Expedited 7 days (Paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 436.0,
+            "details": "Standard 1 day (Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 425.0,
+            "details": "Standard 30 days(Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 550.0,
+            "details": "Expedited 7 days (Paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 436.0,
+            "details": "Standard 1 day (Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 350.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 350.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "New Hampshire",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard 20 days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 102.0,
+            "details": "Standard 15 days (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard 20 days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 102.0,
+            "details": "Standard 15 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 100.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 100.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "New Jersey",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 125.0,
+            "details": "Standard 10 day (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 130.0,
+            "details": "Standard 1 day (Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 125.0,
+            "details": "Standard 10 day (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 130.0,
+            "details": "Standard 1 day (Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 75.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 75.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "New Mexico",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 25.0,
+            "details": "Standard 30 days (paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard 30 days (paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 0.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 0.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "New York",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 200.0,
+            "details": "Standard 14 day (paper and fax)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 225.0,
+            "details": "Expedited 1 day (Paper and fax)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 205.0,
+            "details": "Standard 1 day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 250.0,
+            "details": "Standard 120 day (fax)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 275.0,
+            "details": "Expedited 7 day (Fax)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 250.0,
+            "details": "Standard 14 day (Paper)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 275.0,
+            "details": "Expedited 1 day (paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 9.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 9.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "North Carolina",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 127.0,
+            "details": "Standard 12 day(paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 227.0,
+            "details": "Expedited 2 day(Paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 128.0,
+            "details": "Standard 12 day (online)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 228.0,
+            "details": "Expedited 2 day(online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 250.0,
+            "details": "Standard 12 day (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 352.0,
+            "details": "Expedited 2 day (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 253.0,
+            "details": "Standard 12 day (online)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 353.0,
+            "details": "Expedited 2 day (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 203.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 203.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "North Dakota",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 135.0,
+            "details": "Standard 10 day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 135.0,
+            "details": "Standard 30 day ( Online, Paper, Fax)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Ohio",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 99.0,
+            "details": "Standard 7 day (online, Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 199.0,
+            "details": "Expedited 3 day (online, Paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 99.0,
+            "details": "Standard 7 day (online, Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 199.0,
+            "details": "Expedited 3 day (online, Paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": false,
+          "type": "not_applicable",
+          "scenarios": []
+        },
+        "foreign_annual_report": {
+          "required": false,
+          "type": "not_applicable",
+          "scenarios": []
+        }
+      },
+      {
+        "state": "Oklahoma",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard 5 day (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 105.0,
+            "details": "Standard 2 day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 300.0,
+            "details": "Standard 5 day (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 312.0,
+            "details": "Standard 2 day (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 25.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 25.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Oregon",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard 3 day (fax)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 100.0,
+            "details": "Standard 7 day (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 100.0,
+            "details": "Standard 1 day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 275.0,
+            "details": "Standard 7 day(Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 275.0,
+            "details": "Standard 3 day (fax)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 275.0,
+            "details": "Standard 1 day (online"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 100.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 275.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Pennsylvania",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 125.0,
+            "details": "Standard 20 days(paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 125.0,
+            "details": "Standard 40 days (online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 225.0,
+            "details": "Expedited 5 days (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 250.0,
+            "details": "Standard 20 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 250.0,
+            "details": "Standard 40days (online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 350.0,
+            "details": "Expedited (7 days) Online"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 70.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 70.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Puerto Rico",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 250.0,
+            "details": "standard filing 7 day (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 250.0,
+            "details": "same day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 250.0,
+            "details": "Same day (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 150.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 150.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Rhode Island",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 150.0,
+            "details": "Standard 5 days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 156.0,
+            "details": "Standard 2 days (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 150.0,
+            "details": "Standard 5 days (Paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "South Carolina",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 110.0,
+            "details": "Standard 20 days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 125.0,
+            "details": "Standard 2 days (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 110.0,
+            "details": "Standard 20 days (Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 125.0,
+            "details": "Standard 2 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "variable",
+          "scenarios": [
+            {
+              "id": "variable_1",
+              "fee_usd": null,
+              "details": "Varies"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "variable",
+          "scenarios": [
+            {
+              "id": "variable_1",
+              "fee_usd": null,
+              "details": "Varies"
+            }
+          ]
+        }
+      },
+      {
+        "state": "South Dakota",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 150.0,
+            "details": "Standard Same day (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 165.0,
+            "details": "Standard 5 days (paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 765.0,
+            "details": "Standard 3 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 750.0,
+            "details": "Standard Same day (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Tennessee",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 300.0,
+            "details": "Standard 4 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 309.0,
+            "details": "Standard same day (Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 300.0,
+            "details": "Standard 7 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 307.04,
+            "details": "Standard 5 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 300.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 300.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Texas",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 300.0,
+            "details": "Standard 7 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 325.0,
+            "details": "Expedited 2 days (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 310.0,
+            "details": "Standard 7 days (Fax, Online)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 333.0,
+            "details": "Expedited 2 days (Fax)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 775.0,
+            "details": "Standard 7 days (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 775.0,
+            "details": "Standard 7 days (fax)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 796.0,
+            "details": "Expedited 2 days (fax)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 750.0,
+            "details": "Standard 7 days (paper)"
+          },
+          {
+            "id": "option_5",
+            "fee_usd": 775.0,
+            "details": "Expedited 2 days (paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "variable",
+          "scenarios": [
+            {
+              "id": "variable_1",
+              "fee_usd": null,
+              "details": "Varies"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "variable",
+          "scenarios": [
+            {
+              "id": "variable_1",
+              "fee_usd": null,
+              "details": "Varies"
+            }
+          ]
+        }
+      },
+      {
+        "state": "Utah",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 54.0,
+            "details": "Standard 14 days(fax)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 129.0,
+            "details": "Expedited 2 days (fax)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 75.0,
+            "details": "Standard 14 days (Paper)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 150.0,
+            "details": "Expedited 2 days (paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 54.0,
+            "details": "Standard 14 days (Fax)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 129.0,
+            "details": "Expedited 2 days (Fax)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 70.0,
+            "details": "Standard 14 days (paper)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 70.0,
+            "details": "Standard 2 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 18.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 18.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Vermont",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 125.0,
+            "details": "Standard 3 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 125.0,
+            "details": "Standard 7 days (paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 125.0,
+            "details": "Standard 3 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 125.0,
+            "details": "Standard 7 days (paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 35.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 140.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Virginia",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard 28 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 200.0,
+            "details": "Expedited 2 days (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 100.0,
+            "details": "Standard Same day (Online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard 28 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 200.0,
+            "details": "Expedited 3days (Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 50.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Washington",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 180.0,
+            "details": "Standard 25 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 280.0,
+            "details": "Expedited Mail 5 days (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 200.0,
+            "details": "Standard 10 days (online)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 250.0,
+            "details": "Expedited 1 day (walk in)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 180.0,
+            "details": "Standard 30 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 200.0,
+            "details": "Standard 2 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 60.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 60.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "West Virginia",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard 10 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 125.0,
+            "details": "Expedited 3 days (Paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 150.0,
+            "details": "Standard 10 days ( Email, Paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 175.0,
+            "details": "Expedited Same day (Email, Paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 25.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 25.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Wisconsin",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 130.0,
+            "details": "Standard 5 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 155.0,
+            "details": "Expedited 2 days (Paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 130.0,
+            "details": "Same day (online)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard 1 day (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 100.0,
+            "details": "Standard 5 day (Paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 25.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 80.0,
+              "details": null
+            }
+          ]
+        }
+      },
+      {
+        "state": "Wyoming",
+        "domestic_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "Standard Same day (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 100.0,
+            "details": "Standard 7 days (Paper)"
+          }
+        ],
+        "foreign_llc_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 150.0,
+            "details": "Standard 15 days (Paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 60.0,
+              "details": null
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "annual_1",
+              "fee_usd": 60.0,
+              "details": null
+            }
+          ]
+        }
+      }
+    ]
+  }
+  

@@ -1,0 +1,11 @@
+.env
+.git
+__pycache__
+*.pyc
+.venv
+venv
+.pytest_cache
+migrations/versions/*.sql
+DEPLOY_INSTRUCTIONS.md
+run_migration.py
+Dockerfile.migrate

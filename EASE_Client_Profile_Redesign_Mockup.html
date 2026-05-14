@@ -1,0 +1,2387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EASE Dashboard - Client Profile Redesign Mockup</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #F0F0EC;
+            color: #1F2937;
+        }
+
+        /* Layout */
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 240px;
+            background-color: #FAFAF8;
+            border-right: 1px solid #E5E7EB;
+            overflow-y: auto;
+            padding: 24px 16px;
+            position: fixed;
+            height: 100vh;
+            left: 0;
+            top: 0;
+        }
+
+        .sidebar-logo {
+            font-size: 20px;
+            font-weight: 700;
+            color: #035F9E;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sidebar-logo svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .sidebar-section {
+            margin-bottom: 24px;
+        }
+
+        .sidebar-section-title {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: #6B7280;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .sidebar-item {
+            padding: 10px 12px;
+            font-size: 14px;
+            color: #4B5563;
+            cursor: pointer;
+            border-radius: 6px;
+            margin-bottom: 6px;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: block;
+        }
+
+        .sidebar-item:hover {
+            background-color: #F3F2EF;
+            color: #035F9E;
+        }
+
+        .sidebar-item.active {
+            background-color: #035F9E;
+            color: white;
+            font-weight: 500;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 240px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background-color: white;
+            border-bottom: 1px solid #E5E7EB;
+            padding: 12px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 56px;
+        }
+
+        .client-switcher {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            background-color: #F9FAFB;
+            border: 1px solid #E5E7EB;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            color: #1F2937;
+        }
+
+        .client-switcher:hover {
+            background-color: #F3F4F6;
+        }
+
+        .top-bar-right {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .comparison-toggle {
+            padding: 8px 16px;
+            background-color: #035F9E;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 500;
+            transition: background-color 0.2s ease;
+        }
+
+        .comparison-toggle:hover {
+            background-color: #0A4A84;
+        }
+
+        /* Client Header */
+        .client-header {
+            background-color: white;
+            border-bottom: 1px solid #E5E7EB;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .client-info {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .client-name {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1F2937;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .badge-nmls {
+            background-color: #DBEAFE;
+            color: #0369A1;
+        }
+
+        .badge-status {
+            background-color: #DCFCE7;
+            color: #166534;
+        }
+
+        .badge-amber {
+            background-color: #FEF3C7;
+            color: #92400E;
+        }
+
+        .badge-red {
+            background-color: #FEE2E2;
+            color: #991B1B;
+        }
+
+        .edit-btn {
+            padding: 8px 16px;
+            background-color: #035F9E;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background-color 0.2s ease;
+        }
+
+        .edit-btn:hover {
+            background-color: #0A4A84;
+        }
+
+        /* Tab Navigation */
+        .tab-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .tab-bar {
+            background-color: white;
+            border-bottom: 2px solid #E5E7EB;
+            padding: 0;
+            display: flex;
+            overflow-x: auto;
+            overflow-y: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .tab-bar::-webkit-scrollbar {
+            height: 4px;
+        }
+
+        .tab-bar::-webkit-scrollbar-track {
+            background: #F0F0EC;
+        }
+
+        .tab-bar::-webkit-scrollbar-thumb {
+            background: #D1D5DB;
+            border-radius: 2px;
+        }
+
+        .tab {
+            padding: 0;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            color: #6B7280;
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 16px;
+            position: relative;
+        }
+
+        .tab:hover {
+            color: #035F9E;
+            background-color: #FAFAF8;
+        }
+
+        .tab.active {
+            color: #035F9E;
+            border-bottom-color: #035F9E;
+            background-color: white;
+        }
+
+        .tab svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .tab-badge {
+            display: inline-block;
+            background-color: #EF4444;
+            color: white;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 6px;
+            margin-left: 4px;
+            min-width: 20px;
+            text-align: center;
+        }
+
+        /* Tab Content */
+        .tab-content {
+            flex: 1;
+            overflow-y: auto;
+            padding: 24px;
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .tab-content::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .tab-content::-webkit-scrollbar-track {
+            background: #F0F0EC;
+        }
+
+        .tab-content::-webkit-scrollbar-thumb {
+            background: #D1D5DB;
+            border-radius: 4px;
+        }
+
+        /* Sub-tab Navigation */
+        .subtab-bar {
+            background-color: white;
+            border-bottom: 1px solid #E5E7EB;
+            padding: 0;
+            display: flex;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .subtab {
+            padding: 12px 16px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 500;
+            color: #6B7280;
+            transition: all 0.2s ease;
+            border-bottom: 2px solid transparent;
+        }
+
+        .subtab:hover {
+            color: #035F9E;
+        }
+
+        .subtab.active {
+            color: #035F9E;
+            border-bottom-color: #035F9E;
+        }
+
+        .subtab-content {
+            display: none;
+        }
+
+        .subtab-content.active {
+            display: block;
+        }
+
+        /* Cards and Layouts */
+        .card {
+            background-color: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 8px;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+
+        .card-header {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1F2937;
+            margin-bottom: 12px;
+        }
+
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .stat-card {
+            background-color: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 8px;
+            padding: 16px;
+            text-align: center;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #6B7280;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        .stat-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: #035F9E;
+        }
+
+        .map-placeholder {
+            background-color: #F3F4F6;
+            border: 1px solid #E5E7EB;
+            border-radius: 8px;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #6B7280;
+            margin-bottom: 20px;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: #F9FAFB;
+            padding: 12px;
+            text-align: left;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: #6B7280;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #E5E7EB;
+            font-size: 13px;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Health Score */
+        .health-score-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 32px;
+        }
+
+        .health-score-circle {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: conic-gradient(#059669 0deg 313.2deg, #E5E7EB 313.2deg 360deg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .health-score-inner {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .health-score-value {
+            font-size: 48px;
+            font-weight: 700;
+            color: #059669;
+        }
+
+        .health-score-label {
+            font-size: 12px;
+            color: #6B7280;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Metric Cards Grid */
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .metric-card {
+            background-color: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 8px;
+            padding: 16px;
+        }
+
+        .metric-label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #1F2937;
+            margin-bottom: 8px;
+        }
+
+        .metric-percentage {
+            font-size: 24px;
+            font-weight: 700;
+            color: #035F9E;
+            margin-bottom: 8px;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background-color: #E5E7EB;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background-color: #035F9E;
+            border-radius: 3px;
+            transition: width 0.3s ease;
+        }
+
+        /* Alerts */
+        .alert-card {
+            background-color: white;
+            border-left: 4px solid;
+            border-radius: 8px;
+            padding: 16px;
+            margin-bottom: 12px;
+        }
+
+        .alert-card.high {
+            border-left-color: #EF4444;
+        }
+
+        .alert-card.medium {
+            border-left-color: #D97706;
+        }
+
+        .alert-card.low {
+            border-left-color: #035F9E;
+        }
+
+        .alert-title {
+            font-weight: 600;
+            color: #1F2937;
+            margin-bottom: 4px;
+        }
+
+        .alert-meta {
+            font-size: 12px;
+            color: #6B7280;
+            margin-bottom: 8px;
+        }
+
+        .alert-action-btn {
+            padding: 6px 12px;
+            background-color: #F3F4F6;
+            border: 1px solid #E5E7EB;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 500;
+            color: #035F9E;
+            transition: background-color 0.2s ease;
+        }
+
+        .alert-action-btn:hover {
+            background-color: #E5E7EB;
+        }
+
+        /* Kanban */
+        .kanban-board {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .kanban-column {
+            background-color: #F9FAFB;
+            border-radius: 8px;
+            padding: 12px;
+            min-height: 400px;
+        }
+
+        .kanban-column-title {
+            font-weight: 600;
+            color: #1F2937;
+            margin-bottom: 12px;
+            font-size: 13px;
+        }
+
+        .task-card {
+            background-color: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 6px;
+            padding: 12px;
+            margin-bottom: 12px;
+            cursor: grab;
+        }
+
+        .task-card:active {
+            cursor: grabbing;
+        }
+
+        .task-title {
+            font-weight: 500;
+            font-size: 13px;
+            color: #1F2937;
+            margin-bottom: 8px;
+        }
+
+        .task-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            color: #6B7280;
+        }
+
+        .priority-tag {
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .priority-high {
+            background-color: #FEE2E2;
+            color: #991B1B;
+        }
+
+        .priority-medium {
+            background-color: #FEF3C7;
+            color: #92400E;
+        }
+
+        .priority-low {
+            background-color: #DBEAFE;
+            color: #0369A1;
+        }
+
+        /* Document Grid */
+        .document-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 16px;
+        }
+
+        .document-card {
+            background-color: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 8px;
+            padding: 16px;
+            text-align: center;
+        }
+
+        .document-icon {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .document-name {
+            font-size: 12px;
+            font-weight: 600;
+            color: #1F2937;
+            margin-bottom: 4px;
+            word-break: break-word;
+        }
+
+        .document-date {
+            font-size: 11px;
+            color: #6B7280;
+        }
+
+        /* Module Grid */
+        .module-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .module-card {
+            background-color: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 8px;
+            padding: 16px;
+        }
+
+        .module-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .module-icon {
+            font-size: 28px;
+        }
+
+        .module-name {
+            font-weight: 600;
+            color: #1F2937;
+            font-size: 13px;
+        }
+
+        .module-status {
+            font-size: 11px;
+            color: #6B7280;
+            margin-bottom: 8px;
+        }
+
+        .module-date {
+            font-size: 11px;
+            color: #6B7280;
+        }
+
+        /* Form Layout */
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .form-field {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-label {
+            font-size: 12px;
+            font-weight: 600;
+            color: #6B7280;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+
+        .form-value {
+            font-size: 14px;
+            color: #1F2937;
+            font-weight: 500;
+        }
+
+        /* Service Grid */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 12px;
+        }
+
+        .service-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px;
+            background-color: #F9FAFB;
+            border-radius: 6px;
+        }
+
+        .service-item input[type="checkbox"] {
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+
+        .service-label {
+            font-size: 13px;
+            color: #1F2937;
+            cursor: pointer;
+            flex: 1;
+        }
+
+        /* Comparison Modal */
+        .comparison-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .comparison-modal.active {
+            display: flex;
+        }
+
+        .comparison-content {
+            background-color: white;
+            border-radius: 12px;
+            max-width: 900px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 24px;
+        }
+
+        .comparison-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 20px;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .comparison-section {
+            padding: 16px;
+            background-color: #F9FAFB;
+            border-radius: 8px;
+        }
+
+        .comparison-section-title {
+            font-weight: 700;
+            color: #035F9E;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+
+        .comparison-item {
+            font-size: 13px;
+            color: #4B5563;
+            margin-bottom: 8px;
+            padding: 4px;
+        }
+
+        .close-comparison {
+            padding: 8px 16px;
+            background-color: #E5E7EB;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 13px;
+            margin-top: 20px;
+            float: right;
+        }
+
+        .close-comparison:hover {
+            background-color: #D1D5DB;
+        }
+
+        /* Avatars */
+        .avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background-color: #E5E7EB;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .avatar.blue {
+            background-color: #3B82F6;
+        }
+
+        .avatar.green {
+            background-color: #10B981;
+        }
+
+        .avatar.purple {
+            background-color: #8B5CF6;
+        }
+
+        .avatar.orange {
+            background-color: #F97316;
+        }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 200px;
+            }
+
+            .main-content {
+                margin-left: 200px;
+            }
+
+            .stats-row,
+            .metrics-grid,
+            .module-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .kanban-board {
+                grid-template-columns: 1fr;
+            }
+
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7V12C2 18 12 22 12 22S22 18 22 12V7L12 2Z"></path>
+                </svg>
+                EASE
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-section-title">Main</div>
+                <a class="sidebar-item" href="#dashboard">Dashboard</a>
+                <a class="sidebar-item active" href="#clients">Clients</a>
+                <a class="sidebar-item" href="#growth">Growth</a>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-section-title">Tools</div>
+                <a class="sidebar-item" href="#reports">Reports</a>
+                <a class="sidebar-item" href="#calendar">Calendar</a>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-section-title">Admin</div>
+                <a class="sidebar-item" href="#settings">Settings</a>
+                <a class="sidebar-item" href="#team">Team</a>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Top Bar -->
+            <div class="top-bar">
+                <div class="client-switcher">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 16px; height: 16px;">
+                        <circle cx="12" cy="12" r="1"></circle>
+                        <circle cx="19" cy="12" r="1"></circle>
+                        <circle cx="5" cy="12" r="1"></circle>
+                    </svg>
+                    Select Client
+                </div>
+                <div class="top-bar-right">
+                    <button class="comparison-toggle" onclick="toggleComparison()">Before/After</button>
+                </div>
+            </div>
+
+            <!-- Client Header -->
+            <div class="client-header">
+                <div class="client-info">
+                    <div>
+                        <div class="client-name">Acme Mortgage Corp</div>
+                        <div style="margin-top: 4px;">
+                            <span class="badge badge-nmls">NMLS #12345</span>
+                            <span class="badge badge-status">Active</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="edit-btn">Edit Profile</button>
+            </div>
+
+            <!-- Tab Container -->
+            <div class="tab-container">
+                <!-- Tab Navigation -->
+                <div class="tab-bar">
+                    <button class="tab active" onclick="switchTab(0)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        Compliance Command Center
+                        <span class="tab-badge">3</span>
+                    </button>
+                    <button class="tab" onclick="switchTab(1)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="2" x2="12" y2="22"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                        Overview
+                    </button>
+                    <button class="tab" onclick="switchTab(2)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Tasks
+                        <span class="tab-badge">12</span>
+                    </button>
+                    <button class="tab" onclick="switchTab(3)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                        People
+                    </button>
+                    <button class="tab" onclick="switchTab(4)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 19a2 2 0 0 1-2.414-2.414l2.414 2.414zm-2.414-2.414a2 2 0 0 0-2.828 0m5.656 0a2 2 0 0 1 0 2.828M9 21H7a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10"></path>
+                            <polyline points="13 13 16 10 19 13"></polyline>
+                        </svg>
+                        Documents
+                    </button>
+                    <button class="tab" onclick="switchTab(5)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        Tickets
+                        <span class="tab-badge">5</span>
+                    </button>
+                    <button class="tab" onclick="switchTab(6)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                        </svg>
+                        Huddles
+                    </button>
+                    <button class="tab" onclick="switchTab(7)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="14" width="7" height="7"></rect>
+                            <rect x="3" y="14" width="7" height="7"></rect>
+                        </svg>
+                        Modules & Assessments
+                    </button>
+                    <button class="tab" onclick="switchTab(8)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                        Training
+                    </button>
+                    <button class="tab" onclick="switchTab(9)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                        Company Profile
+                    </button>
+                </div>
+
+                <!-- Tab Contents -->
+                <div class="tab-content active" id="tab-0">
+                    <!-- CCC Sub-tabs -->
+                    <div class="subtab-bar">
+                        <button class="subtab active" onclick="switchSubTab(0, 0)">License Map</button>
+                        <button class="subtab" onclick="switchSubTab(0, 1)">Obligation Alerts</button>
+                        <button class="subtab" onclick="switchSubTab(0, 2)">Filings</button>
+                        <button class="subtab" onclick="switchSubTab(0, 3)">Registered Agents</button>
+                        <button class="subtab" onclick="switchSubTab(0, 4)">Surety Bonds</button>
+                        <button class="subtab" onclick="switchSubTab(0, 5)">DBAs</button>
+                        <button class="subtab" onclick="switchSubTab(0, 6)">State Playbook</button>
+                    </div>
+
+                    <!-- License Map Sub-tab -->
+                    <div class="subtab-content active" id="subtab-0-0">
+                        <div class="card">
+                            <div class="card-header">License Summary</div>
+                            <div class="stats-row">
+                                <div class="stat-card">
+                                    <div class="stat-label">Total Licenses</div>
+                                    <div class="stat-value">23</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-label">Active</div>
+                                    <div class="stat-value" style="color: #059669;">20</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-label">Pending</div>
+                                    <div class="stat-value" style="color: #D97706;">2</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-label">Expired</div>
+                                    <div class="stat-value" style="color: #EF4444;">1</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="map-placeholder">
+                            📍 Interactive US License Map (Placeholder)
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">License Details</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>State</th>
+                                        <th>License Type</th>
+                                        <th>Status</th>
+                                        <th>NMLS ID</th>
+                                        <th>Expiration</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>California</strong></td>
+                                        <td>Residential Mortgage Lender</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                        <td>12345</td>
+                                        <td>Dec 31, 2026</td>
+                                        <td><button class="alert-action-btn">View</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Texas</strong></td>
+                                        <td>Residential Mortgage Lender</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                        <td>12346</td>
+                                        <td>Mar 15, 2026</td>
+                                        <td><button class="alert-action-btn">View</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Florida</strong></td>
+                                        <td>Residential Mortgage Lender</td>
+                                        <td><span class="badge badge-amber">Pending</span></td>
+                                        <td>12347</td>
+                                        <td>May 20, 2026</td>
+                                        <td><button class="alert-action-btn">View</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>New York</strong></td>
+                                        <td>Residential Mortgage Lender</td>
+                                        <td><span class="badge badge-red">Expired</span></td>
+                                        <td>12348</td>
+                                        <td>Jan 30, 2026</td>
+                                        <td><button class="alert-action-btn">View</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Illinois</strong></td>
+                                        <td>Residential Mortgage Lender</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                        <td>12349</td>
+                                        <td>Aug 10, 2027</td>
+                                        <td><button class="alert-action-btn">View</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Obligation Alerts Sub-tab -->
+                    <div class="subtab-content" id="subtab-0-1">
+                        <div class="alert-card high">
+                            <div class="alert-title">CA-DBO License Renewal Due in 30 Days</div>
+                            <div class="alert-meta">Due: April 1, 2026 | Assigned to: John Smith</div>
+                            <button class="alert-action-btn">Take Action</button>
+                        </div>
+                        <div class="alert-card high">
+                            <div class="alert-title">TX Surety Bond Expires Apr 15</div>
+                            <div class="alert-meta">Due: April 15, 2026 | Assigned to: Sarah Johnson</div>
+                            <button class="alert-action-btn">Take Action</button>
+                        </div>
+                        <div class="alert-card medium">
+                            <div class="alert-title">FL Registered Agent Annual Report</div>
+                            <div class="alert-meta">Due: April 30, 2026 | Assigned to: Mike Davis</div>
+                            <button class="alert-action-btn">Take Action</button>
+                        </div>
+                        <div class="alert-card low">
+                            <div class="alert-title">NY DBA Registration Renewal</div>
+                            <div class="alert-meta">Due: May 15, 2026 | Assigned to: Emily Wilson</div>
+                            <button class="alert-action-btn">Take Action</button>
+                        </div>
+                    </div>
+
+                    <!-- Filings Sub-tab -->
+                    <div class="subtab-content" id="subtab-0-2">
+                        <div class="card">
+                            <div class="card-header">Recent Filings</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Filing Type</th>
+                                        <th>State</th>
+                                        <th>Due Date</th>
+                                        <th>Status</th>
+                                        <th>Assigned To</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Annual Report</td>
+                                        <td>CA</td>
+                                        <td>May 1, 2026</td>
+                                        <td><span class="badge badge-status">Completed</span></td>
+                                        <td>John Smith</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Form 4506-C</td>
+                                        <td>TX</td>
+                                        <td>June 15, 2026</td>
+                                        <td><span class="badge badge-amber">In Progress</span></td>
+                                        <td>Sarah Johnson</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Biennial Report</td>
+                                        <td>FL</td>
+                                        <td>July 1, 2026</td>
+                                        <td><span class="badge badge-status">Completed</span></td>
+                                        <td>Mike Davis</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Registered Agents Sub-tab -->
+                    <div class="subtab-content" id="subtab-0-3">
+                        <div class="card">
+                            <div class="card-header">Registered Agents by State</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>State</th>
+                                        <th>Agent Name</th>
+                                        <th>Service Type</th>
+                                        <th>Expiration</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>CA</td>
+                                        <td>Legal Services Inc</td>
+                                        <td>Resident Agent</td>
+                                        <td>Dec 31, 2026</td>
+                                    </tr>
+                                    <tr>
+                                        <td>TX</td>
+                                        <td>Corporate Compliance LLC</td>
+                                        <td>Registered Agent</td>
+                                        <td>Mar 30, 2027</td>
+                                    </tr>
+                                    <tr>
+                                        <td>FL</td>
+                                        <td>State Agent Services</td>
+                                        <td>Registered Agent</td>
+                                        <td>Sep 15, 2026</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Surety Bonds Sub-tab -->
+                    <div class="subtab-content" id="subtab-0-4">
+                        <div class="card">
+                            <div class="card-header">Surety Bond Details</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>State</th>
+                                        <th>Bond Type</th>
+                                        <th>Amount</th>
+                                        <th>Provider</th>
+                                        <th>Expiration</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>CA</td>
+                                        <td>Residential Mortgage Lender</td>
+                                        <td>$500,000</td>
+                                        <td>Fidelity Bond Co</td>
+                                        <td>Jun 30, 2026</td>
+                                    </tr>
+                                    <tr>
+                                        <td>TX</td>
+                                        <td>Residential Mortgage Lender</td>
+                                        <td>$500,000</td>
+                                        <td>National Surety</td>
+                                        <td>Apr 15, 2026</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- DBAs Sub-tab -->
+                    <div class="subtab-content" id="subtab-0-5">
+                        <div class="card">
+                            <div class="card-header">Doing Business As (DBA) Registrations</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>DBA Name</th>
+                                        <th>State</th>
+                                        <th>Registration Date</th>
+                                        <th>Expiration</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Acme Mortgage West</td>
+                                        <td>CA</td>
+                                        <td>Jan 15, 2024</td>
+                                        <td>Jan 14, 2026</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Acme Home Loans</td>
+                                        <td>TX</td>
+                                        <td>Mar 1, 2024</td>
+                                        <td>Feb 28, 2026</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- State Playbook Sub-tab -->
+                    <div class="subtab-content" id="subtab-0-6">
+                        <div class="card">
+                            <div class="card-header">State Compliance Playbooks</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>State</th>
+                                        <th>Playbook</th>
+                                        <th>Last Updated</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>California</td>
+                                        <td>CA Residential Mortgage Lending Playbook</td>
+                                        <td>Feb 15, 2026</td>
+                                        <td><button class="alert-action-btn">Review</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Texas</td>
+                                        <td>TX Mortgage Banker License Playbook</td>
+                                        <td>Feb 10, 2026</td>
+                                        <td><button class="alert-action-btn">Review</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Florida</td>
+                                        <td>FL Mortgage Lender/Broker Playbook</td>
+                                        <td>Feb 5, 2026</td>
+                                        <td><button class="alert-action-btn">Review</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Overview -->
+                <div class="tab-content" id="tab-1">
+                    <div class="health-score-container">
+                        <div class="health-score-circle">
+                            <div class="health-score-inner">
+                                <div class="health-score-value">87</div>
+                                <div class="health-score-label">Compliance Score</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">Key Metrics</div>
+                        <div class="metrics-grid">
+                            <div class="metric-card">
+                                <div class="metric-label">Licensing</div>
+                                <div class="metric-percentage">92%</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 92%;"></div>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-label">Filings</div>
+                                <div class="metric-percentage">85%</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-label">Audits</div>
+                                <div class="metric-percentage">78%</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 78%;"></div>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-label">Open Issues</div>
+                                <div class="metric-percentage">90%</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-label">Training</div>
+                                <div class="metric-percentage">88%</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 88%;"></div>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-label">Exam Readiness</div>
+                                <div class="metric-percentage">95%</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">Upcoming Deadlines</div>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Deadline</th>
+                                    <th>Due Date</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>CA License Renewal</td>
+                                    <td>April 1, 2026</td>
+                                    <td><span class="priority-tag priority-high">High</span></td>
+                                    <td><span class="badge badge-amber">In Progress</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Texas Annual Report</td>
+                                    <td>May 1, 2026</td>
+                                    <td><span class="priority-tag priority-high">High</span></td>
+                                    <td><span class="badge badge-status">Ready</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Florida Audit Submission</td>
+                                    <td>June 15, 2026</td>
+                                    <td><span class="priority-tag priority-medium">Medium</span></td>
+                                    <td><span class="badge badge-status">On Track</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Q2 Compliance Review</td>
+                                    <td>June 30, 2026</td>
+                                    <td><span class="priority-tag priority-low">Low</span></td>
+                                    <td><span class="badge badge-status">Scheduled</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab 3: Tasks -->
+                <div class="tab-content" id="tab-2">
+                    <div class="kanban-board">
+                        <div class="kanban-column">
+                            <div class="kanban-column-title">To Do (4)</div>
+                            <div class="task-card">
+                                <div class="task-title">Review TX Filings</div>
+                                <div class="task-meta">
+                                    <span>By: John Smith</span>
+                                    <span class="priority-tag priority-high">High</span>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <div class="task-title">Update CA License Info</div>
+                                <div class="task-meta">
+                                    <span>By: Sarah Johnson</span>
+                                    <span class="priority-tag priority-high">High</span>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <div class="task-title">Prepare Audit Documents</div>
+                                <div class="task-meta">
+                                    <span>By: Mike Davis</span>
+                                    <span class="priority-tag priority-medium">Medium</span>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <div class="task-title">Schedule Team Meeting</div>
+                                <div class="task-meta">
+                                    <span>By: Emily Wilson</span>
+                                    <span class="priority-tag priority-low">Low</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kanban-column">
+                            <div class="kanban-column-title">In Progress (5)</div>
+                            <div class="task-card">
+                                <div class="task-title">CA DBA Renewal</div>
+                                <div class="task-meta">
+                                    <span>By: John Smith</span>
+                                    <span class="priority-tag priority-high">High</span>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <div class="task-title">Surety Bond Audit</div>
+                                <div class="task-meta">
+                                    <span>By: Sarah Johnson</span>
+                                    <span class="priority-tag priority-high">High</span>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <div class="task-title">Review Compliance Issues</div>
+                                <div class="task-meta">
+                                    <span>By: Mike Davis</span>
+                                    <span class="priority-tag priority-medium">Medium</span>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <div class="task-title">Update Training Records</div>
+                                <div class="task-meta">
+                                    <span>By: Emily Wilson</span>
+                                    <span class="priority-tag priority-medium">Medium</span>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <div class="task-title">Send Compliance Report</div>
+                                <div class="task-meta">
+                                    <span>By: John Smith</span>
+                                    <span class="priority-tag priority-low">Low</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kanban-column">
+                            <div class="kanban-column-title">Done (3)</div>
+                            <div class="task-card">
+                                <div class="task-title">Verify NMLS Numbers</div>
+                                <div class="task-meta">
+                                    <span>By: Sarah Johnson</span>
+                                    <span class="priority-tag priority-medium">Medium</span>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <div class="task-title">Complete BSA Assessment</div>
+                                <div class="task-meta">
+                                    <span>By: Mike Davis</span>
+                                    <span class="priority-tag priority-high">High</span>
+                                </div>
+                            </div>
+                            <div class="task-card">
+                                <div class="task-title">Annual Compliance Training</div>
+                                <div class="task-meta">
+                                    <span>By: Emily Wilson</span>
+                                    <span class="priority-tag priority-medium">Medium</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 4: People -->
+                <div class="tab-content" id="tab-3">
+                    <div class="subtab-bar">
+                        <button class="subtab active" onclick="switchSubTab(3, 0)">Team Members</button>
+                        <button class="subtab" onclick="switchSubTab(3, 1)">Control Persons (MU2)</button>
+                        <button class="subtab" onclick="switchSubTab(3, 2)">MLOs (MU4)</button>
+                        <button class="subtab" onclick="switchSubTab(3, 3)">Branches & Teams</button>
+                    </div>
+
+                    <!-- Team Members Sub-tab -->
+                    <div class="subtab-content active" id="subtab-3-0">
+                        <div class="card">
+                            <div class="card-header">Team Members</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Role</th>
+                                        <th>Email</th>
+                                        <th>Phone</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div style="display: flex; gap: 8px; align-items: center;">
+                                                <div class="avatar blue">JS</div>
+                                                <span>John Smith</span>
+                                            </div>
+                                        </td>
+                                        <td>Compliance Manager</td>
+                                        <td>john.smith@acmemortgage.com</td>
+                                        <td>(555) 123-4567</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div style="display: flex; gap: 8px; align-items: center;">
+                                                <div class="avatar green">SJ</div>
+                                                <span>Sarah Johnson</span>
+                                            </div>
+                                        </td>
+                                        <td>Licensing Specialist</td>
+                                        <td>sarah.johnson@acmemortgage.com</td>
+                                        <td>(555) 234-5678</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div style="display: flex; gap: 8px; align-items: center;">
+                                                <div class="avatar purple">MD</div>
+                                                <span>Mike Davis</span>
+                                            </div>
+                                        </td>
+                                        <td>Audit Specialist</td>
+                                        <td>mike.davis@acmemortgage.com</td>
+                                        <td>(555) 345-6789</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div style="display: flex; gap: 8px; align-items: center;">
+                                                <div class="avatar orange">EW</div>
+                                                <span>Emily Wilson</span>
+                                            </div>
+                                        </td>
+                                        <td>Training Coordinator</td>
+                                        <td>emily.wilson@acmemortgage.com</td>
+                                        <td>(555) 456-7890</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Control Persons Sub-tab -->
+                    <div class="subtab-content" id="subtab-3-1">
+                        <div class="card">
+                            <div class="card-header">Control Persons (MU2)</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Title</th>
+                                        <th>Start Date</th>
+                                        <th>Control (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Robert Anderson</td>
+                                        <td>President/CEO</td>
+                                        <td>Jan 15, 2010</td>
+                                        <td>40%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Jennifer Lee</td>
+                                        <td>Vice President</td>
+                                        <td>Mar 1, 2012</td>
+                                        <td>35%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>David Martinez</td>
+                                        <td>Board Member</td>
+                                        <td>Jun 20, 2015</td>
+                                        <td>25%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- MLOs Sub-tab -->
+                    <div class="subtab-content" id="subtab-3-2">
+                        <div class="card">
+                            <div class="card-header">Mortgage Loan Originators (MU4)</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>NMLS ID</th>
+                                        <th>Start Date</th>
+                                        <th>License Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Thomas Brown</td>
+                                        <td>123456</td>
+                                        <td>Feb 1, 2018</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Patricia Garcia</td>
+                                        <td>123457</td>
+                                        <td>Sep 15, 2019</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Charles Wilson</td>
+                                        <td>123458</td>
+                                        <td>Nov 10, 2020</td>
+                                        <td><span class="badge badge-status">Active</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Branches & Teams Sub-tab -->
+                    <div class="subtab-content" id="subtab-3-3">
+                        <div class="card">
+                            <div class="card-header">Branch Locations & Teams</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Branch Name</th>
+                                        <th>Location</th>
+                                        <th>Manager</th>
+                                        <th>Team Size</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Los Angeles HQ</td>
+                                        <td>123 Main St, Suite 400, Los Angeles, CA 90001</td>
+                                        <td>Robert Anderson</td>
+                                        <td>12</td>
+                                    </tr>
+                                    <tr>
+                                        <td>San Francisco Branch</td>
+                                        <td>456 Market St, San Francisco, CA 94102</td>
+                                        <td>Jennifer Lee</td>
+                                        <td>8</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Dallas Branch</td>
+                                        <td>789 Main St, Dallas, TX 75202</td>
+                                        <td>David Martinez</td>
+                                        <td>6</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 5: Documents -->
+                <div class="tab-content" id="tab-4">
+                    <div class="document-grid">
+                        <div class="document-card">
+                            <div class="document-icon">📄</div>
+                            <div class="document-name">Annual Report 2025</div>
+                            <div class="document-date">Feb 20, 2026</div>
+                        </div>
+                        <div class="document-card">
+                            <div class="document-icon">📊</div>
+                            <div class="document-name">Financial Statements</div>
+                            <div class="document-date">Feb 18, 2026</div>
+                        </div>
+                        <div class="document-card">
+                            <div class="document-icon">📋</div>
+                            <div class="document-name">Compliance Audit</div>
+                            <div class="document-date">Feb 15, 2026</div>
+                        </div>
+                        <div class="document-card">
+                            <div class="document-icon">📑</div>
+                            <div class="document-name">License Applications</div>
+                            <div class="document-date">Feb 10, 2026</div>
+                        </div>
+                        <div class="document-card">
+                            <div class="document-icon">📂</div>
+                            <div class="document-name">Training Records</div>
+                            <div class="document-date">Feb 5, 2026</div>
+                        </div>
+                        <div class="document-card">
+                            <div class="document-icon">📃</div>
+                            <div class="document-name">Policy & Procedures</div>
+                            <div class="document-date">Jan 30, 2026</div>
+                        </div>
+                        <div class="document-card">
+                            <div class="document-icon">📇</div>
+                            <div class="document-name">Board Minutes</div>
+                            <div class="document-date">Jan 25, 2026</div>
+                        </div>
+                        <div class="document-card">
+                            <div class="document-icon">📕</div>
+                            <div class="document-name">SOX Compliance</div>
+                            <div class="document-date">Jan 20, 2026</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 6: Tickets -->
+                <div class="tab-content" id="tab-5">
+                    <div class="card">
+                        <div class="card-header">Support Tickets</div>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Subject</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                    <th>Assigned</th>
+                                    <th>Updated</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#TK-001</td>
+                                    <td>License renewal not processing</td>
+                                    <td><span class="priority-tag priority-high">High</span></td>
+                                    <td><span class="badge badge-amber">In Progress</span></td>
+                                    <td>John Smith</td>
+                                    <td>Today</td>
+                                </tr>
+                                <tr>
+                                    <td>#TK-002</td>
+                                    <td>Request API access for integrations</td>
+                                    <td><span class="priority-tag priority-medium">Medium</span></td>
+                                    <td><span class="badge badge-status">Open</span></td>
+                                    <td>Sarah Johnson</td>
+                                    <td>Yesterday</td>
+                                </tr>
+                                <tr>
+                                    <td>#TK-003</td>
+                                    <td>Update compliance checklist</td>
+                                    <td><span class="priority-tag priority-low">Low</span></td>
+                                    <td><span class="badge badge-status">Open</span></td>
+                                    <td>Mike Davis</td>
+                                    <td>2 days ago</td>
+                                </tr>
+                                <tr>
+                                    <td>#TK-004</td>
+                                    <td>Need training materials access</td>
+                                    <td><span class="priority-tag priority-medium">Medium</span></td>
+                                    <td><span class="badge badge-status">Open</span></td>
+                                    <td>Emily Wilson</td>
+                                    <td>3 days ago</td>
+                                </tr>
+                                <tr>
+                                    <td>#TK-005</td>
+                                    <td>Fix dashboard reporting issue</td>
+                                    <td><span class="priority-tag priority-high">High</span></td>
+                                    <td><span class="badge badge-status">Resolved</span></td>
+                                    <td>John Smith</td>
+                                    <td>1 week ago</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab 7: Huddles -->
+                <div class="tab-content" id="tab-6">
+                    <div class="card">
+                        <div class="card-header">Upcoming Huddles</div>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date & Time</th>
+                                    <th>Topic</th>
+                                    <th>Participants</th>
+                                    <th>Recording</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Mon, Mar 3 @ 10:00 AM</td>
+                                    <td>Weekly Compliance Review</td>
+                                    <td>John Smith, Sarah Johnson, Mike Davis</td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td>Wed, Mar 5 @ 2:00 PM</td>
+                                    <td>License Renewal Status</td>
+                                    <td>Sarah Johnson, Emily Wilson</td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td>Fri, Mar 7 @ 11:00 AM</td>
+                                    <td>Team All-Hands</td>
+                                    <td>All Team</td>
+                                    <td>-</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">Past Huddles</div>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Topic</th>
+                                    <th>Recording</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Feb 28, 2026</td>
+                                    <td>Q1 Planning Session</td>
+                                    <td><button class="alert-action-btn">View</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Feb 24, 2026</td>
+                                    <td>Compliance Audit Debrief</td>
+                                    <td><button class="alert-action-btn">View</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Feb 17, 2026</td>
+                                    <td>Training Program Updates</td>
+                                    <td><button class="alert-action-btn">View</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab 8: Modules & Assessments -->
+                <div class="tab-content" id="tab-7">
+                    <div class="module-grid">
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">📊</div>
+                                <div class="module-name">BSA Risk Assessment</div>
+                            </div>
+                            <div class="module-status">Active</div>
+                            <div class="module-date">Last run: Feb 15, 2026</div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">🔍</div>
+                                <div class="module-name">Bond Audit</div>
+                            </div>
+                            <div class="module-status">Active</div>
+                            <div class="module-date">Last run: Feb 20, 2026</div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">📋</div>
+                                <div class="module-name">Loan Audit (Audit Hound)</div>
+                            </div>
+                            <div class="module-status">Active</div>
+                            <div class="module-date">Last run: Feb 18, 2026</div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">🚨</div>
+                                <div class="module-name">SAR Tracker</div>
+                            </div>
+                            <div class="module-status">Active</div>
+                            <div class="module-date">Last run: Feb 25, 2026</div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">😔</div>
+                                <div class="module-name">Consumer Complaints</div>
+                            </div>
+                            <div class="module-status">Active</div>
+                            <div class="module-date">Last run: Feb 22, 2026</div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">🏪</div>
+                                <div class="module-name">Vendor Management</div>
+                            </div>
+                            <div class="module-status">Active</div>
+                            <div class="module-date">Last run: Feb 20, 2026</div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">📚</div>
+                                <div class="module-name">Examination Prep</div>
+                            </div>
+                            <div class="module-status">Inactive</div>
+                            <div class="module-date">Last run: Jan 15, 2026</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 9: Training -->
+                <div class="tab-content" id="tab-8">
+                    <div class="module-grid">
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">📖</div>
+                                <div class="module-name">Compliance Basics 101</div>
+                            </div>
+                            <div class="module-status">Progress: 75%</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">🎓</div>
+                                <div class="module-name">Licensing Requirements</div>
+                            </div>
+                            <div class="module-status">Progress: 100%</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">🏦</div>
+                                <div class="module-name">Mortgage Fundamentals</div>
+                            </div>
+                            <div class="module-status">Progress: 50%</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 50%;"></div>
+                            </div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">🔐</div>
+                                <div class="module-name">Data Privacy & Security</div>
+                            </div>
+                            <div class="module-status">Progress: 100%</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">📊</div>
+                                <div class="module-name">Advanced Reporting</div>
+                            </div>
+                            <div class="module-status">Progress: 25%</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 25%;"></div>
+                            </div>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-header">
+                                <div class="module-icon">⚖️</div>
+                                <div class="module-name">Regulatory Updates Q1 2026</div>
+                            </div>
+                            <div class="module-status">Progress: 60%</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 60%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 10: Company Profile -->
+                <div class="tab-content" id="tab-9">
+                    <div class="subtab-bar">
+                        <button class="subtab active" onclick="switchSubTab(9, 0)">Company Details</button>
+                        <button class="subtab" onclick="switchSubTab(9, 1)">MU1 / Organization</button>
+                        <button class="subtab" onclick="switchSubTab(9, 2)">Contract & Subscription</button>
+                    </div>
+
+                    <!-- Company Details Sub-tab -->
+                    <div class="subtab-content active" id="subtab-9-0">
+                        <div class="card">
+                            <div class="card-header">Company Information</div>
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <div class="form-label">Company Name</div>
+                                    <div class="form-value">Acme Mortgage Corp</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">NMLS ID</div>
+                                    <div class="form-value">12345</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Entity Type</div>
+                                    <div class="form-value">Corporation</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">State of Formation</div>
+                                    <div class="form-value">California</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Date of Formation</div>
+                                    <div class="form-value">January 15, 2010</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">EIN</div>
+                                    <div class="form-value">XX-XXXXXXX</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Primary Address</div>
+                                    <div class="form-value">123 Main St, Suite 400, Los Angeles, CA 90001</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Phone</div>
+                                    <div class="form-value">(555) 123-4567</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Email</div>
+                                    <div class="form-value">compliance@acmemortgage.com</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Website</div>
+                                    <div class="form-value">www.acmemortgage.com</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MU1 / Organization Sub-tab -->
+                    <div class="subtab-content" id="subtab-9-1">
+                        <div class="card">
+                            <div class="card-header">Organizational Structure</div>
+                            <div style="padding: 20px; background-color: #F9FAFB; border-radius: 6px; margin-bottom: 16px; color: #6B7280;">
+                                Organizational Chart (Placeholder)
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">Key Personnel</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Title</th>
+                                        <th>Department</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Robert Anderson</td>
+                                        <td>President/CEO</td>
+                                        <td>Executive</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Jennifer Lee</td>
+                                        <td>Chief Compliance Officer</td>
+                                        <td>Compliance</td>
+                                    </tr>
+                                    <tr>
+                                        <td>David Martinez</td>
+                                        <td>Chief Financial Officer</td>
+                                        <td>Finance</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">Branch Office Locations</div>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Branch Name</th>
+                                        <th>Address</th>
+                                        <th>Manager</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Los Angeles HQ</td>
+                                        <td>123 Main St, Suite 400, Los Angeles, CA 90001</td>
+                                        <td>Robert Anderson</td>
+                                    </tr>
+                                    <tr>
+                                        <td>San Francisco Branch</td>
+                                        <td>456 Market St, San Francisco, CA 94102</td>
+                                        <td>Jennifer Lee</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Dallas Branch</td>
+                                        <td>789 Main St, Dallas, TX 75202</td>
+                                        <td>David Martinez</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Contract & Subscription Sub-tab -->
+                    <div class="subtab-content" id="subtab-9-2">
+                        <div class="card">
+                            <div class="card-header">Service Plan</div>
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <div class="form-label">Service Tier</div>
+                                    <div class="form-value">
+                                        <span class="badge" style="background-color: #DBEAFE; color: #0369A1;">Enterprise</span>
+                                    </div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Contract Start Date</div>
+                                    <div class="form-value">January 1, 2024</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Contract End Date</div>
+                                    <div class="form-value">December 31, 2026</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Monthly Subscription</div>
+                                    <div class="form-value">$5,000</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Relationship Owner</div>
+                                    <div class="form-value">Account Manager: Jennifer Chen</div>
+                                </div>
+                                <div class="form-field">
+                                    <div class="form-label">Billing Email</div>
+                                    <div class="form-value">billing@acmemortgage.com</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">Enabled Services & Modules</div>
+                            <div class="service-grid">
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-1" checked>
+                                    <label for="service-1" class="service-label">Compliance Command Center</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-2" checked>
+                                    <label for="service-2" class="service-label">License Management</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-3" checked>
+                                    <label for="service-3" class="service-label">Obligation Alerts</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-4" checked>
+                                    <label for="service-4" class="service-label">Filing Tracker</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-5" checked>
+                                    <label for="service-5" class="service-label">BSA Risk Assessment</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-6" checked>
+                                    <label for="service-6" class="service-label">Bond Audit</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-7" checked>
+                                    <label for="service-7" class="service-label">Loan Audit (Audit Hound)</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-8" checked>
+                                    <label for="service-8" class="service-label">SAR Tracker</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-9" checked>
+                                    <label for="service-9" class="service-label">Consumer Complaints</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-10" checked>
+                                    <label for="service-10" class="service-label">Training Module</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-11" checked>
+                                    <label for="service-11" class="service-label">Vendor Management</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-12">
+                                    <label for="service-12" class="service-label">Advanced Reporting</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-13" checked>
+                                    <label for="service-13" class="service-label">Team Collaboration</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-14" checked>
+                                    <label for="service-14" class="service-label">API Access</label>
+                                </div>
+                                <div class="service-item">
+                                    <input type="checkbox" id="service-15" checked>
+                                    <label for="service-15" class="service-label">Priority Support</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Comparison Modal -->
+    <div class="comparison-modal" id="comparisonModal">
+        <div class="comparison-content">
+            <div class="comparison-title">Before / After: Tab Structure Redesign</div>
+            <div class="comparison-grid">
+                <div class="comparison-section">
+                    <div class="comparison-section-title">Old Structure (12 Tabs)</div>
+                    <div class="comparison-item">1. Dashboard</div>
+                    <div class="comparison-item">2. Compliance Overview</div>
+                    <div class="comparison-item">3. License Management</div>
+                    <div class="comparison-item">4. Filings & Obligations</div>
+                    <div class="comparison-item">5. Document Center</div>
+                    <div class="comparison-item">6. Team & People</div>
+                    <div class="comparison-item">7. Training & Assessments</div>
+                    <div class="comparison-item">8. Reports & Analytics</div>
+                    <div class="comparison-item">9. Tickets & Support</div>
+                    <div class="comparison-item">10. Settings & Administration</div>
+                    <div class="comparison-item">11. Huddles & Communication</div>
+                    <div class="comparison-item">12. Company Info</div>
+                </div>
+                <div class="comparison-section">
+                    <div class="comparison-section-title">New Structure (10 Tabs)</div>
+                    <div class="comparison-item">✓ 1. Compliance Command Center (Unified Hub)</div>
+                    <div class="comparison-item">✓ 2. Overview (Consolidated Dashboard)</div>
+                    <div class="comparison-item">✓ 3. Tasks (Kanban Workflow)</div>
+                    <div class="comparison-item">✓ 4. People (Org Management)</div>
+                    <div class="comparison-item">✓ 5. Documents (Central Repository)</div>
+                    <div class="comparison-item">✓ 6. Tickets (Support System)</div>
+                    <div class="comparison-item">✓ 7. Huddles (Meetings & Sync)</div>
+                    <div class="comparison-item">✓ 8. Modules & Assessments</div>
+                    <div class="comparison-item">✓ 9. Training (Learning Center)</div>
+                    <div class="comparison-item">✓ 10. Company Profile (Org Details)</div>
+                    <div class="comparison-item" style="margin-top: 20px; padding-top: 20px; border-top: 1px solid #E5E7EB;"><strong>Key Improvements:</strong></div>
+                    <div class="comparison-item">• 2 tabs consolidated into CCC hub</div>
+                    <div class="comparison-item">• Improved navigation hierarchy</div>
+                    <div class="comparison-item">• Enhanced task management with Kanban</div>
+                    <div class="comparison-item">• Unified people management</div>
+                </div>
+            </div>
+            <button class="close-comparison" onclick="toggleComparison()">Close</button>
+        </div>
+    </div>
+
+    <script>
+        let currentTab = 0;
+        const subTabStates = {};
+
+        function switchTab(tabIndex) {
+            // Hide all tabs
+            const tabContents = document.querySelectorAll('.tab-content');
+            tabContents.forEach(tab => tab.classList.remove('active'));
+
+            // Remove active from all tab buttons
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab
+            document.getElementById(`tab-${tabIndex}`).classList.add('active');
+            tabs[tabIndex].classList.add('active');
+
+            currentTab = tabIndex;
+        }
+
+        function switchSubTab(tabIndex, subTabIndex) {
+            // Initialize subTabStates if needed
+            if (!subTabStates[tabIndex]) {
+                subTabStates[tabIndex] = 0;
+            }
+
+            const tabContent = document.getElementById(`tab-${tabIndex}`);
+            const subTabs = tabContent.querySelectorAll('.subtab');
+            const subTabContents = tabContent.querySelectorAll('.subtab-content');
+
+            // Hide all sub-tabs
+            subTabContents.forEach(tab => tab.classList.remove('active'));
+
+            // Remove active from all sub-tab buttons
+            subTabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected sub-tab
+            document.getElementById(`subtab-${tabIndex}-${subTabIndex}`).classList.add('active');
+            subTabs[subTabIndex].classList.add('active');
+
+            subTabStates[tabIndex] = subTabIndex;
+        }
+
+        function toggleComparison() {
+            const modal = document.getElementById('comparisonModal');
+            modal.classList.toggle('active');
+        }
+
+        // Close comparison modal when clicking outside
+        document.addEventListener('click', function(event) {
+            const modal = document.getElementById('comparisonModal');
+            if (event.target === modal) {
+                modal.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

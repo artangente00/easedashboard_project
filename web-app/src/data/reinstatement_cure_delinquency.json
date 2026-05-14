@@ -1,0 +1,559 @@
+[
+  {
+    "jurisdiction": "Alabama",
+    "filing_type": "Reinstatement / Cure Delinquency",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Domestic LLC Certificate of Reinstatement",
+        "agency": "Alabama Secretary of State (filed via County Judge of Probate)",
+        "applies_to_entities": [
+          "Domestic LLC"
+        ],
+        "online_only": false,
+        "ra_ro_change_allowed": true,
+        "notes": "Used to reinstate a voluntarily dissolved domestic LLC. Must attach a certified copy of the original Certificate of Formation. Filed first with the county Judge of Probate where the registered office is located; county forwards to SOS. Form instructions require a $100.00 processing fee to the Secretary of State. RA information is included on the form and can be updated as part of reinstatement. :contentReference[oaicite:0]{index=0}"
+      }
+    ],
+    "fee_scenarios": [
+      {
+        "scenario_name": "Domestic LLC reinstatement – SOS processing fee",
+        "applies_to_entities": [
+          "Domestic LLC"
+        ],
+        "agency": "Alabama Secretary of State",
+        "filing_method": "mail (via county probate office)",
+        "base_fee": 100.0,
+        "expedite": [],
+        "other_fees": [
+          {
+            "description": "Dishonored check fee (if payment is returned)",
+            "amount": 30.0,
+            "notes": "General SOS bad-check fee per statewide fee schedule. :contentReference[oaicite:1]{index=1}"
+          }
+        ],
+        "tax_penalties_interest": "Any Alabama Department of Revenue business privilege tax, license, or other tax obligations are handled separately and are not part of the SOS reinstatement filing fee.",
+        "local_or_third_party_fees": [
+          {
+            "description": "County Judge of Probate filing fee",
+            "amount": null,
+            "notes": "Northwest and other practitioners note that county filing fees vary by county and are paid in addition to the SOS fee; exact amount must be confirmed with the relevant county probate office. :contentReference[oaicite:2]{index=2}"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Delaware",
+    "filing_type": "Reinstatement / Cure Delinquency",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Certificate of Revival of Charter for a Voided Corporation",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Foreign Corporation (forfeited)"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Revival of voided / forfeited corporation",
+            "entity_types_applicable": [
+              "Domestic Corporation",
+              "Foreign Corporation"
+            ],
+            "fee_amount": 169.0,
+            "fee_variables": [],
+            "notes": "Base filing fee per Delaware fee schedule; plus $9 for each additional page. :contentReference[oaicite:0]{index=0}"
+          },
+          {
+            "scenario_name": "Expedited processing",
+            "entity_types_applicable": [
+              "Domestic Corporation",
+              "Foreign Corporation"
+            ],
+            "fee_amount": null,
+            "fee_variables": [
+              {
+                "expedite_24hr": 100
+              },
+              {
+                "expedite_same_day": 200
+              },
+              {
+                "expedite_2hr": 500
+              },
+              {
+                "expedite_1hr": 1000
+              }
+            ],
+            "notes": "Delaware Division of Corporations provides expedited options for filings. :contentReference[oaicite:1]{index=1}"
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": false,
+        "notes": "Before filing, all past-due franchise taxes, fees, and interest must be paid. Registered agent information is required as part of the form. :contentReference[oaicite:2]{index=2}"
+      },
+      {
+        "form_name": "Certificate of Revival – Limited Liability Company",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC (forfeited)"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Revival of voided / forfeited LLC",
+            "entity_types_applicable": [
+              "Domestic LLC",
+              "Foreign LLC"
+            ],
+            "fee_amount": 200.0,
+            "fee_variables": [],
+            "notes": "Base fee per Delaware LLC revival instructions. :contentReference[oaicite:3]{index=3}"
+          },
+          {
+            "scenario_name": "Expedited processing",
+            "entity_types_applicable": [
+              "Domestic LLC",
+              "Foreign LLC"
+            ],
+            "fee_amount": null,
+            "fee_variables": [
+              {
+                "expedite_24hr": 100
+              },
+              {
+                "expedite_same_day": 200
+              },
+              {
+                "expedite_2hr": 500
+              },
+              {
+                "expedite_1hr": 1000
+              }
+            ],
+            "notes": "Delaware provides expedited filing service for LLC revival. :contentReference[oaicite:4]{index=4}"
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": false,
+        "notes": "Registered agent and office address must be provided/reappointed as part of revival. Past due franchise taxes, penalties, and interest must be paid. :contentReference[oaicite:5]{index=5}"
+      },
+      {
+        "form_name": "Application for Reinstatement of Foreign Corporation",
+        "applies_to_entities": [
+          "Foreign Corporation"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Reinstatement of foreign corporation forfeited for failure to maintain agent or tax non-compliance",
+            "entity_types_applicable": [
+              "Foreign Corporation"
+            ],
+            "fee_amount": 125.0,
+            "fee_variables": [],
+            "notes": "Base fee per Delaware Foreign Corporation Reinstatement form. :contentReference[oaicite:6]{index=6}"
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": false,
+        "notes": "Must be accompanied by any past-due annual reports and franchise tax obligations. :contentReference[oaicite:7]{index=7}"
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Louisiana",
+    "filing_type": "Reinstatement / Cure Delinquency",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Reinstatement Packet (Corporations, LLCs, Partnerships)",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Domestic LLC",
+          "Domestic Nonprofit Corporation",
+          "Domestic Partnership",
+          "Foreign Corporation",
+          "Foreign LLC",
+          "Foreign Partnership"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Base reinstatement filing fee",
+            "entity_types_applicable": [
+              "All listed entities"
+            ],
+            "fee_amount": 60.0,
+            "fee_variables": [],
+            "notes": "Louisiana reinstatement requires submission of a reinstatement packet + all delinquent annual reports."
+          },
+          {
+            "scenario_name": "Annual report(s) required for cure",
+            "entity_types_applicable": [
+              "All listed entities"
+            ],
+            "fee_amount": 30.0,
+            "fee_variables": [
+              {
+                "per_missing_report": true
+              }
+            ],
+            "notes": "Each missed annual report must be filed and paid at $30 per report."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": true,
+        "notes": "Louisiana uses the geauxBIZ portal to process reinstatements. Registered agent changes may be incorporated into the annual report portion of the reinstatement."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Minnesota",
+    "filing_type": "Reinstatement / Cure Delinquency",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Reinstatement — Business Corporation (Form: Reinstatement BC)",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Foreign Corporation (revoked)"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Corporation reinstatement filing fee",
+            "entity_types_applicable": [
+              "Domestic Corporation"
+            ],
+            "fee_amount": 45.0,
+            "fee_variables": [],
+            "notes": "All past-due annual renewals must be completed before reinstatement is accepted."
+          },
+          {
+            "scenario_name": "Foreign corporation reinstatement filing fee",
+            "entity_types_applicable": [
+              "Foreign Corporation"
+            ],
+            "fee_amount": 70.0,
+            "fee_variables": [],
+            "notes": "Foreign entities must also correct any missing annual renewals."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": true,
+        "notes": "Minnesota uses an online reinstatement process through the Business & Liens system."
+      },
+      {
+        "form_name": "Reinstatement — LLC (Form: Limited Liability Company Reinstatement)",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "LLC reinstatement filing fee",
+            "entity_types_applicable": [
+              "Domestic LLC"
+            ],
+            "fee_amount": 25.0,
+            "fee_variables": [],
+            "notes": "All missing annual renewals must be filed before reinstatement."
+          },
+          {
+            "scenario_name": "Foreign LLC reinstatement filing fee",
+            "entity_types_applicable": [
+              "Foreign LLC"
+            ],
+            "fee_amount": 70.0,
+            "fee_variables": [],
+            "notes": "Foreign entities must clear all delinquent filings."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": true,
+        "notes": "Minnesota allows RA changes during reinstatement through its online portal."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Nevada",
+    "filing_type": "Reinstatement / Cure Delinquency",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Reinstatement / Revival Packet (Form 705 - 'Reinstatement and Annual List')",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Domestic LLC",
+          "Domestic LP",
+          "Domestic LLP",
+          "Foreign Corporation",
+          "Foreign LLC"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Reinstatement filing fee",
+            "entity_types_applicable": [
+              "All entities"
+            ],
+            "fee_amount": 300.0,
+            "fee_variables": [],
+            "notes": "Base reinstatement fee required by Nevada Revised Statutes."
+          },
+          {
+            "scenario_name": "Past-due annual list fees",
+            "entity_types_applicable": [
+              "All entities"
+            ],
+            "fee_amount": null,
+            "fee_variables": [
+              {
+                "per_missing_annual_list": true
+              }
+            ],
+            "notes": "Annual list fees vary by entity type (e.g., $150–$650 for corporations). All must be paid for each delinquent year."
+          },
+          {
+            "scenario_name": "State business license – reinstatement",
+            "entity_types_applicable": [
+              "All entities"
+            ],
+            "fee_amount": null,
+            "fee_variables": [
+              {
+                "business_license_fee_per_year": true
+              }
+            ],
+            "notes": "Nevada requires business license renewal for every lapsed year ($200–$500 depending on entity type)."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": true,
+        "notes": "Reinstatements in Nevada are performed through SilverFlume. Registered agent changes can be incorporated into the reinstatement filing."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "North Carolina",
+    "filing_type": "Reinstatement / Cure Delinquency",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Application for Reinstatement Following Administrative Dissolution (Form BE-3)",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Domestic Nonprofit Corporation"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Reinstatement filing fee",
+            "entity_types_applicable": [
+              "Domestic Corporation",
+              "Domestic Nonprofit"
+            ],
+            "fee_amount": 100.0,
+            "fee_variables": [],
+            "notes": "All delinquent annual reports must be filed before reinstatement is accepted."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": false,
+        "notes": "NC requires corporate entities to clear delinquent annual reports. A separate registered agent form is not required if RA info is updated on the reinstatement."
+      },
+      {
+        "form_name": "Reinstatement for LLC (Online Only – NC SOS Portal)",
+        "applies_to_entities": [
+          "Domestic LLC"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "LLC reinstatement fee",
+            "entity_types_applicable": [
+              "Domestic LLC"
+            ],
+            "fee_amount": 200.0,
+            "fee_variables": [],
+            "notes": "Annual report penalties and missed filings must be brought current first."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": true,
+        "notes": "NC LLC reinstatement is exclusively online. RA information can be updated during reinstatement."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Pennsylvania",
+    "filing_type": "Reinstatement / Cure Delinquency",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Application for Reinstatement (DSCB:15-13402)",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Foreign Corporation"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Reinstatement filing fee",
+            "entity_types_applicable": [
+              "Domestic Corporation",
+              "Foreign Corporation"
+            ],
+            "fee_amount": 70.0,
+            "fee_variables": [],
+            "notes": "Business corporations must resolve all delinquent reports and tax clearances before reinstatement."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": false,
+        "notes": "Requires tax clearance from Pennsylvania Department of Revenue and Department of Labor & Industry when applicable."
+      },
+      {
+        "form_name": "Application for Reinstatement — LLC (DSCB:15-8822)",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "LLC reinstatement fee",
+            "entity_types_applicable": [
+              "Domestic LLC",
+              "Foreign LLC"
+            ],
+            "fee_amount": 125.0,
+            "fee_variables": [],
+            "notes": "LLCs must submit missing annual certificates if required."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": false,
+        "notes": "LLCs are reinstated by paper or online filing; RA changes allowed on the form."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Tennessee",
+    "filing_type": "Reinstatement / Cure Delinquency",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Application for Reinstatement Following Administrative Dissolution (Form SS-4440)",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Domestic Nonprofit Corporation"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Corporate reinstatement filing fee",
+            "entity_types_applicable": [
+              "Domestic Corporation"
+            ],
+            "fee_amount": 70.0,
+            "fee_variables": [],
+            "notes": "Tennessee requires all past-due annual reports (typically $20 each) before processing reinstatement."
+          },
+          {
+            "scenario_name": "Nonprofit reinstatement fee",
+            "entity_types_applicable": [
+              "Domestic Nonprofit Corporation"
+            ],
+            "fee_amount": 20.0,
+            "fee_variables": [],
+            "notes": "Nonprofits pay a lower reinstatement fee; delinquent reports must still be filed."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": false,
+        "notes": "Form SS-4440 allows registered agent updates; Tennessee may require tax compliance depending on the entity."
+      },
+      {
+        "form_name": "LLC Reinstatement (Online Only — TN Business Services Portal)",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "LLC reinstatement fee",
+            "entity_types_applicable": [
+              "Domestic LLC",
+              "Foreign LLC"
+            ],
+            "fee_amount": 200.0,
+            "fee_variables": [],
+            "notes": "Each missing annual report requires a $50 filing fee."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": true,
+        "portal_only": true,
+        "notes": "Tennessee processes LLC reinstatement exclusively online; RA/RO may be updated during the reinstatement workflow."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Washington",
+    "filing_type": "Reinstatement / Cure Delinquency",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Online Reinstatement / Reactivate Business – Corporations and Charities Filing System (CCFS)",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Foreign Corporation",
+          "Domestic LLC",
+          "Foreign LLC",
+          "Domestic LP",
+          "Foreign LP",
+          "Domestic Nonprofit Corporation",
+          "Foreign Nonprofit Corporation"
+        ],
+        "fee_scenarios": [
+          {
+            "scenario_name": "Reinstatement – profit entities (corporations, LLCs, LPs)",
+            "entity_types_applicable": [
+              "Domestic Corporation",
+              "Foreign Corporation",
+              "Domestic LLC",
+              "Foreign LLC",
+              "Domestic LP",
+              "Foreign LP"
+            ],
+            "fee_amount": 140.0,
+            "fee_variables": [
+              {
+                "variable_name": "delinquent_filing_fees",
+                "variable_type": "per_year",
+                "description": "All past-due annual report fees and any associated penalties are added to the base reinstatement fee."
+              }
+            ],
+            "notes": "Filed entirely online via CCFS using the 'Reactivate Business' function. Reinstatement is only available within a statutory window after administrative dissolution."
+          },
+          {
+            "scenario_name": "Reinstatement – nonprofit corporations",
+            "entity_types_applicable": [
+              "Domestic Nonprofit Corporation",
+              "Foreign Nonprofit Corporation"
+            ],
+            "fee_amount": null,
+            "fee_variables": [
+              {
+                "variable_name": "nonprofit_reinstatement_fee",
+                "variable_type": "lookup",
+                "description": "Nonprofit reinstatement fee determined by current Washington Corporations & Charities Division schedule."
+              },
+              {
+                "variable_name": "delinquent_filing_fees",
+                "variable_type": "per_year",
+                "description": "All past-due annual report fees and penalties for nonprofit entities."
+              }
+            ],
+            "notes": "Nonprofit entities also use the CCFS reinstatement workflow; the exact reinstatement fee varies and must be confirmed against the current nonprofit fee schedule."
+          }
+        ],
+        "ra_ro_update_allowed_in_reinstatement": false,
+        "portal_only": true,
+        "notes": "Reinstatement/reactivation is submitted online; to change registered agent/office, a separate Statement of Change of Registered Agent/Office must be filed (which may be attached to the reinstatement package but is a distinct filing)."
+      }
+    ]
+  }
+]

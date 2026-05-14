@@ -1,0 +1,58 @@
+{
+  "jurisdiction": "ID",
+  "filing_type": "STATE_REGISTRATION",
+  "scenarios": [
+    {
+      "key": "id-llc-domestic-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 104,
+      "total_state_fee": 104,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 15 days (Online)"
+    },
+    {
+      "key": "id-llc-domestic-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 145,
+      "total_state_fee": 145,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited 1 day (Online)"
+    },
+    {
+      "key": "id-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 104,
+      "total_state_fee": 104,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 15 days (Online)"
+    },
+    {
+      "key": "id-llc-foreign-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 145,
+      "total_state_fee": 145,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited 1 day (Online)"
+    }
+  ]
+}

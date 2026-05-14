@@ -1,0 +1,598 @@
+{
+  "jurisdiction": "FL",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "fl-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "total_state_fee": 70,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Base registration fee only; optional Certificate of Status ($8.75) and Certified Copy (minimum $8.75) may be added."
+    },
+    {
+      "key": "fl-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 78.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with Certificate of Status; same add-on fee as other corporations."
+    },
+    {
+      "key": "fl-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certified_copy_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 78.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with Certified Copy only; Certificate of Status not ordered."
+    },
+    {
+      "key": "fl-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 87.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with both Certificate of Status and Certified Copy requested with the application."
+    },
+    {
+      "key": "fl-corporation-foreign-standard-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 70,
+      "total_state_fee": 70,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Base registration fee; no official expedited processing is available from the Division."
+    },
+    {
+      "key": "fl-corporation-foreign-standard-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 78.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person filing with Certificate of Status; no separate expedite fee is available."
+    },
+    {
+      "key": "fl-corporation-foreign-standard-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certified_copy_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 78.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person filing with Certified Copy only; additional per-page charges may apply above 8 pages."
+    },
+    {
+      "key": "fl-corporation-foreign-standard-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 87.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person filing with both Certificate of Status and Certified Copy; Florida does not offer expedited processing tiers."
+    },
+    {
+      "key": "fl-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "total_state_fee": 70,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Base filing fee only for foreign not-for-profit corporations."
+    },
+    {
+      "key": "fl-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 78.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with Certificate of Status; same add-on fee as for profit corporations."
+    },
+    {
+      "key": "fl-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certified_copy_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 78.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with Certified Copy only."
+    },
+    {
+      "key": "fl-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 87.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with both Certificate of Status and Certified Copy."
+    },
+    {
+      "key": "fl-nonprofit-foreign-standard-in_person",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 70,
+      "total_state_fee": 70,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Base filing fee only; no expedited processing option from the Division."
+    },
+    {
+      "key": "fl-nonprofit-foreign-standard-in_person",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 78.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person filing with Certificate of Status; same fee as mail."
+    },
+    {
+      "key": "fl-nonprofit-foreign-standard-in_person",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certified_copy_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 78.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person filing with Certified Copy only."
+    },
+    {
+      "key": "fl-nonprofit-foreign-standard-in_person",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 87.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person filing with both Certificate of Status and Certified Copy; no expedite option."
+    },
+    {
+      "key": "fl-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 125,
+      "total_state_fee": 125,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Includes $100.00 filing fee plus $25.00 registered agent designation; no optional certificates requested."
+    },
+    {
+      "key": "fl-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 125,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 130,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with Certificate of Status."
+    },
+    {
+      "key": "fl-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 125,
+      "additional_fees": [
+        {
+          "description": "certified_copy_addon",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with Certified Copy only."
+    },
+    {
+      "key": "fl-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 125,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 5
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 160,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with both Certificate of Status and Certified Copy."
+    },
+    {
+      "key": "fl-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 125,
+      "total_state_fee": 125,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing via Sunbiz; same base fee as paper. Optional Certificate of Status ($5.00) and Certified Copy ($30.00) may be requested as add-ons or separate transactions."
+    },
+    {
+      "key": "fl-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 125,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 130,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing with Certificate of Status."
+    },
+    {
+      "key": "fl-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 125,
+      "additional_fees": [
+        {
+          "description": "certified_copy_addon",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing with Certified Copy only."
+    },
+    {
+      "key": "fl-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 125,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 5
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 160,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing with both Certificate of Status and Certified Copy; Florida does not offer expedited processing."
+    },
+    {
+      "key": "fl-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 1000,
+      "total_state_fee": 1000,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Base filing for Florida or foreign LP/LLLP includes $965.00 filing fee plus $35.00 registered agent designation."
+    },
+    {
+      "key": "fl-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 1000,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 1008.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with Certificate of Status."
+    },
+    {
+      "key": "fl-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 1000,
+      "additional_fees": [
+        {
+          "description": "certified_copy_addon",
+          "amount": 52.5
+        }
+      ],
+      "total_state_fee": 1052.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with Certified Copy only."
+    },
+    {
+      "key": "fl-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 1000,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 52.5
+        }
+      ],
+      "total_state_fee": 1061.25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail filing with both Certificate of Status and Certified Copy."
+    },
+    {
+      "key": "fl-lp-foreign-standard-in_person",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 1000,
+      "total_state_fee": 1000,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Base LP/LLLP filing in person; Florida does not provide expedited tiers."
+    },
+    {
+      "key": "fl-lp-foreign-standard-in_person",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 1000,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        }
+      ],
+      "total_state_fee": 1008.75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person filing with Certificate of Status."
+    },
+    {
+      "key": "fl-lp-foreign-standard-in_person",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 1000,
+      "additional_fees": [
+        {
+          "description": "certified_copy_addon",
+          "amount": 52.5
+        }
+      ],
+      "total_state_fee": 1052.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person filing with Certified Copy only."
+    },
+    {
+      "key": "fl-lp-foreign-standard-in_person",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 1000,
+      "additional_fees": [
+        {
+          "description": "certificate_of_status_addon",
+          "amount": 8.75
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 52.5
+        }
+      ],
+      "total_state_fee": 1061.25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person filing with both Certificate of Status and Certified Copy; no expedite option from the state."
+    }
+  ]
+}

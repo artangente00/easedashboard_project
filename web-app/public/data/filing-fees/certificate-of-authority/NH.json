@@ -1,0 +1,58 @@
+{
+  "jurisdiction": "NH",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "nh-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard mailed or in-person filing for foreign corporation qualification."
+    },
+    {
+      "key": "nh-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 102,
+      "total_state_fee": 102,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing via QuickStart portal; $2 online convenience fee added."
+    },
+    {
+      "key": "nh-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard mailed or in-person filing for foreign LLC registration."
+    },
+    {
+      "key": "nh-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 102,
+      "total_state_fee": 102,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing via QuickStart portal; $2 online convenience fee added."
+    }
+  ]
+}

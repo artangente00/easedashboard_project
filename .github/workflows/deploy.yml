@@ -1,0 +1,284 @@
+name: Build & Deploy to ECS
+
+on:
+  push:
+    branches: [main]
+
+# Serialize prod deploys so two near-simultaneous merges to main can't
+# race on the ECR `:latest` tag. The 2026-05-07 incident: PR #227 and
+# #228 merged ~2 sec apart, both deploys built in parallel, and the
+# slower-finishing build (#227) ended up overwriting #228's `:latest`
+# tag in ECR — leaving prod running #227's image without #228's CSRF
+# middleware. `cancel-in-progress: false` because we want every commit
+# on main to actually deploy, just one-at-a-time.
+concurrency:
+  group: deploy-prod
+  cancel-in-progress: false
+
+env:
+  AWS_REGION: us-east-1
+  ECR_REGISTRY: 038329057502.dkr.ecr.us-east-1.amazonaws.com
+  ECS_CLUSTER: ease-dashboard
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  syntax-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Python syntax check
+        run: |
+          cd backend
+          python3 - << 'PYEOF'
+          import ast, glob, sys
+          bad = []
+          files = list(glob.glob('app/**/*.py', recursive=True))
+          for f in files:
+              try:
+                  ast.parse(open(f).read())
+              except SyntaxError as e:
+                  bad.append(str(f) + ': ' + str(e))
+          if bad:
+              for b in bad:
+                  print(b)
+              sys.exit(1)
+          print('All ' + str(len(files)) + ' Python files OK')
+          PYEOF
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: TypeScript check
+        run: cd web-app && npm ci --prefer-offline && npx tsc --noEmit || true
+
+  build-deploy:
+    needs: syntax-check
+    # Native arm64 runner — drops build time from ~45 min (QEMU cross-compile)
+    # to ~10-15 min. Docker builds now run at native speed instead of emulated.
+    # If this runner label ever becomes unavailable, revert to ubuntu-latest
+    # + QEMU; see docs/status/deploy-time-arm-native.md.
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+
+      # No QEMU needed on a native arm64 runner.
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+
+      - name: Login to ECR
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Ensure Worker CloudWatch log group exists
+        run: |
+          aws logs create-log-group --log-group-name /ecs/ease-dashboard-worker --region us-east-1 2>/dev/null || true
+
+      - name: Build and push API
+        uses: docker/build-push-action@v5
+        with:
+          context: backend
+          platforms: linux/arm64
+          push: true
+          tags: |
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-api:${{ github.sha }}
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-api:latest
+          cache-from: type=registry,ref=${{ env.ECR_REGISTRY }}/ease-dashboard-api:latest
+          cache-to: type=inline
+
+      - name: Build and push Frontend
+        uses: docker/build-push-action@v5
+        with:
+          context: web-app
+          platforms: linux/arm64
+          push: true
+          # Bake the deploy SHA into the bundle so Sentry can pin every
+          # client/server/edge error to a specific release. NEXT_PUBLIC_*
+          # values are inlined at build time — runtime env can't override.
+          build-args: |
+            NEXT_PUBLIC_GIT_SHA=${{ github.sha }}
+          tags: |
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-frontend:${{ github.sha }}
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-frontend:latest
+          cache-from: type=registry,ref=${{ env.ECR_REGISTRY }}/ease-dashboard-frontend:latest
+          cache-to: type=inline
+
+      - name: Build and push Worker
+        uses: docker/build-push-action@v5
+        with:
+          context: backend
+          file: backend/Dockerfile.worker
+          platforms: linux/arm64
+          push: true
+          tags: |
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-worker:${{ github.sha }}
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-worker:latest
+          cache-from: type=registry,ref=${{ env.ECR_REGISTRY }}/ease-dashboard-worker:latest
+          cache-to: type=inline
+
+      - name: Run Alembic migration
+        run: |
+          python3 - << 'PYEOF'
+          import boto3, time, sys
+          ecs = boto3.client('ecs', region_name='us-east-1')
+          logs_client = boto3.client('logs', region_name='us-east-1')
+          resp = ecs.run_task(
+              cluster='ease-dashboard',
+              taskDefinition='ease-dashboard-api',
+              launchType='FARGATE',
+              networkConfiguration={'awsvpcConfiguration': {
+                  'subnets': ['subnet-0cb9db2eaea4378f0'],
+                  'securityGroups': ['sg-00424b6658d40047b'],
+                  'assignPublicIp': 'ENABLED'
+              }},
+              overrides={'containerOverrides': [{'name': 'api', 'command': [
+                  'sh', '-c', 'cd /app && python fix_alembic_heads.py && alembic upgrade head 2>&1'
+              ]}]}
+          )
+          task_arn = resp['tasks'][0]['taskArn']
+          task_id = task_arn.split('/')[-1]
+          print('Migration task: ' + task_id)
+          for _ in range(30):
+              time.sleep(10)
+              t = ecs.describe_tasks(cluster='ease-dashboard', tasks=[task_arn])['tasks'][0]
+              if t['lastStatus'] == 'STOPPED':
+                  code = next((c.get('exitCode', 1) for c in t['containers'] if c['name'] == 'api'), 1)
+                  print('Migration exit=' + str(code))
+                  # Fetch CloudWatch logs so migration errors are visible in GH Actions
+                  try:
+                      time.sleep(5)
+                      log_group = '/ecs/ease-dashboard-api'
+                      stream_name = 'api/api/' + task_id
+                      events = logs_client.get_log_events(
+                          logGroupName=log_group,
+                          logStreamName=stream_name,
+                          startFromHead=True,
+                          limit=150
+                      )
+                      print('=== Migration Logs ===')
+                      for ev in events.get('events', []):
+                          print(ev['message'].rstrip())
+                      print('=== End Migration Logs ===')
+                  except Exception as e:
+                      print('Could not fetch migration logs: ' + str(e))
+                  sys.exit(code)
+          print('Migration timed out after 300s')
+          sys.exit(1)
+          PYEOF
+
+      - name: Deploy API, Frontend, and Worker services
+        run: |
+          python3 - << 'PYEOF'
+          import boto3, json
+          ecs = boto3.client('ecs', region_name='us-east-1')
+          logs = boto3.client('logs', region_name='us-east-1')
+
+          # Deploy API and Frontend (existing task definitions)
+          for family, svc in [('ease-dashboard-api', 'ease-dashboard-api'), ('ease-dashboard-frontend', 'ease-dashboard-frontend')]:
+              td = ecs.describe_task_definition(taskDefinition=family)['taskDefinition']
+              new = ecs.register_task_definition(
+                  family=family,
+                  containerDefinitions=td['containerDefinitions'],
+                  taskRoleArn=td.get('taskRoleArn', ''),
+                  executionRoleArn=td['executionRoleArn'],
+                  networkMode=td['networkMode'],
+                  requiresCompatibilities=td['requiresCompatibilities'],
+                  cpu=td['cpu'],
+                  memory=td['memory'],
+                  runtimePlatform=td.get('runtimePlatform', {})
+              )
+              rev = new['taskDefinition']['revision']
+              ecs.update_service(
+                  cluster='ease-dashboard',
+                  service=svc,
+                  taskDefinition=family + ':' + str(rev),
+                  forceNewDeployment=True
+              )
+              print(family + ':' + str(rev) + ' deploying')
+
+          # Deploy Worker — register task def from JSON, then create or update service
+          worker_family = 'ease-dashboard-worker'
+          with open('backend/worker/task-definition.json') as f:
+              worker_td = json.load(f)
+          new_td = ecs.register_task_definition(**worker_td)
+          worker_rev = new_td['taskDefinition']['revision']
+          print(worker_family + ':' + str(worker_rev) + ' registered')
+
+          # Check if worker service exists; create if not, update if yes
+          try:
+              svcs = ecs.describe_services(cluster='ease-dashboard', services=[worker_family])
+              active = [s for s in svcs['services'] if s['status'] == 'ACTIVE']
+              if active:
+                  ecs.update_service(
+                      cluster='ease-dashboard',
+                      service=worker_family,
+                      taskDefinition=worker_family + ':' + str(worker_rev),
+                      forceNewDeployment=True
+                  )
+                  print(worker_family + ':' + str(worker_rev) + ' deploying (update)')
+              else:
+                  raise Exception('no active service')
+          except Exception:
+              ecs.create_service(
+                  cluster='ease-dashboard',
+                  serviceName=worker_family,
+                  taskDefinition=worker_family + ':' + str(worker_rev),
+                  desiredCount=1,
+                  launchType='FARGATE',
+                  networkConfiguration={'awsvpcConfiguration': {
+                      'subnets': ['subnet-0cb9db2eaea4378f0'],
+                      'securityGroups': ['sg-00424b6658d40047b'],
+                      'assignPublicIp': 'ENABLED'
+                  }}
+              )
+              print(worker_family + ':' + str(worker_rev) + ' deploying (created)')
+          PYEOF
+
+      - name: Wait for API service to stabilize
+        run: |
+          python3 - << 'PYEOF'
+          import boto3, time, sys
+          ecs = boto3.client('ecs', region_name='us-east-1')
+          deadline = time.time() + 600  # 10 min
+          while time.time() < deadline:
+              svc = ecs.describe_services(cluster='ease-dashboard', services=['ease-dashboard-api'])['services'][0]
+              primary = [d for d in svc['deployments'] if d['status'] == 'PRIMARY'][0]
+              if primary.get('rolloutState') == 'COMPLETED' and primary['runningCount'] >= 1:
+                  print('API stable at ' + primary['taskDefinition'].split('/')[-1])
+                  sys.exit(0)
+              if primary.get('rolloutState') == 'FAILED':
+                  print('API rollout FAILED')
+                  sys.exit(1)
+              print('  waiting: state=' + primary.get('rolloutState', '?') + ' running=' + str(primary['runningCount']))
+              time.sleep(15)
+          print('API did not stabilize within 600s')
+          sys.exit(1)
+          PYEOF
+
+      - name: Preflight — /healthz/deep
+        run: |
+          # Probe every external dep (Cognito, Secrets Manager, Mailgun, DB+RLS, S3, env).
+          # Non-200 here means the freshly-deployed task has an IAM/config drift
+          # that would fail under real user traffic — fail the deploy and alert.
+          for attempt in 1 2 3 4 5; do
+            body=$(curl -s https://easecompliance.ai/api/v1/healthz/deep)
+            code=$(curl -s -o /dev/null -w "%{http_code}" https://easecompliance.ai/api/v1/healthz/deep)
+            echo "attempt $attempt: HTTP $code"
+            echo "$body" | python3 -m json.tool 2>/dev/null || echo "$body"
+            if [ "$code" = "200" ]; then
+              echo "✓ preflight passed"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "✗ preflight failed after 5 attempts"
+          exit 1

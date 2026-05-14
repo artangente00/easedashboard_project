@@ -1,0 +1,396 @@
+{
+  "jurisdiction": "GA",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ga-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        }
+      ],
+      "total_state_fee": 235,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard paper filing with no expedite or add-ons. Same base fee for foreign profit and benefit corporations."
+    },
+    {
+      "key": "ga-corporation-foreign-expedited-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "expedite_2_day",
+          "amount": 60
+        }
+      ],
+      "total_state_fee": 295,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filing with 2-business-day expedited processing. Expedite fee is in addition to filing fee and service charge."
+    },
+    {
+      "key": "ga-corporation-foreign-same_day-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "expedite_same_day",
+          "amount": 275
+        }
+      ],
+      "total_state_fee": 510,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filing with same-day expedited processing. Same-day expedite available only when received before SOS same-day deadline."
+    },
+    {
+      "key": "ga-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "certified_copy_base",
+          "amount": 20
+        }
+      ],
+      "total_state_fee": 255,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filing with certified copy requested. Per-page charges for copies over 25 pages are additional."
+    },
+    {
+      "key": "ga-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "certified_copy_base",
+          "amount": 20
+        },
+        {
+          "description": "per_page",
+          "amount": 0.1
+        }
+      ],
+      "total_state_fee": 255.1,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Example assumes an 8-page filing (no extra per-page amount due because page count is under 25). Per-page surcharge applies if more than 25 pages."
+    },
+    {
+      "key": "ga-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        }
+      ],
+      "total_state_fee": 235,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign profit/benefit corporation Certificate of Authority filed online through eCorp; no additional state expedite fee for online filings."
+    },
+    {
+      "key": "ga-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "certificate_of_existence_addon",
+          "amount": 10
+        }
+      ],
+      "total_state_fee": 245,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online COA filing with a Certificate of Existence requested in the same transaction. No separate expedite tiers for online requests."
+    },
+    {
+      "key": "ga-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        }
+      ],
+      "total_state_fee": 235,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard online filing via the eCorp portal. No formal expedited processing tiers are available for online filings; processing time is typically faster than paper."
+    },
+    {
+      "key": "ga-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        }
+      ],
+      "total_state_fee": 235,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard paper filing for a foreign LLC Certificate of Authority with no expedite or add-ons."
+    },
+    {
+      "key": "ga-llc-foreign-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "expedite_2_day",
+          "amount": 60
+        }
+      ],
+      "total_state_fee": 295,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper foreign LLC COA with 2-day expedited processing."
+    },
+    {
+      "key": "ga-llc-foreign-same_day-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "expedite_same_day",
+          "amount": 275
+        }
+      ],
+      "total_state_fee": 510,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper foreign LLC COA with same-day expedited processing where available (subject to SOS same-day cutoff time)."
+    },
+    {
+      "key": "ga-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        }
+      ],
+      "total_state_fee": 235,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing of a foreign LLC Certificate of Authority via eCorp. No additional state expedite tiers apply to online filings."
+    },
+    {
+      "key": "ga-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        }
+      ],
+      "total_state_fee": 235,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard paper filing for a foreign LP/LLLP Certificate of Authority with no expedite or add-ons."
+    },
+    {
+      "key": "ga-lp-foreign-expedited-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "expedite_2_day",
+          "amount": 60
+        }
+      ],
+      "total_state_fee": 295,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper foreign LP/LLLP COA with 2-day expedited processing."
+    },
+    {
+      "key": "ga-lp-foreign-same_day-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "expedite_same_day",
+          "amount": 275
+        }
+      ],
+      "total_state_fee": 510,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper foreign LP/LLLP COA with same-day expedite where available."
+    },
+    {
+      "key": "ga-llp-foreign-standard-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 200,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        }
+      ],
+      "total_state_fee": 210,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard paper COA filing for foreign LLPs."
+    },
+    {
+      "key": "ga-llp-foreign-expedited-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 200,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "expedite_2_day",
+          "amount": 60
+        }
+      ],
+      "total_state_fee": 270,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper foreign LLP COA with 2-day expedited processing."
+    },
+    {
+      "key": "ga-llp-foreign-same_day-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 200,
+      "additional_fees": [
+        {
+          "description": "service_charge",
+          "amount": 10
+        },
+        {
+          "description": "expedite_same_day",
+          "amount": 275
+        }
+      ],
+      "total_state_fee": 485,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper foreign LLP COA with same-day expedited processing."
+    }
+  ]
+}

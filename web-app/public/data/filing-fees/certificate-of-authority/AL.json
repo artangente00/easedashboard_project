@@ -1,0 +1,139 @@
+{
+  "jurisdiction": "AL",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "al-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "name_reservation",
+          "amount": 25
+        }
+      ],
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same statutory filing fee for foreign business and nonprofit corporations; mail filing with separate required name reservation."
+    },
+    {
+      "key": "al-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "name_reservation",
+          "amount": 25
+        }
+      ],
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing via Secretary of State portal; fee schedule lists the same $150 filing fee for online and paper applications."
+    },
+    {
+      "key": "al-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "name_reservation",
+          "amount": 25
+        }
+      ],
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Professional foreign corporations (business and nonprofit) use this application; same statutory fee as other foreign corporations."
+    },
+    {
+      "key": "al-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "name_reservation",
+          "amount": 25
+        }
+      ],
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filing; fee schedule lists $150 Application for Registration for foreign LLCs; name reservation fee shown separately in general fee schedule."
+    },
+    {
+      "key": "al-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "name_reservation",
+          "amount": 25
+        }
+      ],
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing option lists the same $150 Secretary of State filing fee for foreign LLC applications."
+    },
+    {
+      "key": "al-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "name_reservation",
+          "amount": 25
+        }
+      ],
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Professional foreign LLCs use this application; fee aligns with foreign LLC Application for Registration."
+    },
+    {
+      "key": "al-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "name_reservation",
+          "amount": 25
+        }
+      ],
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper-only filing; same $150 Certificate of Authority fee applies to foreign limited partnerships."
+    }
+  ]
+}

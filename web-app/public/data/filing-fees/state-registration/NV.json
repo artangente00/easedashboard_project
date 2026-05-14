@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "NV",
+  "filing_type": "STATE_REGISTRATION",
+  "scenarios": [
+    {
+      "key": "nv-llc-domestic-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 425,
+      "total_state_fee": 425,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard 30 days(Paper)"
+    },
+    {
+      "key": "nv-llc-domestic-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 550,
+      "total_state_fee": 550,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited 7 days (Paper)"
+    },
+    {
+      "key": "nv-llc-domestic-same_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 436,
+      "total_state_fee": 436,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard 1 day (Online)"
+    },
+    {
+      "key": "nv-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 425,
+      "total_state_fee": 425,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard 30 days(Paper)"
+    },
+    {
+      "key": "nv-llc-foreign-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 550,
+      "total_state_fee": 550,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited 7 days (Paper)"
+    },
+    {
+      "key": "nv-llc-foreign-same_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 436,
+      "total_state_fee": 436,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard 1 day (Online)"
+    }
+  ]
+}

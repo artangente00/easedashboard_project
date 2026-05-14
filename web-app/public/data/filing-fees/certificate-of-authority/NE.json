@@ -1,0 +1,58 @@
+{
+  "jurisdiction": "NE",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ne-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing for foreign corporation or nonprofit certificate of authority."
+    },
+    {
+      "key": "ne-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 110,
+      "total_state_fee": 110,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-office or mailed filing for foreign corporation or nonprofit authority."
+    },
+    {
+      "key": "ne-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing for foreign LLC certificate of authority."
+    },
+    {
+      "key": "ne-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 110,
+      "total_state_fee": 110,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-office or mailed filing for foreign LLC authority."
+    }
+  ]
+}

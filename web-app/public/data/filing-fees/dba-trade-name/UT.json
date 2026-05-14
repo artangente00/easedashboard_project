@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "UT",
+  "filing_type": "DBA_TRADE_NAME",
+  "scenarios": [
+    {
+      "key": "ut-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "DBA filing"
+    },
+    {
+      "key": "ut-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "DBA filing"
+    }
+  ]
+}

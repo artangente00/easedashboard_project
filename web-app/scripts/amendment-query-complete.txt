@@ -1,0 +1,56 @@
+Amendment Filing
+
+[
+
+  {
+
+    "jurisdiction": "Alabama",
+
+    "filing_type": "Amendment-Based RA/RO Change",
+
+    "scenarios": [
+
+      {
+
+        "scenario_name": "No Amendment Pathway for RA/RO Changes",
+
+        "description": "Alabama does not allow changes to the registered agent or registered office to be effected via Articles/Certificates of Amendment. Under Secretary of State guidance, registered agent and registered office information must be changed using the dedicated \"Change of Registered Agent or Registered Office by Entity\" form (or related agent forms). Amendment forms may reference the change for internal consistency, but the RA/RO change in the public records is effected only through the Change of Registered Agent/Registered Office filings, not through amendments.",
+
+        "online_only": false,
+
+        "no_specific_form": true,
+
+        "forms": []
+
+      }
+
+    ]
+
+  },
+
+  {
+
+    "jurisdiction": "Alaska",
+
+    "filing_type": "Amendment-Based RA/RO Change",
+
+    "scenarios": [
+
+      {
+
+        "scenario_name": "No Amendment Pathway for RA/RO Changes",
+
+        "description": "Alaska requires changes to the registered agent or registered agent address to be filed using the \"Change of Registered Agent (Statement of Change)\" forms for each entity type. The Division of Corporations explicitly instructs filers to update registered agent information via the Statement of Change (form 08-409 and related variants), not through Articles of Amendment. Articles of Amendment are used for other changes to the Articles/Certificates, while RA/RO changes are handled only by Statement of Change (and, in practice, sometimes via biennial reports). Because Articles of Amendment do not serve as a recognized method to effect an RA/RO change in the state's records, there is no amendment-based RA/RO pathway.",
+
+        "online_only": false,
+
+        "no_specific_form": true,
+
+        "forms": []
+
+      }
+
+    ]
+
+  }
+]

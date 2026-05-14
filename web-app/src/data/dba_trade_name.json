@@ -1,0 +1,1548 @@
+
+{
+    "jurisdictions": [
+      {
+        "state": "Alabama",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Application to Register Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Standard trade name registration",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 35.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Alaska",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Business Name Registration",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "name_only",
+            "description": "Business name registration only",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "name_plus_license",
+            "description": "Business name registration plus business license",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 125.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": true,
+            "business_license_fee": 125.0,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Arizona",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name registration",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 110.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Arkansas",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Fictitious Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "corp_np_llc_series",
+            "description": "Fictitious name for Corps, NP LLC, and Series LLC",
+            "entity_type": "corp_llc_np_series",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "gp_lp_llp_lllp",
+            "description": "Fictitious name for GP, LP, LLP, LLLP",
+            "entity_type": "gp_lp_llp_lllp",
+            "filing_speed": "standard",
+            "state_fee": 115.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "California",
+        "filing_level": "county",
+        "allows_dba": true,
+        "form_name": "DBA",
+        "not_allowed_reason": null,
+        "special_notes": "Need to inquire about a quote for the specific county needing a fictitious name",
+        "scenarios": [
+          {
+            "scenario_code": "county_quote",
+            "description": "County-level DBA/fictitious name; fee varies by county",
+            "entity_type": "any",
+            "filing_speed": "unknown",
+            "state_fee": null,
+            "county_level": true,
+            "city_level": false,
+            "quote_required": true,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": true,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": true
+          }
+        ]
+      },
+      {
+        "state": "Colorado",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name registration",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 20.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Connecticut",
+        "filing_level": "city",
+        "allows_dba": true,
+        "form_name": "DBA",
+        "not_allowed_reason": null,
+        "special_notes": "Need to inquire about a quote for the specific city needing a fictitious name",
+        "scenarios": [
+          {
+            "scenario_code": "city_quote",
+            "description": "City-level DBA; fee varies by city",
+            "entity_type": "any",
+            "filing_speed": "unknown",
+            "state_fee": null,
+            "county_level": false,
+            "city_level": true,
+            "quote_required": true,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Delaware",
+        "filing_level": "county",
+        "allows_dba": true,
+        "form_name": "Trade Name/Fictitious Name",
+        "not_allowed_reason": null,
+        "special_notes": "Three counties to register in; fee is per county",
+        "scenarios": [
+          {
+            "scenario_code": "per_county",
+            "description": "Trade name/fictitious name, per county (3 counties total)",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 50.0,
+            "county_level": true,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": true
+          }
+        ]
+      },
+      {
+        "state": "District of Columbia",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name Registration",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name registration",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 55.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Florida",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Fictitious Name Registration",
+        "not_allowed_reason": null,
+        "special_notes": "Pricing includes state fee and publication fee for the fictitious name",
+        "scenarios": [
+          {
+            "scenario_code": "standard_includes_publication",
+            "description": "Fictitious name registration including publication",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 178.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": true,
+            "publication_included_in_fee": true,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Georgia",
+        "filing_level": "county",
+        "allows_dba": true,
+        "form_name": null,
+        "not_allowed_reason": null,
+        "special_notes": "Filed at the county level and has a mandatory publication requirement. Company is not filing this in GA at this time; clients can file on their own.",
+        "scenarios": [
+          {
+            "scenario_code": "county_publication_required",
+            "description": "County-level DBA with mandatory publication",
+            "entity_type": "any",
+            "filing_speed": "unknown",
+            "state_fee": null,
+            "county_level": true,
+            "city_level": false,
+            "quote_required": true,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": true,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": true
+          }
+        ]
+      },
+      {
+        "state": "Hawaii",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Standard trade name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 151.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "expedited",
+            "description": "Expedited trade name filing",
+            "entity_type": "any",
+            "filing_speed": "expedited",
+            "state_fee": 171.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Idaho",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Assumed Business Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Assumed business name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 27.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Illinois",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Application to Adopt Assumed Name",
+        "not_allowed_reason": null,
+        "special_notes": "Each year price will change from 2023–2027; base value here is current sample.",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Assumed name adoption (fee varies by year 2023–2027)",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 62.03,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Indiana",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Certificate of Assumed Business Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "np",
+            "description": "Certificate of Assumed Business Name for nonprofit entities",
+            "entity_type": "np",
+            "filing_speed": "standard",
+            "state_fee": 26.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "all_other",
+            "description": "Certificate of Assumed Business Name for all other entities",
+            "entity_type": "any_non_np",
+            "filing_speed": "standard",
+            "state_fee": 30.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Iowa",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Fictitious Name Resolution",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Fictitious name resolution filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 5.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Kansas",
+        "filing_level": "state",
+        "allows_dba": false,
+        "form_name": null,
+        "not_allowed_reason": "Does not allow DBAs or trade names",
+        "special_notes": "",
+        "scenarios": []
+      },
+      {
+        "state": "Kentucky",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Assumed Business Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Assumed business name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 20.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Louisiana",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Standard trade name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 80.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "expedited",
+            "description": "Expedited trade name filing",
+            "entity_type": "any",
+            "filing_speed": "expedited",
+            "state_fee": 130.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Maine",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Statement of Intention to Transact Business under an Assumed or Fictitious Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Standard assumed/fictitious name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 125.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "expedited",
+            "description": "Expedited assumed/fictitious name filing",
+            "entity_type": "any",
+            "filing_speed": "expedited",
+            "state_fee": 175.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Maryland",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 75.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Massachusetts",
+        "filing_level": "city",
+        "allows_dba": true,
+        "form_name": "DBA",
+        "not_allowed_reason": null,
+        "special_notes": "Need to inquire about a quote for the specific city needing a DBA name",
+        "scenarios": [
+          {
+            "scenario_code": "city_quote",
+            "description": "City-level DBA; fee varies by city",
+            "entity_type": "any",
+            "filing_speed": "unknown",
+            "state_fee": null,
+            "county_level": false,
+            "city_level": true,
+            "quote_required": true,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Michigan",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Assumed Name",
+        "not_allowed_reason": null,
+        "special_notes": "Corporations are $10, LLCs are $25",
+        "scenarios": [
+          {
+            "scenario_code": "corp",
+            "description": "Assumed name for corporations",
+            "entity_type": "corp",
+            "filing_speed": "standard",
+            "state_fee": 10.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "llc",
+            "description": "Assumed name for LLCs",
+            "entity_type": "llc",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Minnesota",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Assumed Name",
+        "not_allowed_reason": null,
+        "special_notes": "Publication required; publication in reference county is $230",
+        "scenarios": [
+          {
+            "scenario_code": "standard_with_publication",
+            "description": "Assumed name with separate required publication",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 150.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": true,
+            "publication_included_in_fee": false,
+            "publication_fee": 230.0,
+            "publication_per_county": true
+          }
+        ]
+      },
+      {
+        "state": "Mississippi",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Fictitious Business Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Fictitious business name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Missouri",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Fictitious Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Fictitious name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 7.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Montana",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Assumed Business Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Standard assumed business name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 120.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "expedited",
+            "description": "Expedited assumed business name filing",
+            "entity_type": "any",
+            "filing_speed": "expedited",
+            "state_fee": 140.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "ultra_expedited",
+            "description": "Ultra expedited assumed business name filing",
+            "entity_type": "any",
+            "filing_speed": "ultra_expedited",
+            "state_fee": 220.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Nebraska",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "Publication required; publication in reference county is $150",
+        "scenarios": [
+          {
+            "scenario_code": "standard_with_publication",
+            "description": "Trade name filing with separate required publication",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 100.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": true,
+            "publication_included_in_fee": false,
+            "publication_fee": 150.0,
+            "publication_per_county": true
+          }
+        ]
+      },
+      {
+        "state": "Nevada",
+        "filing_level": "county",
+        "allows_dba": true,
+        "form_name": "DBA",
+        "not_allowed_reason": null,
+        "special_notes": "Need to inquire about a quote for the specific county needing a DBA name",
+        "scenarios": [
+          {
+            "scenario_code": "county_quote",
+            "description": "County-level DBA; fee varies by county",
+            "entity_type": "any",
+            "filing_speed": "unknown",
+            "state_fee": null,
+            "county_level": true,
+            "city_level": false,
+            "quote_required": true,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": true,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": true
+          }
+        ]
+      },
+      {
+        "state": "New Hampshire",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Application for Registration of Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name registration",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 50.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "New Jersey",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Alternate Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Alternate name registration",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 52.5,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "New Mexico",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": null,
+        "not_allowed_reason": null,
+        "special_notes": "$25 for NP, $50 for LLC, $100 for corporations",
+        "scenarios": [
+          {
+            "scenario_code": "np",
+            "description": "Assumed/fictitious name for nonprofits",
+            "entity_type": "np",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "llc",
+            "description": "Assumed/fictitious name for LLCs",
+            "entity_type": "llc",
+            "filing_speed": "standard",
+            "state_fee": 50.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "corp",
+            "description": "Assumed/fictitious name for corporations",
+            "entity_type": "corp",
+            "filing_speed": "standard",
+            "state_fee": 100.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "New York",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Certificate of Assumed Name",
+        "not_allowed_reason": null,
+        "special_notes": "$50 base for LLCs and corporations; depending on county an extra $100 will be applied",
+        "scenarios": [
+          {
+            "scenario_code": "base",
+            "description": "Assumed name base filing fee",
+            "entity_type": "corp_llc",
+            "filing_speed": "standard",
+            "state_fee": 50.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "additional_county_fee",
+            "description": "Additional county-based fee on top of base",
+            "entity_type": "corp_llc",
+            "filing_speed": "standard",
+            "state_fee": 100.0,
+            "county_level": true,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": true
+          }
+        ]
+      },
+      {
+        "state": "North Carolina",
+        "filing_level": "county",
+        "allows_dba": true,
+        "form_name": "Assumed Name",
+        "not_allowed_reason": null,
+        "special_notes": "Filed at county level; example instructions at Wake County. Fee reference: $26.00.",
+        "scenarios": [
+          {
+            "scenario_code": "county_standard",
+            "description": "Assumed name, sample county fee",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 26.0,
+            "county_level": true,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": true
+          }
+        ]
+      },
+      {
+        "state": "North Dakota",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Ohio",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 39.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Oklahoma",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name Report",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name report filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Oregon",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Assumed Business Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Assumed business name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 50.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Pennsylvania",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Fictitious Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Fictitious name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 70.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Puerto Rico",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 150.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Rhode Island",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Fictitious Business Name",
+        "not_allowed_reason": null,
+        "special_notes": "$20 for NP, $50 for LLC and corporations",
+        "scenarios": [
+          {
+            "scenario_code": "np",
+            "description": "Fictitious business name for nonprofits",
+            "entity_type": "np",
+            "filing_speed": "standard",
+            "state_fee": 20.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "llc_corp",
+            "description": "Fictitious business name for LLC and corporations",
+            "entity_type": "llc_corp",
+            "filing_speed": "standard",
+            "state_fee": 50.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "South Carolina",
+        "filing_level": "state",
+        "allows_dba": false,
+        "form_name": null,
+        "not_allowed_reason": "Does not recognize DBAs",
+        "special_notes": "",
+        "scenarios": []
+      },
+      {
+        "state": "South Dakota",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "DBA",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "DBA filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 10.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Tennessee",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Assumed Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Assumed name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 20.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Texas",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Assumed Name Certificate",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Assumed name certificate filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Utah",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "DBA",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "DBA filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 20.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Vermont",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Assumed Business Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Assumed business name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 50.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Virginia",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Certificate of Assumed or Fictitious Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Certificate of assumed or fictitious name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 10.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Washington",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "",
+        "not_allowed_reason": null,
+        "special_notes": "State fee reference: $25.00",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "DBA/assumed name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "West Virginia",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "25 for standard, 50 for expedited",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Standard trade name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 25.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          },
+          {
+            "scenario_code": "expedited",
+            "description": "Expedited trade name filing",
+            "entity_type": "any",
+            "filing_speed": "expedited",
+            "state_fee": 50.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Wisconsin",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name - also called Trademark",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name/Trademark filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 30.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      },
+      {
+        "state": "Wyoming",
+        "filing_level": "state",
+        "allows_dba": true,
+        "form_name": "Trade Name",
+        "not_allowed_reason": null,
+        "special_notes": "",
+        "scenarios": [
+          {
+            "scenario_code": "standard",
+            "description": "Trade name filing",
+            "entity_type": "any",
+            "filing_speed": "standard",
+            "state_fee": 100.0,
+            "county_level": false,
+            "city_level": false,
+            "quote_required": false,
+            "business_license_required": false,
+            "business_license_fee": null,
+            "publication_required": false,
+            "publication_included_in_fee": false,
+            "publication_fee": null,
+            "publication_per_county": false
+          }
+        ]
+      }
+    ]
+  }
+  

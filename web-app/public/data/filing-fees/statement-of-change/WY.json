@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "WY",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "wy-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 0,
+      "total_state_fee": 0,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Wyoming does not charge for RA/RO changes and has no paper form."
+    },
+    {
+      "key": "wy-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 0,
+      "total_state_fee": 0,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Wyoming does not charge for RA/RO changes and has no paper form."
+    },
+    {
+      "key": "wy-lp-standard-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 0,
+      "total_state_fee": 0,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Wyoming does not charge for RA/RO changes and has no paper form."
+    },
+    {
+      "key": "wy-llp-standard-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 0,
+      "total_state_fee": 0,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Wyoming does not charge for RA/RO changes and has no paper form."
+    },
+    {
+      "key": "wy-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 0,
+      "total_state_fee": 0,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Wyoming does not charge for RA/RO changes and has no paper form."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "CT",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "ct-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Connecticut Business Services FAQ states: 'The filing fee is $20.00 for non-stock (non-profit) corporations; $50.00 for all other business entities.' :contentReference[oaicite:25]{index=25}"
+    },
+    {
+      "key": "ct-nonprofit-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Connecticut Business Services FAQ states: 'The filing fee is $20.00 for non-stock (non-profit) corporations; $50.00 for all other business entities.' :contentReference[oaicite:25]{index=25}"
+    },
+    {
+      "key": "ct-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "LLC fee schedule lists 'Change of Agent' for LLCs at $50.00. :contentReference[oaicite:28]{index=28}"
+    },
+    {
+      "key": "ct-llc-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "LLC fee schedule lists 'Change of Agent' for LLCs at $50.00. :contentReference[oaicite:28]{index=28}"
+    },
+    {
+      "key": "ct-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "The general business-entity guidance notes $50 for most entities (other than non-stock). Stock corporations fall in this category. :contentReference[oaicite:29]{index=29}"
+    },
+    {
+      "key": "ct-corporation-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "The general business-entity guidance notes $50 for most entities (other than non-stock). Stock corporations fall in this category. :contentReference[oaicite:29]{index=29}"
+    }
+  ]
+}

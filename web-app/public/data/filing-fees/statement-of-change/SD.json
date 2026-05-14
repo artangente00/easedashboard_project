@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "SD",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "sd-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 10,
+      "total_state_fee": 10,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "South Dakota uses a universal RA/RO change form for all entities."
+    },
+    {
+      "key": "sd-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 10,
+      "total_state_fee": 10,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "South Dakota uses a universal RA/RO change form for all entities."
+    },
+    {
+      "key": "sd-lp-standard-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 10,
+      "total_state_fee": 10,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "South Dakota uses a universal RA/RO change form for all entities."
+    },
+    {
+      "key": "sd-llp-standard-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 10,
+      "total_state_fee": 10,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "South Dakota uses a universal RA/RO change form for all entities."
+    },
+    {
+      "key": "sd-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 10,
+      "total_state_fee": 10,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "South Dakota uses a universal RA/RO change form for all entities."
+    }
+  ]
+}

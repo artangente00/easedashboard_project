@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "CA",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "ca-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Instructions table: 'Initial Filing – Statement of Information Form SI-550 $25.00' and required periodic filing also $25.00 when the statement is due. :contentReference[oaicite:10]{index=10}"
+    },
+    {
+      "key": "ca-corporation-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Instructions table: 'Initial Filing – Statement of Information Form SI-550 $25.00' and required periodic filing also $25.00 when the statement is due. :contentReference[oaicite:10]{index=10}"
+    },
+    {
+      "key": "ca-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Business Entities Fee Schedule: 'Domestic Nonprofit, Credit Union and Consumer Cooperative Corporations (Form SI-100) – initial or biennial statement $20.00'. :contentReference[oaicite:12]{index=12}"
+    },
+    {
+      "key": "ca-nonprofit-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Business Entities Fee Schedule: 'Domestic Nonprofit, Credit Union and Consumer Cooperative Corporations (Form SI-100) – initial or biennial statement $20.00'. :contentReference[oaicite:12]{index=12}"
+    },
+    {
+      "key": "ca-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "LLC-12 instructions: 'Initial Filing ... (Form LLC-12) $20.00'. :contentReference[oaicite:14]{index=14}"
+    },
+    {
+      "key": "ca-llc-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "LLC-12 instructions: 'Initial Filing ... (Form LLC-12) $20.00'. :contentReference[oaicite:14]{index=14}"
+    }
+  ]
+}

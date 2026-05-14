@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "MA",
+  "filing_type": "STATE_REGISTRATION",
+  "scenarios": [
+    {
+      "key": "ma-llc-domestic-same_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 520,
+      "total_state_fee": 520,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 1 day(online)"
+    },
+    {
+      "key": "ma-llc-domestic-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 525,
+      "total_state_fee": 525,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 5 days (Paper)"
+    },
+    {
+      "key": "ma-llc-domestic-same_day-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 545,
+      "total_state_fee": 545,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 1 day (Fax)"
+    },
+    {
+      "key": "ma-llc-foreign-same_day-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 520,
+      "total_state_fee": 520,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 1 day(Fax)"
+    },
+    {
+      "key": "ma-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 525,
+      "total_state_fee": 525,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 5 days (paper)"
+    }
+  ]
+}

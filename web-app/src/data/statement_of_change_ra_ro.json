@@ -1,0 +1,2441 @@
+[
+  {
+    "jurisdiction": "Alabama",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Change of Registered Agent or Registered Office by Entity",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit",
+          "Other business entities required to maintain a registered agent/office"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – change of registered agent and/or registered office by the entity",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All covered entities",
+            "amount": 100.0,
+            "currency": "USD",
+            "notes": "Fee listed as 'Change of Registered Agent or Office by Entity'; no separate expedited fee listed specifically for this filing type on the fee schedule."
+          }
+        ],
+        "notes": "Dedicated RA/RO change form filed by the entity. Fee schedule lists 'Change of Registered Agent or Office by Entity' at $100. :contentReference[oaicite:0]{index=0}"
+      },
+      {
+        "form_name": "Change by Current Agent to Alter Agent’s Name and/or Change Registered Office Address",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit",
+          "Other business entities for which the registered agent is changing its own name and/or office address"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – change by current agent of its name and/or registered office address",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All covered entities",
+            "amount": 100.0,
+            "currency": "USD",
+            "notes": "Fee listed as 'Change by Agent of Agent Name and/or Registered Office Address' at $100; no distinct expedited fee specified on the fee schedule for this filing type."
+          }
+        ],
+        "notes": "Used when the current registered agent files to change the agent’s own name and/or registered office address. :contentReference[oaicite:1]{index=1}"
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Alaska",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Change of Registered Agent (Statement of Change) for All Entity Types (Except Domestic Religious Corporation) (Form 08-409)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit (except domestic religious corporation)",
+          "Business Trust",
+          "Other entities as listed on Alaska Corporations 'Forms by Event'"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – change of registered agent (all covered entities except domestic religious corporation)",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entity types covered by Form 08-409",
+            "amount": 25.0,
+            "currency": "USD",
+            "notes": "Fee table shows 'Change of Registered Agent (Statement of Change) for All Entity Types (Except Domestic Religious Corporation) (PDF) 08-409 $25.00'. :contentReference[oaicite:2]{index=2}"
+          }
+        ],
+        "notes": "Primary RA change form for most Alaska entities. Covers changing from one registered agent to another; RA address is updated via the agent information on this form."
+      },
+      {
+        "form_name": "Change of Registered Agent (Statement of Change) for Domestic Religious Corporation (Form 08-543)",
+        "applies_to_entities": [
+          "Domestic Religious Corporation"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – change of registered agent for domestic religious corporation",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Domestic religious corporations only",
+            "amount": 25.0,
+            "currency": "USD",
+            "notes": "Forms-by-event table lists 'Change of Registered Agent (Statement of Change) for Domestic Religious Corporation (PDF) 08-543 $25.00'. :contentReference[oaicite:3]{index=3}"
+          }
+        ],
+        "notes": "Special RA change form only for domestic religious corporations."
+      },
+      {
+        "form_name": "All Registered Agent Types Mass ADDRESS Change ONLY (Form 08-4701)",
+        "applies_to_entities": [
+          "All entities whose registered agent is making a mass address change"
+        ],
+        "fees": [
+          {
+            "scenario": "Mass address-only change by registered agent (no change of agent, address change only)",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities represented by the agent submitting the mass address change",
+            "amount": 40.0,
+            "currency": "USD",
+            "notes": "Fee table lists 'All Registered Agent Types Mass ADDRESS Change ONLY (PDF) 08-4701 $40.00'. :contentReference[oaicite:4]{index=4}"
+          }
+        ],
+        "notes": "Used by a registered agent to update the address for multiple represented entities at once."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Arizona",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Corporation Statement of Change of Known Place of Business Address, Principal Office Address, or Statutory Agent (Form C016)",
+        "applies_to_entities": [
+          "Domestic Business Corporation",
+          "Foreign Business Corporation",
+          "Other corporation types listed in the C016 instructions"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – change of statutory agent and/or addresses",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All corporations using Form C016",
+            "amount": 0.0,
+            "currency": "USD",
+            "notes": "Form states 'Filing Fee: None (regular processing)'. :contentReference[oaicite:5]{index=5}"
+          },
+          {
+            "scenario": "Expedited service – change of statutory agent and/or addresses",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "expedited",
+            "entity_type_applicability": "All corporations using Form C016 that request standard expedited processing",
+            "amount": 35.0,
+            "currency": "USD",
+            "notes": "Corporation fee schedule lists 'Statement of Change of Known Place of Business Address, Principal Office Address or Statutory Agent – Expedited $35.00'. Same-day/next-day services are available at higher additional fees per the general expedite schedule but are referenced generically in the form instructions. :contentReference[oaicite:6]{index=6}"
+          }
+        ],
+        "notes": "Single corporation form used to change the statutory agent (appointment of new agent, change of existing agent name, or change of agent address) and/or known place of business and principal office."
+      },
+      {
+        "form_name": "LLC Statement of Change of Principal Address or Statutory Agent (Form L020)",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – change of statutory agent and/or principal address",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All LLCs using Form L020",
+            "amount": 5.0,
+            "currency": "USD",
+            "notes": "Form states 'Filing Fee: $5.00 (regular processing)'. :contentReference[oaicite:7]{index=7}"
+          },
+          {
+            "scenario": "Expedited service – change of statutory agent and/or principal address",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "expedited",
+            "entity_type_applicability": "All LLCs using Form L020 that request standard expedited processing",
+            "amount": 35.0,
+            "currency": "USD",
+            "notes": "LLC fee schedule lists 'LLC Statement of Change of Principal Address or Statutory Agent – Expedited $40.00', which is regular fee ($5) plus $35 expedite; we record the $35 expedite add-on as a separate variable. Form instructions also reference additional Same Day/Next Day services at higher prices via the general expedite schedule. :contentReference[oaicite:8]{index=8}"
+          }
+        ],
+        "notes": "Single LLC form used to change statutory agent (new agent, change of agent name, change of agent address) and/or principal address."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Arkansas",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Notice of Change of Registered Agent Information (Form DO-3/DN-04/FN-06/\"ALL\")",
+        "applies_to_entities": [
+          "Corporation – Profit",
+          "Corporation – Nonprofit",
+          "LLC",
+          "General Partnership",
+          "Limited Partnership",
+          "LLP",
+          "Limited Liability Limited Partnership",
+          "Nonfiling / Nonqualifying Entity",
+          "Other business entities maintaining a registered agent"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – change of registered agent information (all filing methods)",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entity types using this form",
+            "amount": 0.0,
+            "currency": "USD",
+            "notes": "Form header includes 'NO FEE' and Northwest/other guidance confirms there is no fee to change registered agent via this form, whether filed online or by paper. :contentReference[oaicite:9]{index=9}"
+          }
+        ],
+        "notes": "Single multi-entity form used for all RA change scenarios in Arkansas. Can be filed online (Corporations Online Filing System) or by paper; no separate RA/RO fee or expedite options."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "California",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Statement of Information (Form SI-550) – Stock, Agricultural Cooperative, and Registered Foreign Corporations",
+        "applies_to_entities": [
+          "Domestic Stock Corporation",
+          "Agricultural Cooperative Corporation",
+          "Registered Foreign Corporation"
+        ],
+        "fees": [
+          {
+            "scenario": "Initial or required periodic Statement of Information – RA/agent change reported when statement is due",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Covered corporations filing initial or annual SI-550",
+            "amount": 25.0,
+            "currency": "USD",
+            "notes": "Instructions table: 'Initial Filing – Statement of Information Form SI-550 $25.00' and required periodic filing also $25.00 when the statement is due. :contentReference[oaicite:10]{index=10}"
+          },
+          {
+            "scenario": "Out-of-cycle 'No Fee Statement' – RA/agent change only, submitted between required filing periods",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Covered corporations submitting SI-550 between required periods solely to update information (including agent for service of process)",
+            "amount": 0.0,
+            "currency": "USD",
+            "notes": "Instructions describe a 'No Fee Statement' submitted before the next required statement is due to update information including changes to the agent for service of process: 'Statement of Information – Form SI-550 No Fee'. :contentReference[oaicite:11]{index=11}"
+          }
+        ],
+        "notes": "California does not have a dedicated RA/RO change form; corporations update the agent for service of process on the Statement of Information (SI-550). The same form is used to update other corporate data."
+      },
+      {
+        "form_name": "Statement of Information (Form SI-100) – Domestic Nonprofit, Credit Union, and Consumer Cooperative Corporations",
+        "applies_to_entities": [
+          "Domestic Nonprofit Corporation",
+          "Domestic Credit Union",
+          "Consumer Cooperative Corporation"
+        ],
+        "fees": [
+          {
+            "scenario": "Initial or required biennial Statement of Information – RA/agent change reported when statement is due",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Nonprofit/other covered corporations filing initial or biennial SI-100",
+            "amount": 20.0,
+            "currency": "USD",
+            "notes": "Business Entities Fee Schedule: 'Domestic Nonprofit, Credit Union and Consumer Cooperative Corporations (Form SI-100) – initial or biennial statement $20.00'. :contentReference[oaicite:12]{index=12}"
+          },
+          {
+            "scenario": "Out-of-cycle amended Statement of Information – RA/agent change only between required filing periods",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Nonprofit/other covered corporations submitting amended SI-100 between periods to report changes",
+            "amount": 0.0,
+            "currency": "USD",
+            "notes": "Same fee schedule states: 'Amended statement (Form SI-200, Form SI-100 or Form SI-CID): Submission of a statement between applicable filing periods to report a change of information – NO FEE.' :contentReference[oaicite:13]{index=13}"
+          }
+        ],
+        "notes": "Nonprofit corporations change the agent for service of process by filing SI-100; there is no separate RA/RO-only form."
+      },
+      {
+        "form_name": "Statement of Information (Form LLC-12) – Limited Liability Companies",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC"
+        ],
+        "fees": [
+          {
+            "scenario": "Initial Statement of Information – RA/agent change reported on the initial statement",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "LLCs filing initial LLC-12",
+            "amount": 20.0,
+            "currency": "USD",
+            "notes": "LLC-12 instructions: 'Initial Filing ... (Form LLC-12) $20.00'. :contentReference[oaicite:14]{index=14}"
+          },
+          {
+            "scenario": "Required periodic (biennial) Statement of Information – RA/agent change reported when statement is due",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "LLCs filing required biennial LLC-12/LLC-12NC",
+            "amount": 20.0,
+            "currency": "USD",
+            "notes": "Same instructions list periodic filing via LLC-12 or LLC-12NC with a $20 fee. :contentReference[oaicite:15]{index=15}"
+          },
+          {
+            "scenario": "Out-of-cycle 'No Fee Statement' – RA/agent change only between required filing periods",
+            "fee_type": "filing",
+            "delivery_method": "online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "LLCs submitting LLC-12 after initial/required filing solely to update information, including agent for service of process",
+            "amount": 0.0,
+            "currency": "USD",
+            "notes": "LLC-12 instructions: 'No Fee Statement – A Statement of Information is submitted after the initial or required filing requirements have been met to update information including changes to the agent for service of process. ... (Form LLC-12) No Fee.' :contentReference[oaicite:16]{index=16}"
+          }
+        ],
+        "notes": "California LLCs change the agent for service of process on the LLC-12 Statement of Information; there is no standalone RA/RO change form."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Colorado",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change Changing the Registered Agent Information",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit",
+          "Other entities that file with the Colorado Secretary of State and maintain a registered agent"
+        ],
+        "fees": [
+          {
+            "scenario": "Online filing – change of registered agent information (all covered entities)",
+            "fee_type": "filing",
+            "delivery_method": "online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities using the online 'Statement of Change Changing the Registered Agent Information' filing",
+            "amount": 10.0,
+            "currency": "USD",
+            "notes": "Colorado fee schedule: 'Statement of Change Changing the Registered Agent Information – Online $10.00; Paper $150.00'. :contentReference[oaicite:17]{index=17}"
+          },
+          {
+            "scenario": "Paper filing – change of registered agent information",
+            "fee_type": "filing",
+            "delivery_method": "paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities using a paper statement of change to update registered agent information",
+            "amount": 150.0,
+            "currency": "USD",
+            "notes": "Same fee schedule lists paper submission at $150.00. :contentReference[oaicite:18]{index=18}"
+          }
+        ],
+        "notes": "RA changes in Colorado are generally filed online as a 'Statement of Change Changing the Registered Agent Information'; there is also a paper option at a much higher fee. No separate RA change forms by entity type."
+      },
+      {
+        "form_name": "Statement of Change Changing the Principal Office Address and the Registered Agent Information",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit",
+          "Other entities that may update both principal office and agent"
+        ],
+        "fees": [
+          {
+            "scenario": "Online filing – change of principal office address and registered agent information",
+            "fee_type": "filing",
+            "delivery_method": "online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities using the combined principal office/RA change filing online",
+            "amount": 10.0,
+            "currency": "USD",
+            "notes": "Fee schedule lists 'Statement of Change Changing the Principal Office Address and the Registered Agent Information – Online $10.00; Paper $150.00'. :contentReference[oaicite:19]{index=19}"
+          },
+          {
+            "scenario": "Paper filing – change of principal office address and registered agent information",
+            "fee_type": "filing",
+            "delivery_method": "paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities filing the combined change by paper",
+            "amount": 150.0,
+            "currency": "USD",
+            "notes": "Same fee schedule lists paper filing fee at $150.00. :contentReference[oaicite:20]{index=20}"
+          }
+        ],
+        "notes": "Used when both the principal office address and registered agent information are being updated in a single filing."
+      },
+      {
+        "form_name": "Statement of Change Changing the Principal Office Address",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Online filing – change of principal office address only (no change to RA)",
+            "fee_type": "filing",
+            "delivery_method": "online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities using the principal office-only change filing",
+            "amount": 10.0,
+            "currency": "USD",
+            "notes": "Included here for completeness of address-change options; fee schedule shows online fee $10.00; paper $150.00. Although it does not itself change RA, it is adjacent to RA change workflows. :contentReference[oaicite:21]{index=21}"
+          },
+          {
+            "scenario": "Paper filing – change of principal office address only",
+            "fee_type": "filing",
+            "delivery_method": "paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities using paper filing for this change",
+            "amount": 150.0,
+            "currency": "USD",
+            "notes": "Paper fee mirrors other statement-of-change filings. :contentReference[oaicite:22]{index=22}"
+          }
+        ],
+        "notes": "Principal-office-only change; included to fully capture how address/agent data are maintained alongside registered agent changes."
+      },
+      {
+        "form_name": "Statement of Change Changing the Registered Agent Information (Mass Change by Commercial Registered Agent)",
+        "applies_to_entities": [
+          "Multiple entities represented by the same commercial registered agent"
+        ],
+        "fees": [
+          {
+            "scenario": "Mass agent change filing – initial filing covering multiple entities",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Commercial registered agents changing information for multiple entities at once",
+            "amount": 50.0,
+            "currency": "USD",
+            "notes": "Fee schedule describes a mass change option with base fee $50.00 plus a per-entity fee. :contentReference[oaicite:23]{index=23}"
+          },
+          {
+            "scenario": "Per-entity add-on fee for each entity included in mass agent change",
+            "fee_type": "per_entity_addon",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Each entity added beyond any base count in a mass change filing",
+            "amount": 1.8,
+            "currency": "USD",
+            "notes": "Fee schedule specifies '$1.80 per entity' in addition to the $50.00 base fee. :contentReference[oaicite:24]{index=24}"
+          }
+        ],
+        "notes": "Used by commercial registered agents to update registered agent information for many entities in a single filing."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Connecticut",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Change of Agent (Foreign – All Entities)",
+        "applies_to_entities": [
+          "Foreign Corporation",
+          "Foreign LLC",
+          "Foreign LP",
+          "Foreign LLP",
+          "Other foreign business entities as specified on the form"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – change of registered agent (most business entities)",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities other than non-stock (nonprofit) corporations",
+            "amount": 50.0,
+            "currency": "USD",
+            "notes": "Connecticut Business Services FAQ states: 'The filing fee is $20.00 for non-stock (non-profit) corporations; $50.00 for all other business entities.' :contentReference[oaicite:25]{index=25}"
+          },
+          {
+            "scenario": "Standard filing – change of registered agent (non-stock / nonprofit corporations)",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Non-stock (nonprofit) corporations",
+            "amount": 20.0,
+            "currency": "USD",
+            "notes": "Same FAQ specifies a reduced $20 fee for non-stock corporations. :contentReference[oaicite:26]{index=26}"
+          }
+        ],
+        "notes": "Representative of 'Change of Agent' forms used for foreign entities; header in the PDF reads 'CHANGE OF AGENT – Foreign (Formed outside of Connecticut) – All Entities'. All foreign entity RA changes use this form. :contentReference[oaicite:27]{index=27}"
+      },
+      {
+        "form_name": "Change of Agent – Domestic Limited Liability Company",
+        "applies_to_entities": [
+          "Domestic LLC"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – domestic LLC change of registered agent",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Domestic LLCs",
+            "amount": 50.0,
+            "currency": "USD",
+            "notes": "LLC fee schedule lists 'Change of Agent' for LLCs at $50.00. :contentReference[oaicite:28]{index=28}"
+          }
+        ],
+        "notes": "Domestic LLC-specific 'CHANGE OF AGENT' form; used to appoint a new agent or change the agent's address."
+      },
+      {
+        "form_name": "Change of Agent – Domestic Stock Corporation",
+        "applies_to_entities": [
+          "Domestic Stock Corporation"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – domestic stock corporation change of registered agent",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Domestic stock corporations",
+            "amount": 50.0,
+            "currency": "USD",
+            "notes": "The general business-entity guidance notes $50 for most entities (other than non-stock). Stock corporations fall in this category. :contentReference[oaicite:29]{index=29}"
+          }
+        ],
+        "notes": "Domestic stock corporations use a corporation-specific 'Change of Agent' form with the same fee as LLCs."
+      },
+      {
+        "form_name": "Change of Agent – Domestic Non-stock (Nonprofit) Corporation",
+        "applies_to_entities": [
+          "Domestic Non-stock (Nonprofit) Corporation"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – domestic non-stock corporation change of registered agent",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Domestic non-stock nonprofit corporations",
+            "amount": 20.0,
+            "currency": "USD",
+            "notes": "FAQ explicitly sets $20.00 as the fee for non-stock (non-profit) corporation Change of Agent filings. :contentReference[oaicite:30]{index=30}"
+          }
+        ],
+        "notes": "Non-stock corporations have a reduced fee for the same RA change function."
+      },
+      {
+        "form_name": "Change of Agent’s Name by Registered Agent – Domestic Limited Liability Company",
+        "applies_to_entities": [
+          "Domestic LLC (agent changing its own name/address)"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – registered agent files to change its own name/address for a domestic LLC",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Domestic LLCs where the RA is initiating the change",
+            "amount": 50.0,
+            "currency": "USD",
+            "notes": "LLC fee schedule lists 'Change of Agent’s address' and 'Change of Agent’s Name by Registered Agent' at $50.00. :contentReference[oaicite:31]{index=31}"
+          }
+        ],
+        "notes": "Used when the registered agent (rather than the entity) files to update its own name or address for an LLC; analogous forms exist for corporations and other entity types."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Delaware",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Certificate of Change of Registered Agent/Registered Office (Corporation)",
+        "applies_to_entities": [
+          "Domestic Business Corporation",
+          "Foreign Business Corporation (qualified in Delaware)"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – corporation change of registered agent and/or registered office",
+            "fee_type": "filing",
+            "delivery_method": "paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Most Delaware corporations",
+            "amount": 50.0,
+            "currency": "USD",
+            "notes": "Delaware fee schedule lists 'Certificate of Change of Registered Agent/Office' with a fee of $50.00 for most corporations. :contentReference[oaicite:32]{index=32}"
+          },
+          {
+            "scenario": "Standard filing – exempt/nonprofit corporation change of registered agent/office",
+            "fee_type": "filing",
+            "delivery_method": "paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Exempt and certain nonprofit corporations",
+            "amount": 5.0,
+            "currency": "USD",
+            "notes": "Fee schedule includes a separate line for 'Certificate of Change of Registered Agent/Office for Exempt Corporation' at $5.00. :contentReference[oaicite:33]{index=33}"
+          },
+          {
+            "scenario": "24-hour expedite – in addition to standard corporation RA change fee",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper",
+            "processing_speed": "24_hour",
+            "entity_type_applicability": "Any corporation RA/RO change certificate requesting 24-hour expedite",
+            "amount": 100.0,
+            "currency": "USD",
+            "notes": "General expedite options in the Division of Corporations fee schedule provide a 24-hour expedite service at $100.00 in addition to the filing fee. :contentReference[oaicite:34]{index=34}"
+          },
+          {
+            "scenario": "Same-day expedite – in addition to standard corporation RA change fee",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper",
+            "processing_speed": "same_day",
+            "entity_type_applicability": "Any corporation RA/RO change certificate requesting same-day service",
+            "amount": 200.0,
+            "currency": "USD",
+            "notes": "Fee schedule lists same-day service at $200.00 in addition to the filing fee. :contentReference[oaicite:35]{index=35}"
+          },
+          {
+            "scenario": "2-hour expedite – in addition to standard corporation RA change fee",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper",
+            "processing_speed": "two_hour",
+            "entity_type_applicability": "Corporation RA/RO change certificates eligible for 2-hour expedite",
+            "amount": 500.0,
+            "currency": "USD",
+            "notes": "Expedite chart lists 2-hour service at $500.00 in addition to the filing fee. :contentReference[oaicite:36]{index=36}"
+          },
+          {
+            "scenario": "1-hour expedite – in addition to standard corporation RA change fee",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper",
+            "processing_speed": "one_hour",
+            "entity_type_applicability": "Corporation RA/RO change certificates eligible for 1-hour expedite",
+            "amount": 1000.0,
+            "currency": "USD",
+            "notes": "Expedite chart lists 1-hour service at $1,000.00 in addition to the filing fee. :contentReference[oaicite:37]{index=37}"
+          }
+        ],
+        "notes": "Standard Delaware corporation RA/RO change document; title varies slightly on templates ('Certificate of Change of Registered Agent and/or Registered Office') but fee schedule refers to 'Certificate of Change of Registered Agent/Office'."
+      },
+      {
+        "form_name": "Certificate of Change of Registered Agent/Registered Office for Exempt Corporation",
+        "applies_to_entities": [
+          "Exempt Corporation",
+          "Certain nonprofit or tax-exempt corporations as defined by Delaware law"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – change of registered agent and/or registered office (exempt corporation)",
+            "fee_type": "filing",
+            "delivery_method": "paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "Exempt corporations",
+            "amount": 5.0,
+            "currency": "USD",
+            "notes": "Fee schedule line reads 'Certificate of Change of Registered Agent/Office for Exempt Corporation – $5.00'. :contentReference[oaicite:38]{index=38}"
+          }
+        ],
+        "notes": "Special reduced-fee version of the Certificate of Change used only by exempt corporations; expedite options follow the same general expedite schedule if requested."
+      },
+      {
+        "form_name": "Certificate of Amendment Changing Only the Registered Office/Agent of Limited Liability Company",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC (qualified in Delaware)"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – LLC change of registered agent and/or registered office only",
+            "fee_type": "filing",
+            "delivery_method": "paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All LLCs using this LLC-specific RA/RO change certificate",
+            "amount": 50.0,
+            "currency": "USD",
+            "notes": "Delaware LLC fee schedule lists a 'Certificate of Amendment Changing Only the Registered Office or Registered Agent' with a $50.00 filing fee. :contentReference[oaicite:39]{index=39}"
+          },
+          {
+            "scenario": "24-hour expedite – in addition to standard LLC RA/RO change fee",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper",
+            "processing_speed": "24_hour",
+            "entity_type_applicability": "Any LLC RA/RO change certificate requesting 24-hour expedite",
+            "amount": 100.0,
+            "currency": "USD",
+            "notes": "LLC filings share the same expedite tiers as corporate filings – 24-hour at $100.00. :contentReference[oaicite:40]{index=40}"
+          },
+          {
+            "scenario": "Same-day expedite – in addition to standard LLC RA/RO change fee",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper",
+            "processing_speed": "same_day",
+            "entity_type_applicability": "Any LLC RA/RO change certificate requesting same-day service",
+            "amount": 200.0,
+            "currency": "USD",
+            "notes": "Same-day expedite listed at $200.00 in the general fee schedule; applies to LLC certificates as well. :contentReference[oaicite:41]{index=41}"
+          },
+          {
+            "scenario": "2-hour expedite – in addition to standard LLC RA/RO change fee",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper",
+            "processing_speed": "two_hour",
+            "entity_type_applicability": "LLC RA/RO change certificates eligible for 2-hour expedite",
+            "amount": 500.0,
+            "currency": "USD",
+            "notes": "Two-hour service is $500.00 in addition to the filing fee. :contentReference[oaicite:42]{index=42}"
+          },
+          {
+            "scenario": "1-hour expedite – in addition to standard LLC RA/RO change fee",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper",
+            "processing_speed": "one_hour",
+            "entity_type_applicability": "LLC RA/RO change certificates eligible for 1-hour expedite",
+            "amount": 1000.0,
+            "currency": "USD",
+            "notes": "One-hour service is $1,000.00 in addition to the filing fee. :contentReference[oaicite:43]{index=43}"
+          }
+        ],
+        "notes": "Used when the only amendment is to change the registered office and/or registered agent of a Delaware LLC; other amendments use different certificates."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Florida",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Articles of Amendment (Used to Change Registered Agent/Registered Office)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Corporation – Amendment to change RA/RO",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": [
+              "Corporation (Domestic or Foreign)"
+            ],
+            "amount": 35.0,
+            "currency": "USD",
+            "notes": "Florida does not have a dedicated RA/RO form. Corporations must file Articles of Amendment unless the change is during annual report season."
+          },
+          {
+            "scenario": "LLC – Amendment to change RA/RO",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": [
+              "LLC (Domestic or Foreign)"
+            ],
+            "amount": 25.0,
+            "currency": "USD",
+            "notes": "LLCs must use Articles of Amendment. No standalone RA/RO form exists."
+          },
+          {
+            "scenario": "Nonprofit – Amendment to change RA/RO",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "entity_type_applicability": [
+              "Nonprofit"
+            ],
+            "amount": 35.0,
+            "currency": "USD",
+            "notes": "Nonprofits must file Articles of Amendment to change RA/RO."
+          },
+          {
+            "scenario": "Annual Report season – RA/RO change",
+            "fee_type": "filing",
+            "delivery_method": "online_only",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities filing annual reports",
+            "amount": 0.0,
+            "currency": "USD",
+            "notes": "RA/RO changes may be made for free on the annual report if filing during the allowed window."
+          }
+        ],
+        "notes": "Florida is an online-driven state. There is NO standalone RA/RO PDF form. Changes are made through Articles of Amendment or during annual report submission."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Georgia",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Annual Registration (Used to Change Registered Agent/Registered Office)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Annual Registration – all business entities",
+            "fee_type": "filing",
+            "delivery_method": "online_only",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All entities",
+            "amount": 50.0,
+            "currency": "USD",
+            "notes": "RA/RO changes can be made during annual registration."
+          }
+        ],
+        "notes": "Georgia no longer provides the old RA/RO PDF forms for most entities. RA/RO changes are made through the Annual Registration system."
+      },
+      {
+        "form_name": "Statement of Change of Registered Agent and/or Registered Office",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – RA/RO change form",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 20.0,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "entity_type_applicability": "All listed entities",
+            "notes": "Used when outside the annual registration period."
+          }
+        ],
+        "notes": "Georgia still maintains a PDF form, but strongly prefers online filing through the corporations portal."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Hawaii",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent or Registered Office (Form X-7)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Partnerships",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – RA/RO change",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard",
+            "amount": 25.0,
+            "currency": "USD",
+            "entity_type_applicability": "All business entities"
+          }
+        ],
+        "notes": "Hawaii uses a single universal RA/RO change form (X-7)."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Idaho",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent/Registered Office",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – online",
+            "fee_type": "filing",
+            "delivery_method": "online",
+            "processing_speed": "standard",
+            "amount": 20.0,
+            "currency": "USD",
+            "entity_type_applicability": "All business entities"
+          },
+          {
+            "scenario": "Paper filing – additional handling",
+            "fee_type": "processing",
+            "delivery_method": "paper",
+            "processing_speed": "standard",
+            "amount": 20.0,
+            "currency": "USD",
+            "entity_type_applicability": "All business entities",
+            "notes": "Paper filings incur an additional $20 manual processing fee."
+          }
+        ],
+        "notes": "Idaho offers both online and paper RA/RO changes, but charges extra for paper handling."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Illinois",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent and/or Registered Office (Form BCA 5.10/5.20)",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Foreign Corporation"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard corporation filing",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "amount": 25.0,
+            "currency": "USD",
+            "processing_speed": "standard"
+          }
+        ],
+        "notes": "Illinois provides corporation-specific RA/RO form."
+      },
+      {
+        "form_name": "LLC Statement of Change of Registered Agent/Registered Office",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC"
+        ],
+        "fees": [
+          {
+            "scenario": "LLC RA/RO change",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 25.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "LLCs use their own RA/RO change form."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Indiana",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Business Entity Report (Used to Update Registered Agent/Office)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Online biennial report – RA/RO update",
+            "fee_type": "filing",
+            "delivery_method": "online",
+            "amount": 31.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Indiana REQUIRES RA/RO changes through the Business Entity Report unless filing an amendment."
+      },
+      {
+        "form_name": "Articles of Amendment (if updating RA/RO outside reporting period)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Corporation amendment filing",
+            "fee_type": "filing",
+            "amount": 30.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "LLC amendment filing",
+            "fee_type": "filing",
+            "amount": 20.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Used only if RA/RO change cannot wait until the Biennial Report."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Iowa",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Office and/or Registered Agent",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – all entities",
+            "fee_type": "filing",
+            "amount": 5.0,
+            "currency": "USD",
+            "delivery_method": "online_or_paper",
+            "processing_speed": "standard"
+          }
+        ],
+        "notes": "Iowa provides a universal RA/RO change form."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Kansas",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Change of Registered Office and/or Registered Agent (Form RA)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Online filing – RA/RO change",
+            "fee_type": "filing",
+            "delivery_method": "online",
+            "amount": 30.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Paper filing – RA/RO change",
+            "fee_type": "filing",
+            "delivery_method": "paper",
+            "amount": 35.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Kansas maintains a universal RA/RO form (Form RA). Online filing is cheaper."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Kentucky",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent/Registered Office (Form RAC)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – RA/RO change for corporations",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 10.0,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "entity_type_applicability": [
+              "Domestic Corporation",
+              "Foreign Corporation"
+            ],
+            "notes": "Corporations pay a reduced flat fee for RA/RO changes."
+          },
+          {
+            "scenario": "Standard filing – RA/RO change for LLCs",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 40.0,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "entity_type_applicability": [
+              "Domestic LLC",
+              "Foreign LLC"
+            ],
+            "notes": "LLC fee structure differs significantly from corporations."
+          },
+          {
+            "scenario": "Standard filing – RA/RO change for nonprofits",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 8.0,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "entity_type_applicability": [
+              "Nonprofit Corporation"
+            ],
+            "notes": "Nonprofit filings are discounted in Kentucky."
+          }
+        ],
+        "notes": "Kentucky uses one universal RA/RO change form (Form RAC) but charges different rates depending on the entity type."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Louisiana",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Change of Registered Office or Agent (Form 71.1)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Partnerships",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Corporation – RA/RO change",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 27.5,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "entity_type_applicability": [
+              "Domestic Corporation",
+              "Foreign Corporation"
+            ]
+          },
+          {
+            "scenario": "LLC – RA/RO change",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 25.0,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "entity_type_applicability": [
+              "Domestic LLC",
+              "Foreign LLC"
+            ]
+          },
+          {
+            "scenario": "Nonprofit corporation – RA/RO change",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 15.0,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "entity_type_applicability": [
+              "Nonprofit Corporation"
+            ]
+          },
+          {
+            "scenario": "Expedited processing – 24-hour",
+            "fee_type": "expedite_addon",
+            "delivery_method": "online_or_paper",
+            "amount": 30.0,
+            "currency": "USD",
+            "processing_speed": "24_hour"
+          },
+          {
+            "scenario": "Expedited processing – 2-hour",
+            "fee_type": "expedite_addon",
+            "delivery_method": "online_or_paper",
+            "amount": 50.0,
+            "currency": "USD",
+            "processing_speed": "two_hour"
+          },
+          {
+            "scenario": "Expedited processing – 1-hour",
+            "fee_type": "expedite_addon",
+            "delivery_method": "online_or_paper",
+            "amount": 75.0,
+            "currency": "USD",
+            "processing_speed": "one_hour"
+          }
+        ],
+        "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Maine",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent or Registered Office (Form CRA)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – corporations (profit or foreign)",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "amount": 35.0,
+            "currency": "USD",
+            "processing_speed": "standard"
+          },
+          {
+            "scenario": "Standard filing – LLCs",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "amount": 35.0,
+            "currency": "USD",
+            "processing_speed": "standard"
+          },
+          {
+            "scenario": "Nonprofit filing",
+            "fee_type": "filing",
+            "delivery_method": "paper_or_online",
+            "amount": 5.0,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "notes": "Nonprofit fee significantly reduced compared to other entities."
+          },
+          {
+            "scenario": "Expedite – 24-hour",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper_or_online",
+            "amount": 50.0,
+            "currency": "USD",
+            "processing_speed": "24_hour"
+          },
+          {
+            "scenario": "Expedite – immediate (same day)",
+            "fee_type": "expedite_addon",
+            "delivery_method": "paper_or_online",
+            "amount": 100.0,
+            "currency": "USD",
+            "processing_speed": "same_day"
+          }
+        ],
+        "notes": "Maine offers two expedite levels. All RA/RO changes use the same CRA form across entity types."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Maryland",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Resolution / Articles of Amendment (Required to Change Registered Agent or Registered Office)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard amendment filing – all entities",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 100.0,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "notes": "Maryland does NOT have a standalone RA/RO form. A resolution/amendment must be filed."
+          },
+          {
+            "scenario": "Expedited – 7 business days",
+            "fee_type": "expedite_addon",
+            "delivery_method": "online_or_paper",
+            "amount": 50.0,
+            "currency": "USD",
+            "processing_speed": "expedited"
+          },
+          {
+            "scenario": "Expedited – same-day processing",
+            "fee_type": "expedite_addon",
+            "delivery_method": "online_or_paper",
+            "amount": 325.0,
+            "currency": "USD",
+            "processing_speed": "same_day",
+            "notes": "Same-day processing in Maryland is among the most expensive in the country."
+          }
+        ],
+        "notes": "Maryland does not provide a RA/RO form; all changes require an amendment. RA accepts must be included with the filing."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Massachusetts",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent/Registered Office",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Foreign Corporation",
+          "Domestic LLC",
+          "Foreign LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – all business entities (online)",
+            "fee_type": "filing",
+            "delivery_method": "online",
+            "amount": 25.0,
+            "currency": "USD",
+            "processing_speed": "standard"
+          },
+          {
+            "scenario": "Paper filing – additional handling fee",
+            "fee_type": "processing",
+            "delivery_method": "paper",
+            "amount": 35.0,
+            "currency": "USD",
+            "processing_speed": "standard",
+            "notes": "Paper filings cost more than online filings in MA."
+          },
+          {
+            "scenario": "Expedited processing",
+            "fee_type": "expedite_addon",
+            "amount": 50.0,
+            "currency": "USD",
+            "processing_speed": "expedited"
+          }
+        ],
+        "notes": "Massachusetts provides a universal statutory RA/RO change form for all domestic and foreign entities."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Michigan",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Certificate of Change of Registered Office or Registered Agent (Form CSCL/CD-520)",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Foreign Corporation"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard corporation filing",
+            "fee_type": "filing",
+            "delivery_method": "online_or_paper",
+            "amount": 5.0,
+            "currency": "USD",
+            "processing_speed": "standard"
+          }
+        ],
+        "notes": "Michigan uses separate forms for corporations and LLCs. Paper and online filing cost the same."
+      },
+      {
+        "form_name": "Certificate of Change of Registered Office or Resident Agent (Form CSCL/CD-715)",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard LLC filing",
+            "fee_type": "filing",
+            "amount": 5.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "LLCs use Form CD-715 for RA/RO changes."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Minnesota",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change (Registered Office Address and/or Registered Agent)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Online filing",
+            "fee_type": "filing",
+            "delivery_method": "online",
+            "amount": 55.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Paper filing",
+            "fee_type": "filing",
+            "delivery_method": "paper",
+            "amount": 35.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Expedite (mandatory for paper filings at walk-in counter)",
+            "fee_type": "expedite_addon",
+            "amount": 50.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Minnesota heavily incentivizes online filings with faster processing."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Mississippi",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Online Business Services Portal Filing (No Standalone RA/RO Form)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "Nonprofit",
+          "LP",
+          "LLP"
+        ],
+        "fees": [
+          {
+            "scenario": "Online RA/RO change – all entities",
+            "fee_type": "filing",
+            "delivery_method": "online_only",
+            "amount": 0.0,
+            "currency": "USD",
+            "notes": "Mississippi requires RA/RO changes via the online portal only; no PDF form and no fee."
+          }
+        ],
+        "notes": "Mississippi is online-only. All RA/RO changes must be made through the SOS filing system. There is no paper form and no fee."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Missouri",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Corporation Statement of Change of Registered Agent and/or Registered Office",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Foreign Corporation"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard corporation RA/RO filing",
+            "fee_type": "filing",
+            "amount": 10.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Corporations use their own form in Missouri."
+      },
+      {
+        "form_name": "LLC Statement of Change of Registered Agent and/or Registered Office (Form LLC-12)",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC"
+        ],
+        "fees": [
+          {
+            "scenario": "LLC RA/RO filing",
+            "fee_type": "filing",
+            "amount": 25.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "LLCs pay more than corporations for RA/RO changes."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Montana",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Online Registered Agent Change Filing (No PDF Form)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Online update – all entities",
+            "fee_type": "filing",
+            "amount": 15.0,
+            "currency": "USD",
+            "delivery_method": "online_only"
+          }
+        ],
+        "notes": "Montana does not provide a downloadable RA/RO form. All changes must be done through the online filing platform."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Nebraska",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent/Registered Office",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – online",
+            "fee_type": "filing",
+            "amount": 30.0,
+            "currency": "USD",
+            "delivery_method": "online"
+          },
+          {
+            "scenario": "Paper filing",
+            "fee_type": "filing",
+            "amount": 30.0,
+            "currency": "USD",
+            "delivery_method": "paper"
+          }
+        ],
+        "notes": "Nebraska charges the same fee whether filed online or on paper."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Nevada",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Registered Agent Acceptance/Statement of Change (Form AR-Change)",
+        "applies_to_entities": [
+          "Corporations",
+          "LLCs",
+          "LPs",
+          "LLPs",
+          "Nonprofit",
+          "Business Trusts"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard RA/RO change – all entities",
+            "fee_type": "filing",
+            "amount": 60.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Expedite – 24-hour",
+            "fee_type": "expedite_addon",
+            "amount": 125.0,
+            "currency": "USD",
+            "processing_speed": "24_hour"
+          },
+          {
+            "scenario": "Expedite – same day",
+            "fee_type": "expedite_addon",
+            "amount": 500.0,
+            "currency": "USD",
+            "processing_speed": "same_day"
+          },
+          {
+            "scenario": "Expedite – 2-hour",
+            "fee_type": "expedite_addon",
+            "amount": 1000.0,
+            "currency": "USD",
+            "processing_speed": "two_hour"
+          },
+          {
+            "scenario": "Expedite – 1-hour",
+            "fee_type": "expedite_addon",
+            "amount": 1500.0,
+            "currency": "USD",
+            "processing_speed": "one_hour"
+          }
+        ],
+        "notes": "Nevada has one of the most aggressive expedite fee schedules in the country. A registered agent acceptance form is always required."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "New Hampshire",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Office or Registered Agent",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – all entities",
+            "fee_type": "filing",
+            "amount": 15.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "NH uses a universal RA/RO form for all entities."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "New Jersey",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Business Amendment Filing (No Dedicated RA/RO Form)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "RA/RO Change via Amendment – all business entities",
+            "fee_type": "filing",
+            "amount": 75.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Expedite – 8.5-hour (same day)",
+            "fee_type": "expedite_addon",
+            "amount": 15.0,
+            "currency": "USD",
+            "processing_speed": "same_day"
+          }
+        ],
+        "notes": "New Jersey does not offer a standalone RA/RO form; all changes must be done through the Business Amendment filing. Fee applies uniformly to all entities."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "New Mexico",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent/Registered Office (Online Only)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Online RA/RO change – all entities",
+            "fee_type": "filing",
+            "delivery_method": "online_only",
+            "amount": 20.0,
+            "currency": "USD",
+            "notes": "New Mexico requires RA/RO changes to be completed online; no paper forms available."
+          }
+        ],
+        "notes": "New Mexico has moved to an online-only portal. All RA/RO changes must be submitted electronically through the Corporations and Business Services system."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "New York",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Certificate of Change (for Corporations)",
+        "applies_to_entities": [
+          "Domestic Corporation",
+          "Foreign Corporation (authorization amendment)"
+        ],
+        "fees": [
+          {
+            "scenario": "Corporation – Certificate of Change",
+            "fee_type": "filing",
+            "amount": 30.0,
+            "currency": "USD",
+            "delivery_method": "online_or_paper"
+          },
+          {
+            "scenario": "Expedited 24-hour service",
+            "fee_type": "expedite_addon",
+            "amount": 25.0,
+            "currency": "USD",
+            "processing_speed": "24_hour"
+          },
+          {
+            "scenario": "Expedited same-day",
+            "fee_type": "expedite_addon",
+            "amount": 75.0,
+            "currency": "USD",
+            "processing_speed": "same_day"
+          },
+          {
+            "scenario": "Expedited 2-hour",
+            "fee_type": "expedite_addon",
+            "amount": 150.0,
+            "currency": "USD",
+            "processing_speed": "two_hour"
+          },
+          {
+            "scenario": "Expedited 1-hour",
+            "fee_type": "expedite_addon",
+            "amount": 150.0,
+            "currency": "USD",
+            "processing_speed": "one_hour"
+          }
+        ],
+        "notes": "Corporations use a dedicated Certificate of Change form for RA/RO updates."
+      },
+      {
+        "form_name": "Certificate of Change (LLC, LP, LLP)",
+        "applies_to_entities": [
+          "Domestic LLC",
+          "Foreign LLC",
+          "LP",
+          "LLP"
+        ],
+        "fees": [
+          {
+            "scenario": "LLC/LP/LLP – Certificate of Change",
+            "fee_type": "filing",
+            "amount": 30.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "All expedited service tiers (same as corporations)",
+            "fee_type": "expedite_addon",
+            "processing_speed": "multi-tier",
+            "amount": null,
+            "currency": "USD",
+            "notes": "LLCs/LPs/LLPs follow NY's general expedite fee structure: 24-hour $25, same-day $75, 2-hour $150, 1-hour $150."
+          }
+        ],
+        "notes": "LLCs and other unincorporated entities use their own variation of the Certificate of Change."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "North Carolina",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Office and/or Registered Agent",
+        "applies_to_entities": [
+          "Corporation",
+          "Nonprofit Corporation",
+          "LLC",
+          "LP",
+          "LLP"
+        ],
+        "fees": [
+          {
+            "scenario": "Corporation RA/RO change",
+            "fee_type": "filing",
+            "amount": 5.0,
+            "currency": "USD",
+            "entity_type_applicability": "Corporation"
+          },
+          {
+            "scenario": "LLC RA/RO change",
+            "fee_type": "filing",
+            "amount": 5.0,
+            "currency": "USD",
+            "entity_type_applicability": "LLC"
+          },
+          {
+            "scenario": "Nonprofit RA/RO change",
+            "fee_type": "filing",
+            "amount": 5.0,
+            "currency": "USD",
+            "entity_type_applicability": "Nonprofit"
+          }
+        ],
+        "notes": "North Carolina charges one of the lowest RA/RO fees in the U.S. ($5)."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Commercial Registered Agent Statement of Change (Mass Update)",
+        "applies_to_entities": [
+          "All entities represented by a commercial RA"
+        ],
+        "fees": [
+          {
+            "scenario": "Mass RA change – commercial agent",
+            "fee_type": "filing",
+            "amount": 10.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Commercial registered agents may update multiple client entities at once."
+      },
+      {
+        "form_name": "Statement of Change of Registered Agent/Office (Single Entity Filing)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – RA/RO change",
+            "fee_type": "filing",
+            "amount": 10.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "ND provides a simple universal RA/RO form."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Ohio",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statutory Agent Update (Form 521)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard agent update filing",
+            "fee_type": "filing",
+            "amount": 25.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Expedited processing – 2 business days",
+            "fee_type": "expedite_addon",
+            "amount": 100.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Expedited processing – 1 business day",
+            "fee_type": "expedite_addon",
+            "amount": 200.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Expedited processing – 4-hour service",
+            "fee_type": "expedite_addon",
+            "amount": 300.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Ohio's expedite fees are high but consistent across entity types."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Oklahoma",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Office/Agent",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Corporation RA/RO change",
+            "fee_type": "filing",
+            "amount": 25.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "LLC RA/RO change",
+            "fee_type": "filing",
+            "amount": 25.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Oklahoma has a universal RA/RO form with flat fees."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Oregon",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Online-Only RA/RO Update (No PDF Form)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Online RA/RO change",
+            "fee_type": "filing",
+            "delivery_method": "online_only",
+            "amount": 0.0,
+            "currency": "USD",
+            "notes": "Oregon charges no fee for RA/RO changes."
+          }
+        ],
+        "notes": "Oregon requires RA/RO changes to be filed online; the state has no RA/RO form and charges no fee."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Pennsylvania",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Office (DSCB:15-1507)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing (all entities)",
+            "fee_type": "filing",
+            "amount": 5.0,
+            "currency": "USD",
+            "notes": "Pennsylvania’s RA/RO filing fee is fixed at $5.00."
+          }
+        ],
+        "notes": "PA uses a single RA/RO change form for all entity types."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Rhode Island",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent/Registered Office",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "All entities – RA/RO change",
+            "fee_type": "filing",
+            "amount": 20.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Rhode Island provides a universal change form for all entity types."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "South Carolina",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Notice of Change of Registered Agent or Registered Office",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Corporation RA/RO filing",
+            "fee_type": "filing",
+            "amount": 10.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "LLC RA/RO filing",
+            "fee_type": "filing",
+            "amount": 10.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "SC uses one form for all entity types. Fees are uniform and low."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "South Dakota",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Office or Registered Agent",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing (corporation or LLC)",
+            "fee_type": "filing",
+            "amount": 10.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "South Dakota uses a universal RA/RO change form for all entities."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Tennessee",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Change of Registered Agent/Office (Form SS-4428)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Corporation RA/RO change",
+            "fee_type": "filing",
+            "amount": 20.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "LLC RA/RO change",
+            "fee_type": "filing",
+            "amount": 20.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Nonprofit RA/RO change",
+            "fee_type": "filing",
+            "amount": 20.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Tennessee uses a single RA/RO change form for all entity types."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Texas",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Office/Agent (Form 401)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard filing – Form 401",
+            "fee_type": "filing",
+            "amount": 15.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Expedited 2-hour service",
+            "fee_type": "expedite_addon",
+            "amount": 500.0,
+            "currency": "USD",
+            "processing_speed": "two_hour"
+          },
+          {
+            "scenario": "Expedited same-day service",
+            "fee_type": "expedite_addon",
+            "amount": 1000.0,
+            "currency": "USD",
+            "processing_speed": "same_day"
+          }
+        ],
+        "notes": "Texas requires Registered Agent consent (Form 401-A). Expedited service is very expensive."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Utah",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Online RA/RO Change Filing (No PDF Form)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Online RA/RO update",
+            "fee_type": "filing",
+            "amount": 15.0,
+            "currency": "USD",
+            "delivery_method": "online_only"
+          }
+        ],
+        "notes": "Utah requires RA/RO changes through its online portal; no paper form exists."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Vermont",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Online Change of Registered Agent/Office (No PDF Form)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "RA/RO change – all entities (online)",
+            "fee_type": "filing",
+            "amount": 25.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Vermont transitioned to an all-online filing system; no standalone PDFs remain available."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Virginia",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Office/Agent",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "All entities – RA/RO change",
+            "fee_type": "filing",
+            "amount": 25.0,
+            "currency": "USD",
+            "notes": "Virginia charges a flat fee regardless of entity type."
+          }
+        ],
+        "notes": "Virginia's RA/RO form is universal for all domestic and foreign entities."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Washington",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Annual Report / Online Filing (No RA/RO Form)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "RA/RO update via Annual Report (all entities)",
+            "fee_type": "filing",
+            "amount": 60.0,
+            "currency": "USD",
+            "notes": "Washington requires RA/RO changes to be done through the annual report or the online system."
+          }
+        ],
+        "notes": "No standalone RA/RO PDF exists; all changes are processed through the online portal or annual report."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "West Virginia",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Change of Registered Agent/Office (Form RA)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard RA/RO change (all entities)",
+            "fee_type": "filing",
+            "amount": 15.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "West Virginia uses a single RA/RO change form for all entities."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Wisconsin",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent/Office",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Corporation – RA/RO filing",
+            "fee_type": "filing",
+            "amount": 10.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "LLC – RA/RO filing",
+            "fee_type": "filing",
+            "amount": 15.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "Wisconsin charges different fees for corporations vs. LLCs."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Wyoming",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Online RA/RO Update (No Standalone PDF)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "RA/RO online update",
+            "fee_type": "filing",
+            "amount": 0.0,
+            "currency": "USD",
+            "notes": "Wyoming does not charge for RA/RO changes and has no paper form."
+          }
+        ],
+        "notes": "All RA/RO changes must be done online; no paper form exists."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "District of Columbia",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": false,
+    "forms": [
+      {
+        "form_name": "Statement of Change of Registered Agent/Office (Form RA-1)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "LP",
+          "LLP",
+          "Nonprofit"
+        ],
+        "fees": [
+          {
+            "scenario": "Standard RA/RO filing",
+            "fee_type": "filing",
+            "amount": 50.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Expedited – 3-day",
+            "fee_type": "expedite_addon",
+            "amount": 50.0,
+            "currency": "USD"
+          },
+          {
+            "scenario": "Expedited – same-day",
+            "fee_type": "expedite_addon",
+            "amount": 100.0,
+            "currency": "USD"
+          }
+        ],
+        "notes": "DC uses a single RA/RO form across all entity types. Expedited options are widely used."
+      }
+    ]
+  },
+  {
+    "jurisdiction": "Puerto Rico",
+    "filing_type": "Change of Registered Agent/Registered Office",
+    "no_specific_form": true,
+    "forms": [
+      {
+        "form_name": "Amendment Filing (Online Only – No RA/RO Form)",
+        "applies_to_entities": [
+          "Corporation",
+          "LLC",
+          "Nonprofit",
+          "LP",
+          "LLP"
+        ],
+        "fees": [
+          {
+            "scenario": "Amendment to change RA/RO",
+            "fee_type": "filing",
+            "amount": 150.0,
+            "currency": "USD",
+            "notes": "Puerto Rico does not provide a standalone RA/RO form; changes must be made via an amendment filing."
+          }
+        ],
+        "notes": "All RA/RO updates are submitted online via the Departamento de Estado portal."
+      }
+    ]
+  }
+]

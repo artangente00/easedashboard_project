@@ -1,0 +1,655 @@
+[
+  {
+    "jurisdiction": "Alabama",
+    "jurisdiction_code": "AL",
+    "state_report": "N/A",
+    "applies_to_entities": [],
+    "when_filing_opens": "N/A",
+    "date_due": "N/A",
+    "frequency": "N/A",
+    "additional_notes": "N/A"
+  },
+  {
+    "jurisdiction": "Alaska",
+    "jurisdiction_code": "AK",
+    "state_report": "Biennial Reports",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Reporting periods open 3 months prior to the due date for online or hardcopy filing.",
+    "date_due": "2-Jan",
+    "frequency": "Biennial",
+    "additional_notes": "If you initially filed/registered in an even numbered year the Biennial Report will be due in January of every even numbered year. If you initially filed in an odd numbered year the Biennial Report will be due in January of every odd numbered year."
+  },
+  {
+    "jurisdiction": "Arizona",
+    "jurisdiction_code": "AZ",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Can be filed up to 30 days prior to due date.",
+    "date_due": "Submit on the anniversary of initial formation or registration.",
+    "frequency": "Annual",
+    "additional_notes": "**Not necessary for LLC's"
+  },
+  {
+    "jurisdiction": "Arkansas",
+    "jurisdiction_code": "AR",
+    "state_report": "Annual Corporation Franchise Tax Report",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "1-May",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "California",
+    "jurisdiction_code": "CA",
+    "state_report": "Statement of Information (Corporations--foreign and domestic)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "Up to 5 months early",
+    "date_due": "Annually by the last day of the anniversary month of incorporation or qualification.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "California",
+    "jurisdiction_code": "CA",
+    "state_report": "Statement of Information (LLCs--foreign and domestic)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "Up to 5 months early",
+    "date_due": "Biennial by the last day of the anniversary month.",
+    "frequency": "Biennial",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Colorado",
+    "jurisdiction_code": "CO",
+    "state_report": "Periodic Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "2 months prior to Periodic Report month.",
+    "date_due": "You can find your reporting month on the entity's Summary page under 'Periodic report month'.",
+    "frequency": "Annual",
+    "additional_notes": "You can file up to 2 months after the Periodic Report month without a penalty."
+  },
+  {
+    "jurisdiction": "Connecticut",
+    "jurisdiction_code": "CT",
+    "state_report": "Annual Report (Corporations)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "30 days prior to due date.",
+    "date_due": "The last business day of the corporation's anniversary month.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Connecticut",
+    "jurisdiction_code": "CT",
+    "state_report": "Annual Report (LLC's)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "31-Mar",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Delaware",
+    "jurisdiction_code": "DE",
+    "state_report": "Annual Report (Domestic Corp)",
+    "applies_to_entities": ["Domestic Corporations"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "1-Mar",
+    "frequency": "Annual",
+    "additional_notes": "No annual report for LLCs, but they have to pay annual franchise tax."
+  },
+  {
+    "jurisdiction": "Delaware",
+    "jurisdiction_code": "DE",
+    "state_report": "Annual Report (Foreign Corp)",
+    "applies_to_entities": ["Foreign Corporations"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "30-Jun",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "District of Columbia",
+    "jurisdiction_code": "DC",
+    "state_report": "Biennial Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "15-Jan",
+    "date_due": "1st biennial report filed by April 1 of the year following the calendar year in which domestic entity was formed or the foreign entity registered to do business.",
+    "frequency": "Biennial",
+    "additional_notes": "Subsequent biennial reports shall be delivered by April 1st of each 2nd calendar year thereafter."
+  },
+  {
+    "jurisdiction": "Florida",
+    "jurisdiction_code": "FL",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "Due by May 1 to avoid late fees; Last chance due by the 3rd Friday in September but with $400 fee.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Georgia",
+    "jurisdiction_code": "GA",
+    "state_report": "Annual Registration",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "You must file your 1st annual registration within 90 days of the date of incorporation. After that, the annual deadline is April 1.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Hawaii",
+    "jurisdiction_code": "HI",
+    "state_report": "Annual Report/Statement",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Unknown",
+    "date_due": "Varies based on date of registration.",
+    "frequency": "Annual",
+    "additional_notes": "If the date of registration falls between: Jan 1 - March 31, the annual report or statement is due by March 31 of each year; April 1 - June 30, the annual report or statement is due by June 30 of each year; July 1 - Sept 30, the annual report or statement is due by September 30 of each year; Oct 1 - Dec 31, the annual report or statement is due by December 31 of each year."
+  },
+  {
+    "jurisdiction": "Idaho",
+    "jurisdiction_code": "ID",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Reports may be filed during the month prior to the month the due date falls in.",
+    "date_due": "End of anniversary month.",
+    "frequency": "Annual",
+    "additional_notes": "Idaho won't charge you a late fee for not filing your Idaho Annual Report; however, your business may be administratively dissolved if no report is submitted within 60 days following your due date."
+  },
+  {
+    "jurisdiction": "Illinois",
+    "jurisdiction_code": "IL",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Up to 60 days early.",
+    "date_due": "Before the first day of your anniversary month.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Indiana",
+    "jurisdiction_code": "IN",
+    "state_report": "Business Entity Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Reports may be filed as early as 90 days prior to the due date.",
+    "date_due": "1st report due 2 years after business is formed or registered. After 1st, reports are due the month and day the business was formed or registered. You have until the end of the month before the report is considered past due.",
+    "frequency": "Biennial",
+    "additional_notes": "Reports must be filed every other year to maintain business' active status."
+  },
+  {
+    "jurisdiction": "Iowa",
+    "jurisdiction_code": "IA",
+    "state_report": "Biennial Report (Corporations)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "Every even numbered year and due by April 1st.",
+    "frequency": "Biennial",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Iowa",
+    "jurisdiction_code": "IA",
+    "state_report": "Biennial Report (LLC's)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "Every odd numbered year and due by April 1st.",
+    "frequency": "Biennial",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Kansas",
+    "jurisdiction_code": "KS",
+    "state_report": "Information Reports",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Unknown",
+    "date_due": "Businesses forming in even years file reports in each succeeding even year. Businesses forming in odd years file reports in each succeeding odd year. All businesses are due by April 15th of their respective odd or even year.",
+    "frequency": "Biennial",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Kentucky",
+    "jurisdiction_code": "KY",
+    "state_report": "Annual Reports",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "30-Jun",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Louisiana",
+    "jurisdiction_code": "LA",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Within 30 days of renewal date.",
+    "date_due": "By the registration anniversary date.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Maine",
+    "jurisdiction_code": "ME",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "1-Jun",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Maryland",
+    "jurisdiction_code": "MD",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "15-Apr",
+    "frequency": "Annual",
+    "additional_notes": "You can request a 60 day extension—the extended due date is June 16."
+  },
+  {
+    "jurisdiction": "Massachusetts",
+    "jurisdiction_code": "MA",
+    "state_report": "Annual Report (LLC's)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "Unknown",
+    "date_due": "Anniversary of LLC's original filing.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Massachusetts",
+    "jurisdiction_code": "MA",
+    "state_report": "Annual Report (Corporations)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "Unknown",
+    "date_due": "Within 2 1/2 months after the close of the corporation's fiscal year.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Michigan",
+    "jurisdiction_code": "MI",
+    "state_report": "Annual Report (Domestic and Foreign)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "15-Jan",
+    "date_due": "15-May",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Michigan",
+    "jurisdiction_code": "MI",
+    "state_report": "Annual Statement (LLCs)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "15-Oct",
+    "date_due": "15-Feb",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Minnesota",
+    "jurisdiction_code": "MN",
+    "state_report": "Annual Renewal",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "31-Dec",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Mississippi",
+    "jurisdiction_code": "MS",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "15-Apr",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Missouri",
+    "jurisdiction_code": "MO",
+    "state_report": "Annual or Biennial Registration Report",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "Unknown",
+    "date_due": "Due by the end of the third month following your incorporation or registration anniversary month.",
+    "frequency": "Annual or Biennial",
+    "additional_notes": "**LLC's have no filing requirements. Corporations can elect to submit their reports annually OR biennially. If you choose to file your report every other year, then you will file your report every even-numbered year OR every odd-numbered year – depending on when you formed your business. If you elect to file annually, then every year, your business must submit a report within 3 months of its incorporation anniversary month."
+  },
+  {
+    "jurisdiction": "Montana",
+    "jurisdiction_code": "MT",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "15-Apr",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Nebraska",
+    "jurisdiction_code": "NE",
+    "state_report": "Biennial Occupation Tax Report (Corporations)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "By March 1 of even-numbered years.",
+    "frequency": "Biennial",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Nebraska",
+    "jurisdiction_code": "NE",
+    "state_report": "Biennial Occupation Tax Report (LLC's)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "By April 1 of odd-numbered years.",
+    "frequency": "Biennial",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Nevada",
+    "jurisdiction_code": "NV",
+    "state_report": "Annual List of Officers/State Business License",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Up to 90 days early.",
+    "date_due": "By the end of your entity's anniversary month.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "New Hampshire",
+    "jurisdiction_code": "NH",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "1-Apr",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "New Jersey",
+    "jurisdiction_code": "NJ",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Up to 3 months early.",
+    "date_due": "Annually by the end of the month prior to the registration anniversary month.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "New Mexico",
+    "jurisdiction_code": "NM",
+    "state_report": "Biennial Report (Corporations)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "Unknown",
+    "date_due": "Biennially by the 15th day of the fourth month following the close of your fiscal year.",
+    "frequency": "Biennial",
+    "additional_notes": "**LLC's have no filing requirements."
+  },
+  {
+    "jurisdiction": "New York",
+    "jurisdiction_code": "NY",
+    "state_report": "Biennial Statement",
+    "applies_to_entities": ["Corporations", "LLCs"],
+    "when_filing_opens": "Reports may be filed starting on the first day of the anniversary month.",
+    "date_due": "The filing period for a business corporation or LLC is the calendar month in which its original Certificate of Incorporation, or Application for Authority was filed with the New York Department of State.",
+    "frequency": "Biennial",
+    "additional_notes": "A Biennial Statement should not be filed prior to the calendar month in which the Biennial Statement is due."
+  },
+  {
+    "jurisdiction": "North Carolina",
+    "jurisdiction_code": "NC",
+    "state_report": "Annual Reports (Corporations)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "Reports may be filed starting on the first day following the entity's fiscal year end.",
+    "date_due": "15th day of the 4th month following the entity's fiscal year end.",
+    "frequency": "Annual",
+    "additional_notes": "The first report is due in the calendar year following initial registration."
+  },
+  {
+    "jurisdiction": "North Carolina",
+    "jurisdiction_code": "NC",
+    "state_report": "Annual Reports (LLC's)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "April 15th of each year after the year of creation.",
+    "frequency": "Annual",
+    "additional_notes": "The first report is due in the calendar year following initial registration."
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "jurisdiction_code": "ND",
+    "state_report": "Annual Report (Domestic Corporations)",
+    "applies_to_entities": ["Domestic Corporations"],
+    "when_filing_opens": "You can file early (no specific date listed).",
+    "date_due": "1-Aug",
+    "frequency": "Annual",
+    "additional_notes": "For a new business, the first annual report is due in the year following the calendar year in which the business was first registered."
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "jurisdiction_code": "ND",
+    "state_report": "Annual Report (Foreign Corporations)",
+    "applies_to_entities": ["Foreign Corporations"],
+    "when_filing_opens": "You can file early.",
+    "date_due": "15-May",
+    "frequency": "Annual",
+    "additional_notes": "For a new business, the first annual report is due in the year following the calendar year in which the business was first registered."
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "jurisdiction_code": "ND",
+    "state_report": "Annual Report (LLC's)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "You can file early.",
+    "date_due": "15-Nov",
+    "frequency": "Annual",
+    "additional_notes": "For a new business, the first annual report is due in the year following the calendar year in which the business was first registered."
+  },
+  {
+    "jurisdiction": "Ohio",
+    "jurisdiction_code": "OH",
+    "state_report": "N/A",
+    "applies_to_entities": [],
+    "when_filing_opens": "N/A",
+    "date_due": "N/A",
+    "frequency": "N/A",
+    "additional_notes": "N/A"
+  },
+  {
+    "jurisdiction": "Oklahoma",
+    "jurisdiction_code": "OK",
+    "state_report": "Annual Certificate (**LLC's ONLY)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "60 days prior to due date.",
+    "date_due": "Anniversary date of LLC's formation.",
+    "frequency": "Annual",
+    "additional_notes": "**Domestic corporations do not have an annual report requirement."
+  },
+  {
+    "jurisdiction": "Oregon",
+    "jurisdiction_code": "OR",
+    "state_report": "Annual Report or Renewal",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "We send the renewal notice out about 45 days in advance of the due date.",
+    "date_due": "Anniversary date of original filing.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Pennsylvania",
+    "jurisdiction_code": "PA",
+    "state_report": "Annual Report (Corporations)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "30-Jun",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Pennsylvania",
+    "jurisdiction_code": "PA",
+    "state_report": "Annual Report (LLC's)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "30-Sep",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Rhode Island",
+    "jurisdiction_code": "RI",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Feb",
+    "date_due": "1-May",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "South Carolina",
+    "jurisdiction_code": "SC",
+    "state_report": "SC Corporate Income Tax Return",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "Unknown",
+    "date_due": "Your C Corporation Income Tax return (SC1120) and your Corporate Tax and License Fee payments are due each year by the 15th day of the fourth month after the end of your business year.",
+    "frequency": "Annual",
+    "additional_notes": "All corporations must submit the Initial Annual Report of Corporations (CL-1) to the SCSOS."
+  },
+  {
+    "jurisdiction": "South Dakota",
+    "jurisdiction_code": "SD",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "2 months prior to due date.",
+    "date_due": "By the first day of the registration anniversary month.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Tennessee",
+    "jurisdiction_code": "TN",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Reports can be submitted as early as the first day of the fiscal year ending month of record.",
+    "date_due": "Annually by the 1st day of the 4th month following your fiscal year-end. For entities with a 12/31 fiscal year-end, the due date is April 1 of each year.",
+    "frequency": "Annual",
+    "additional_notes": "**Official website does not explicitly state actual deadline, got the dates from multiple 3rd party sources."
+  },
+  {
+    "jurisdiction": "Texas",
+    "jurisdiction_code": "TX",
+    "state_report": "Franchise Tax Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Unknown",
+    "date_due": "15-May",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Texas",
+    "jurisdiction_code": "TX",
+    "state_report": "Public Information Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "15-May",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Utah",
+    "jurisdiction_code": "UT",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Up to 60 days prior.",
+    "date_due": "Annually by the end of the month of initial registration.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Vermont",
+    "jurisdiction_code": "VT",
+    "state_report": "Annual Report (Corporations)",
+    "applies_to_entities": ["Corporations"],
+    "when_filing_opens": "Up to 60 days prior.",
+    "date_due": "2.5 months after fiscal year end.",
+    "frequency": "Annual",
+    "additional_notes": "**Official website does not explicitly state actual deadline, got the dates from multiple 3rd party sources."
+  },
+  {
+    "jurisdiction": "Vermont",
+    "jurisdiction_code": "VT",
+    "state_report": "Annual Report (LLC's)",
+    "applies_to_entities": ["LLCs"],
+    "when_filing_opens": "Up to 60 days prior.",
+    "date_due": "3 months after fiscal year end.",
+    "frequency": "Annual",
+    "additional_notes": "**Official website does not explicitly state actual deadline, got the dates from multiple 3rd party sources."
+  },
+  {
+    "jurisdiction": "Virginia",
+    "jurisdiction_code": "VA",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "The earliest you can file your Annual Report is when it's furnished by the Commission. The Commission prepares the Annual Report form two months prior to its due date.",
+    "date_due": "Due the last day of the month your company incorporated or registered to do business in VA.",
+    "frequency": "Annual",
+    "additional_notes": "For example, if your company incorporates on April 10th, the Annual Report form will be prepared on February 1st each following year."
+  },
+  {
+    "jurisdiction": "Washington",
+    "jurisdiction_code": "WA",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "May be filed within 180 days before the expiration date.",
+    "date_due": "Due by the last day of the month in which the business was originally formed.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "West Virginia",
+    "jurisdiction_code": "WV",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "1-Jan",
+    "date_due": "30-Jun",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Wisconsin",
+    "jurisdiction_code": "WI",
+    "state_report": "Annual Report (Domestic Corporations)",
+    "applies_to_entities": ["Domestic Corporations"],
+    "when_filing_opens": "Reports may be filed at the start of the calendar quarter the due date falls in.",
+    "date_due": "A domestic entity shall deliver its Annual Report to the Department in each year following the calendar year in which the entity registered, during the calendar year quarter in which the anniversary date of the registration occurs.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Wisconsin",
+    "jurisdiction_code": "WI",
+    "state_report": "Annual Report (Foreign Corporations)",
+    "applies_to_entities": ["Foreign Corporations"],
+    "when_filing_opens": "Reports may be filed at the start of the calendar quarter the due date falls in.",
+    "date_due": "31-Mar",
+    "frequency": "Annual",
+    "additional_notes": ""
+  },
+  {
+    "jurisdiction": "Wyoming",
+    "jurisdiction_code": "WY",
+    "state_report": "Annual Report",
+    "applies_to_entities": ["Unknown"],
+    "when_filing_opens": "Unknown",
+    "date_due": "Due on the first day of the anniversary month of formation.",
+    "frequency": "Annual",
+    "additional_notes": ""
+  }
+]
+
+
+

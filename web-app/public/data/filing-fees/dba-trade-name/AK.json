@@ -1,0 +1,70 @@
+{
+  "jurisdiction": "AK",
+  "filing_type": "DBA_TRADE_NAME",
+  "scenarios": [
+    {
+      "key": "ak-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Business name registration only"
+    },
+    {
+      "key": "ak-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Business name registration only"
+    },
+    {
+      "key": "ak-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 125,
+      "additional_fees": [
+        {
+          "description": "Business license fee",
+          "amount": 125
+        }
+      ],
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Business name registration plus business license"
+    },
+    {
+      "key": "ak-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 125,
+      "additional_fees": [
+        {
+          "description": "Business license fee",
+          "amount": 125
+        }
+      ],
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Business name registration plus business license"
+    }
+  ]
+}

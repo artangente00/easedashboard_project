@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "AR",
+  "filing_type": "DBA_TRADE_NAME",
+  "scenarios": [
+    {
+      "key": "ar-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fictitious name for Corps, NP LLC, and Series LLC"
+    },
+    {
+      "key": "ar-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fictitious name for Corps, NP LLC, and Series LLC"
+    },
+    {
+      "key": "ar-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fictitious name for Corps, NP LLC, and Series LLC"
+    },
+    {
+      "key": "ar-lp-standard-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 115,
+      "total_state_fee": 115,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fictitious name for GP, LP, LLP, LLLP"
+    },
+    {
+      "key": "ar-llp-standard-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 115,
+      "total_state_fee": 115,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fictitious name for GP, LP, LLP, LLLP"
+    }
+  ]
+}

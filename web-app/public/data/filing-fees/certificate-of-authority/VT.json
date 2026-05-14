@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "VT",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "vt-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 155,
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Single state fee for foreign profit, professional, and nonprofit corporations. Online filing via Vermont SOS Corporations Division; no extra online surcharge. Same fee applies regardless of filing method per recent guidance. Certificate of existence from home jurisdiction typically required within 30 days. Sources indicate a prior $125 fee; current guidance reflects $155.00. "
+    },
+    {
+      "key": "vt-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 155,
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filings accepted but processed more slowly. Same statutory fee as online, with no additional paper surcharge. :contentReference[oaicite:0]{index=0}"
+    },
+    {
+      "key": "vt-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 155,
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC, professional LLC, low-profit LLC, and blockchain-based LLC pay the same fee. Online filing is the preferred method. Earlier sources referenced $125, but updated guidance reflects $155. :contentReference[oaicite:2]{index=2}"
+    },
+    {
+      "key": "vt-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 155,
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filings accepted at the same fee; processing is slower than online. :contentReference[oaicite:3]{index=3}"
+    },
+    {
+      "key": "vt-lp-foreign-standard-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 155,
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign limited partnerships qualifying in Vermont pay $155 state fee via online filing. :contentReference[oaicite:5]{index=5}"
+    },
+    {
+      "key": "vt-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 155,
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper submission allowed with same fee, but slower processing."
+    },
+    {
+      "key": "vt-llp-foreign-standard-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 170,
+      "total_state_fee": 170,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLPs pay a slightly higher fee of $170 per Harbor Compliance fee guidance. :contentReference[oaicite:6]{index=6}"
+    },
+    {
+      "key": "vt-llp-foreign-standard-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 170,
+      "total_state_fee": 170,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filings accepted with same LLP fee."
+    }
+  ]
+}

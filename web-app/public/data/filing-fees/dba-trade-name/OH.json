@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "OH",
+  "filing_type": "DBA_TRADE_NAME",
+  "scenarios": [
+    {
+      "key": "oh-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 39,
+      "total_state_fee": 39,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Trade name filing"
+    },
+    {
+      "key": "oh-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 39,
+      "total_state_fee": 39,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Trade name filing"
+    }
+  ]
+}

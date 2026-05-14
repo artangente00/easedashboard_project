@@ -1,0 +1,19 @@
+{
+  "jurisdiction": "CO",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "co-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Colorado requires foreign entity authority filings to be submitted online; same fee for most foreign entities. No separate paper or in-person option."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "RI",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "ri-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Rhode Island provides a universal change form for all entity types."
+    },
+    {
+      "key": "ri-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Rhode Island provides a universal change form for all entity types."
+    },
+    {
+      "key": "ri-lp-standard-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Rhode Island provides a universal change form for all entity types."
+    },
+    {
+      "key": "ri-llp-standard-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Rhode Island provides a universal change form for all entity types."
+    },
+    {
+      "key": "ri-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Rhode Island provides a universal change form for all entity types."
+    }
+  ]
+}

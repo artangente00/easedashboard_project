@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "PA",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "pa-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Pennsylvania’s RA/RO filing fee is fixed at $5.00."
+    },
+    {
+      "key": "pa-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Pennsylvania’s RA/RO filing fee is fixed at $5.00."
+    },
+    {
+      "key": "pa-lp-standard-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Pennsylvania’s RA/RO filing fee is fixed at $5.00."
+    },
+    {
+      "key": "pa-llp-standard-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Pennsylvania’s RA/RO filing fee is fixed at $5.00."
+    },
+    {
+      "key": "pa-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Pennsylvania’s RA/RO filing fee is fixed at $5.00."
+    }
+  ]
+}

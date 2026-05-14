@@ -1,0 +1,141 @@
+{
+  "jurisdiction": "CT",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ct-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 385,
+      "total_state_fee": 385,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing fee for a foreign stock corporation’s Certificate of Authority; same fee if delivered in person without expedited service."
+    },
+    {
+      "key": "ct-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 385,
+      "total_state_fee": 385,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard fee when filed online through Business.CT.gov; no expedite fee added."
+    },
+    {
+      "key": "ct-corporation-foreign-two_hour-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 385,
+      "additional_fees": [
+        {
+          "description": "expedite_24_hour",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 435,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "24-hour expedited service is only available for filings submitted online."
+    },
+    {
+      "key": "ct-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 40,
+      "total_state_fee": 40,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing fee for a foreign nonstock corporation’s Certificate of Authority; same fee if delivered in person without expedited service."
+    },
+    {
+      "key": "ct-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 40,
+      "total_state_fee": 40,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard online filing fee through Business.CT.gov."
+    },
+    {
+      "key": "ct-corporation-foreign-two_hour-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 40,
+      "additional_fees": [
+        {
+          "description": "expedite_24_hour",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 90,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "24-hour expedited service available only for filings submitted online."
+    },
+    {
+      "key": "ct-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 120,
+      "total_state_fee": 120,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing fee for foreign LLC registration when filed by mail or delivered in person without expedite."
+    },
+    {
+      "key": "ct-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 120,
+      "total_state_fee": 120,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard online filing through Business.CT.gov."
+    },
+    {
+      "key": "ct-llc-foreign-two_hour-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 120,
+      "additional_fees": [
+        {
+          "description": "expedite_24_hour",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 170,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedite is only available for online filings."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "jurisdiction": "KY",
+  "filing_type": "STATE_REGISTRATION",
+  "scenarios": [
+    {
+      "key": "ky-llc-domestic-same_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 40,
+      "total_state_fee": 40,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing same day(online)"
+    },
+    {
+      "key": "ky-llc-domestic-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 40,
+      "total_state_fee": 40,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 5 days(Paper)"
+    },
+    {
+      "key": "ky-llc-foreign-same_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 90,
+      "total_state_fee": 90,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing Same day (online)"
+    },
+    {
+      "key": "ky-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 90,
+      "total_state_fee": 90,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 5 days(paper)"
+    }
+  ]
+}

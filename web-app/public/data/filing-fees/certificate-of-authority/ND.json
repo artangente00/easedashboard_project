@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "ND",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "nd-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 145,
+      "total_state_fee": 145,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same fee for foreign business and professional corporations; filed through the FirstStop portal."
+    },
+    {
+      "key": "nd-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Reduced fee for foreign nonprofit corporations; filed through the FirstStop portal."
+    },
+    {
+      "key": "nd-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 135,
+      "total_state_fee": 135,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same fee for foreign business and professional LLCs; filed through the FirstStop portal."
+    },
+    {
+      "key": "nd-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Registration of a foreign limited partnership prior to transacting business in North Dakota."
+    },
+    {
+      "key": "nd-llp-foreign-standard-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 60,
+      "total_state_fee": 60,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Registration of a foreign limited liability partnership; fee covers the registration regardless of partner count."
+    },
+    {
+      "key": "nd-lllp-foreign-standard-online",
+      "entity_type": "LLLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 110,
+      "total_state_fee": 110,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Registration of a foreign limited liability limited partnership."
+    }
+  ]
+}

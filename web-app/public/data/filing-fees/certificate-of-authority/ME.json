@@ -1,0 +1,134 @@
+{
+  "jurisdiction": "ME",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "me-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 250,
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard paper filing of Form MBCA-12. Maine does not appear to offer an online option for foreign corp applications."
+    },
+    {
+      "key": "me-corporation-foreign-two_hour-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "PAPER",
+      "base_fee": 250,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign corp COA with 24-hour expedited processing."
+    },
+    {
+      "key": "me-corporation-foreign-expedited-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 250,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 350,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign corp COA with immediate same-day expedite service."
+    },
+    {
+      "key": "me-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 250,
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard paper filing for foreign LLCs via Form MLLC-12, required fee $250 per state schedule."
+    },
+    {
+      "key": "me-llc-foreign-two_hour-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "PAPER",
+      "base_fee": 250,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC COA with 24-hour expedite."
+    },
+    {
+      "key": "me-llc-foreign-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 250,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 350,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC COA with immediate expedite."
+    },
+    {
+      "key": "me-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 45,
+      "total_state_fee": 45,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign nonprofit registration via Form MNPCA-12 — base state fee $45 per Maine schedule."
+    },
+    {
+      "key": "me-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 250,
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LP / LLP / LLLP registration via Form MLPA-12 (or equivalent) — state fee $250."
+    }
+  ]
+}

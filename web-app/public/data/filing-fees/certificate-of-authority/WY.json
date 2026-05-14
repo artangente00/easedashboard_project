@@ -1,0 +1,58 @@
+{
+  "jurisdiction": "WY",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "wy-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "State statutory filing fee for foreign profit corporations under Wyoming Business Division schedule. :contentReference[oaicite:20]{index=20}"
+    },
+    {
+      "key": "wy-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 150,
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Wyoming allows electronic filing of foreign corporation certificate of authority at same state fee. :contentReference[oaicite:21]{index=21}"
+    },
+    {
+      "key": "wy-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "State filing fee for foreign LLCs, nonprofits, and other entity types under general foreign registration in Wyoming. :contentReference[oaicite:23]{index=23}"
+    },
+    {
+      "key": "wy-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 150,
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Electronic filing allowed with no additional state surcharge. :contentReference[oaicite:24]{index=24}"
+    }
+  ]
+}

@@ -1,0 +1,5215 @@
+{
+  "service_rules": [
+    {
+      "state_code": "AL",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 128.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 128.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 108.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 108.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 108.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 108.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 104.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 104.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 163.0
+    },
+    {
+      "state_code": "AL",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 163.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AK",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "AZ",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 22.5
+    },
+    {
+      "state_code": "AR",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 270.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 45.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 270.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 45.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 45.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "AR",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 300.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "CA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "CO",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 120.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 120.0
+    },
+    {
+      "state_code": "CT",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 214.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 200.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 204.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 200.0
+    },
+    {
+      "state_code": "DE",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 175.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "DC",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 220.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "FL",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "GA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 26.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 26.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 26.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 26.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 26.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 26.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 26.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 26.0
+    },
+    {
+      "state_code": "HI",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 21.0
+    },
+    {
+      "state_code": "ID",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 21.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 45.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 52.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "IL",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 21.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 21.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 21.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 22.0
+    },
+    {
+      "state_code": "IN",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "IA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 33.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 33.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 33.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 33.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 33.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 33.0
+    },
+    {
+      "state_code": "KS",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 33.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "KY",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 155.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 155.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 80.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 80.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 105.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 80.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 155.0
+    },
+    {
+      "state_code": "LA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 130.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 90.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 70.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 75.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 75.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 90.0
+    },
+    {
+      "state_code": "ME",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 90.0
+    },
+    {
+      "state_code": "MD",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "MD",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "MD",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "MD",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "MD",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 77.25
+    },
+    {
+      "state_code": "MD",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 77.25
+    },
+    {
+      "state_code": "MD",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 77.25
+    },
+    {
+      "state_code": "MD",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 77.25
+    },
+    {
+      "state_code": "MD",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "MD",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "MD",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MD",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 110.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 110.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 110.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 109.0
+    },
+    {
+      "state_code": "MA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 109.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "MI",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 55.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 70.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 55.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "MN",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 54.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 54.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 54.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 54.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 13.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 13.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 13.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 13.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 54.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "MS",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 52.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "MO",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "MT",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 17.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NE",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 27.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 175.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 175.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 175.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 180.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "NV",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 37.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 37.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 17.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 17.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "NH",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 35.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 103.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 103.5
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 78.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 75.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 78.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 78.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 78.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 78.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 123.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 120.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 123.0
+    },
+    {
+      "state_code": "NJ",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 123.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 125.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "NM",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 75.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 55.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 55.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 55.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 55.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 250.0
+    },
+    {
+      "state_code": "NY",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 52.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 52.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 52.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 32.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 32.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 12.0
+    },
+    {
+      "state_code": "NC",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "ND",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OH",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 200.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 52.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 105.0
+    },
+    {
+      "state_code": "OK",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 275.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 275.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 100.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 275.0
+    },
+    {
+      "state_code": "OR",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 275.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 70.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 250.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 70.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 250.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 250.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 250.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 70.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 70.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 70.0
+    },
+    {
+      "state_code": "PA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 70.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 80.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 80.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 80.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 80.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 80.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 80.0
+    },
+    {
+      "state_code": "PR",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 75.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 75.0
+    },
+    {
+      "state_code": "RI",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 50.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 110.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 110.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 110.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 110.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "SC",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 750.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 250.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "SD",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 41.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "TN",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 150.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 150.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 150.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 150.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 16.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 16.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 16.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 16.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 16.0
+    },
+    {
+      "state_code": "TX",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 16.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 37.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 37.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 37.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 37.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 75.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "UT",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "VT",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "VA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 30.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "WA",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 0.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 15.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "WV",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 25.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 20.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 10.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "WI",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 40.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "AMENDMENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "AMENDMENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "CHANGE_OF_AGENT",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 5.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "DISSOLUTION",
+      "entity_type": "LLC",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "DISSOLUTION",
+      "entity_type": "CORP",
+      "domestic_foreign": "DOMESTIC",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "LLC",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    },
+    {
+      "state_code": "WY",
+      "service_type": "WITHDRAWAL",
+      "entity_type": "CORP",
+      "domestic_foreign": "FOREIGN",
+      "standard_fee": 60.0
+    }
+  ],
+  "cogs_rules": [
+    {
+      "state_code": "AL",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 28.0,
+      "expedited_fee": 38.0,
+      "online_available": true,
+      "portal_url": "https://www.sos.alabama.gov",
+      "standard_processing": "1-2 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "AK",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 15.0,
+      "expedited_fee": 30.0,
+      "online_available": true,
+      "portal_url": "https://www.commerce.alaska.gov/cbp/main",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "AZ",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 10.0,
+      "expedited_fee": 35.0,
+      "online_available": true,
+      "portal_url": "https://ecorp.azcc.gov",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "AR",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 25.0,
+      "expedited_fee": 50.0,
+      "online_available": true,
+      "portal_url": "https://www.sos.arkansas.gov/corps",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "CA",
+      "document_name": "Certificate of Status",
+      "standard_fee": 5.0,
+      "expedited_fee": 15.0,
+      "online_available": true,
+      "portal_url": "https://bizfileonline.sos.ca.gov",
+      "standard_processing": "5-7 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "CO",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://www.sos.state.co.us/biz",
+      "standard_processing": "Immediate online",
+      "expedited_processing": "N/A - instant"
+    },
+    {
+      "state_code": "CT",
+      "document_name": "Certificate of Legal Existence",
+      "standard_fee": 50.0,
+      "expedited_fee": 75.0,
+      "online_available": true,
+      "portal_url": "https://service.ct.gov/business",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "DE",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 50.0,
+      "expedited_fee": 175.0,
+      "online_available": true,
+      "portal_url": "https://icis.corp.delaware.gov",
+      "standard_processing": "2-3 business days",
+      "expedited_processing": "Same day / 1 hour"
+    },
+    {
+      "state_code": "DC",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 25.0,
+      "expedited_fee": 50.0,
+      "online_available": true,
+      "portal_url": "https://corponline.dcra.dc.gov",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "FL",
+      "document_name": "Certificate of Status",
+      "standard_fee": 8.75,
+      "expedited_fee": 18.75,
+      "online_available": true,
+      "portal_url": "https://dos.fl.gov/sunbiz",
+      "standard_processing": "Immediate online",
+      "expedited_processing": "N/A - instant"
+    },
+    {
+      "state_code": "GA",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 10.0,
+      "expedited_fee": 20.0,
+      "online_available": true,
+      "portal_url": "https://ecorp.sos.ga.gov",
+      "standard_processing": "1-2 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "HI",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 5.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://hbe.ehawaii.gov/documents",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "ID",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 10.0,
+      "expedited_fee": 20.0,
+      "online_available": true,
+      "portal_url": "https://sosbiz.idaho.gov",
+      "standard_processing": "1-2 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "IL",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 25.0,
+      "expedited_fee": 50.0,
+      "online_available": true,
+      "portal_url": "https://www.ilsos.gov",
+      "standard_processing": "5-7 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "IN",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 20.0,
+      "expedited_fee": 40.0,
+      "online_available": true,
+      "portal_url": "https://inbiz.in.gov",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "IA",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 5.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://sos.iowa.gov/search/business",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "KS",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 15.0,
+      "expedited_fee": 30.0,
+      "online_available": true,
+      "portal_url": "https://www.sos.ks.gov/business",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "KY",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 10.0,
+      "expedited_fee": 20.0,
+      "online_available": true,
+      "portal_url": "https://app.sos.ky.gov/ftsearch",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "LA",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 25.0,
+      "expedited_fee": 50.0,
+      "online_available": true,
+      "portal_url": "https://coraweb.sos.la.gov",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "ME",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 30.0,
+      "expedited_fee": 55.0,
+      "online_available": true,
+      "portal_url": "https://www.maine.gov/sos/cec/corp",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "MD",
+      "document_name": "Certificate of Status",
+      "standard_fee": 20.0,
+      "expedited_fee": 40.0,
+      "online_available": true,
+      "portal_url": "https://egov.maryland.gov/businessexpress",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "MA",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 15.0,
+      "expedited_fee": 30.0,
+      "online_available": true,
+      "portal_url": "https://corp.sec.state.ma.us",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "MI",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://cofs.lara.state.mi.us",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "MN",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 15.0,
+      "expedited_fee": 40.0,
+      "online_available": true,
+      "portal_url": "https://mblsportal.sos.state.mn.us",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "MS",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 25.0,
+      "expedited_fee": 50.0,
+      "online_available": true,
+      "portal_url": "https://corp.sos.ms.gov",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "MO",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://bsd.sos.mo.gov",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "MT",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 10.0,
+      "expedited_fee": 20.0,
+      "online_available": true,
+      "portal_url": "https://sosmt.gov/business",
+      "standard_processing": "Immediate online",
+      "expedited_processing": "N/A - instant"
+    },
+    {
+      "state_code": "NE",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://www.nebraska.gov/sos/corp",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "NV",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 50.0,
+      "expedited_fee": 125.0,
+      "online_available": true,
+      "portal_url": "https://www.nvsos.gov/sos/businesses",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "Same day / 1 hour"
+    },
+    {
+      "state_code": "NH",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 5.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://quickstart.sos.nh.gov",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "NJ",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 25.0,
+      "expedited_fee": 50.0,
+      "online_available": true,
+      "portal_url": "https://www.njportal.com/DOR/BusinessFormation",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "NM",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 25.0,
+      "expedited_fee": 50.0,
+      "online_available": true,
+      "portal_url": "https://portal.sos.state.nm.us",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "NY",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 25.0,
+      "expedited_fee": 75.0,
+      "online_available": true,
+      "portal_url": "https://appext20.dos.ny.gov/corp_public",
+      "standard_processing": "5-7 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "NC",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://www.sosnc.gov",
+      "standard_processing": "Immediate online",
+      "expedited_processing": "N/A - instant"
+    },
+    {
+      "state_code": "ND",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://firststop.sos.nd.gov",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "OH",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 5.0,
+      "expedited_fee": 15.0,
+      "online_available": true,
+      "portal_url": "https://businesssearch.ohiosos.gov",
+      "standard_processing": "Immediate online",
+      "expedited_processing": "N/A - instant"
+    },
+    {
+      "state_code": "OK",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 20.0,
+      "expedited_fee": 40.0,
+      "online_available": true,
+      "portal_url": "https://www.sos.ok.gov/business",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "OR",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://sos.oregon.gov/business",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "PA",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 40.0,
+      "expedited_fee": 65.0,
+      "online_available": true,
+      "portal_url": "https://www.dos.pa.gov",
+      "standard_processing": "5-7 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "RI",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 20.0,
+      "expedited_fee": 40.0,
+      "online_available": true,
+      "portal_url": "https://business.sos.ri.gov",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "SC",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://businessfilings.sc.gov",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "SD",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 15.0,
+      "expedited_fee": 30.0,
+      "online_available": true,
+      "portal_url": "https://sosenterprise.sd.gov",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "TN",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 20.0,
+      "expedited_fee": 40.0,
+      "online_available": true,
+      "portal_url": "https://tnbear.tn.gov/Ecommerce",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "TX",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 15.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://www.sos.state.tx.us/corp",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "UT",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 12.0,
+      "expedited_fee": 22.0,
+      "online_available": true,
+      "portal_url": "https://secure.utah.gov/bes",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "VT",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 25.0,
+      "expedited_fee": 50.0,
+      "online_available": true,
+      "portal_url": "https://sos.vermont.gov/corporations",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1-2 business days"
+    },
+    {
+      "state_code": "VA",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 6.0,
+      "expedited_fee": 16.0,
+      "online_available": true,
+      "portal_url": "https://cis.scc.virginia.gov",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "WA",
+      "document_name": "Certificate of Existence",
+      "standard_fee": 20.0,
+      "expedited_fee": 40.0,
+      "online_available": true,
+      "portal_url": "https://ccfs.sos.wa.gov",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "WV",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://apps.wv.gov/SOS/BusinessEntity",
+      "standard_processing": "3-5 business days",
+      "expedited_processing": "1 business day"
+    },
+    {
+      "state_code": "WI",
+      "document_name": "Certificate of Status",
+      "standard_fee": 10.0,
+      "expedited_fee": 25.0,
+      "online_available": true,
+      "portal_url": "https://www.wdfi.org/apps/CorpSearch",
+      "standard_processing": "1-3 business days",
+      "expedited_processing": "Same day"
+    },
+    {
+      "state_code": "WY",
+      "document_name": "Certificate of Good Standing",
+      "standard_fee": 3.0,
+      "expedited_fee": 13.0,
+      "online_available": true,
+      "portal_url": "https://wyobiz.wyo.gov",
+      "standard_processing": "Immediate online",
+      "expedited_processing": "N/A - instant"
+    }
+  ],
+  "misc_rules": [
+    {
+      "category": "Reinstatement",
+      "filing_type": "Administrative Reinstatement",
+      "description": "Restore entity after admin dissolution for non-compliance",
+      "common_states": "All states",
+      "state_fee_range": "$50 - $500+",
+      "service_fee": 150.0,
+      "handling_instructions": "Verify all back filings/fees owed before quoting. May require filing overdue annual reports + penalties.",
+      "requires_pre_approval": true,
+      "turnaround_time": "5-15 biz days"
+    },
+    {
+      "category": "Reinstatement",
+      "filing_type": "Judicial Reinstatement",
+      "description": "Court-ordered reinstatement after time limit expires",
+      "common_states": "Most states",
+      "state_fee_range": "$200 - $1,000+",
+      "service_fee": 250.0,
+      "handling_instructions": "Refer to legal counsel. Elite RA handles filing only after client obtains court order.",
+      "requires_pre_approval": true,
+      "turnaround_time": "15-30+ biz days"
+    },
+    {
+      "category": "Name Change",
+      "filing_type": "Entity Name Change",
+      "description": "Amend formation docs to change entity legal name",
+      "common_states": "All states",
+      "state_fee_range": "$20 - $150",
+      "service_fee": 100.0,
+      "handling_instructions": "Verify name availability first. Process as Amendment filing type.",
+      "requires_pre_approval": false,
+      "turnaround_time": "3-10 biz days"
+    },
+    {
+      "category": "Name Reservation",
+      "filing_type": "Name Reservation",
+      "description": "Reserve an entity name before formation",
+      "common_states": "All states",
+      "state_fee_range": "$10 - $50",
+      "service_fee": 50.0,
+      "handling_instructions": "Standard process. Check availability, file reservation, track expiration.",
+      "requires_pre_approval": false,
+      "turnaround_time": "1-5 biz days"
+    },
+    {
+      "category": "Conversion",
+      "filing_type": "Entity Type Conversion",
+      "description": "Convert LLC to Corp, Corp to LLC, etc.",
+      "common_states": "Most states",
+      "state_fee_range": "$50 - $300",
+      "service_fee": 150.0,
+      "handling_instructions": "Complex filing. Verify state allows desired conversion. Tax implications - recommend CPA.",
+      "requires_pre_approval": true,
+      "turnaround_time": "5-15 biz days"
+    },
+    {
+      "category": "Domestication",
+      "filing_type": "Entity Domestication",
+      "description": "Move entity domicile from one state to another",
+      "common_states": "Limited states",
+      "state_fee_range": "$100 - $500",
+      "service_fee": 200.0,
+      "handling_instructions": "Requires filing in both origin and destination state. Verify both allow domestication.",
+      "requires_pre_approval": true,
+      "turnaround_time": "10-20 biz days"
+    },
+    {
+      "category": "Merger",
+      "filing_type": "Entity Merger Filing",
+      "description": "Merge two or more entities into one",
+      "common_states": "All states",
+      "state_fee_range": "$50 - $500",
+      "service_fee": 250.0,
+      "handling_instructions": "Complex legal process. Requires plan of merger, member/shareholder approval.",
+      "requires_pre_approval": true,
+      "turnaround_time": "10-30 biz days"
+    },
+    {
+      "category": "Foreign Qualification",
+      "filing_type": "Foreign Registration",
+      "description": "Register existing entity to do business in another state",
+      "common_states": "All states",
+      "state_fee_range": "$50 - $300",
+      "service_fee": 125.0,
+      "handling_instructions": "Requires CoGS from home state. Standard process similar to formation.",
+      "requires_pre_approval": false,
+      "turnaround_time": "5-15 biz days"
+    },
+    {
+      "category": "Annual Report Correction",
+      "filing_type": "Amended Annual Report",
+      "description": "Correct errors in previously filed annual report",
+      "common_states": "Most states",
+      "state_fee_range": "$0 - $50",
+      "service_fee": 50.0,
+      "handling_instructions": "Verify what needs correction. Some states allow online amendments.",
+      "requires_pre_approval": false,
+      "turnaround_time": "3-10 biz days"
+    },
+    {
+      "category": "Agent Change",
+      "filing_type": "Resignation of Agent",
+      "description": "Current agent resigning without replacement named",
+      "common_states": "All states",
+      "state_fee_range": "$0 - $25",
+      "service_fee": null,
+      "handling_instructions": "Internal process when Elite RA is the current agent. Must notify entity per state rules.",
+      "requires_pre_approval": true,
+      "turnaround_time": "1-5 biz days"
+    },
+    {
+      "category": "Certified Copies",
+      "filing_type": "Certified Document Copy",
+      "description": "Obtain certified copy of filed documents from SOS",
+      "common_states": "All states",
+      "state_fee_range": "$5 - $50",
+      "service_fee": 50.0,
+      "handling_instructions": "Request from SOS. Specify which document(s) needed.",
+      "requires_pre_approval": false,
+      "turnaround_time": "3-10 biz days"
+    },
+    {
+      "category": "Apostille",
+      "filing_type": "Apostille / Authentication",
+      "description": "Obtain apostille or authentication of state-filed documents",
+      "common_states": "All states",
+      "state_fee_range": "$5 - $20",
+      "service_fee": 75.0,
+      "handling_instructions": "Requires certified copy first. Then submit to SOS for apostille.",
+      "requires_pre_approval": false,
+      "turnaround_time": "5-15 biz days"
+    },
+    {
+      "category": "Statement of Info",
+      "filing_type": "Statement of Information",
+      "description": "CA-specific periodic update of entity information",
+      "common_states": "California",
+      "state_fee_range": "$20 - $25",
+      "service_fee": 75.0,
+      "handling_instructions": "Due within 90 days of filing and biennially after. Separate from annual report.",
+      "requires_pre_approval": false,
+      "turnaround_time": "3-7 biz days"
+    },
+    {
+      "category": "Publication",
+      "filing_type": "Publication Requirement",
+      "description": "Publish notice of formation in newspapers",
+      "common_states": "AZ, NE, NY, PA, GA",
+      "state_fee_range": "$40 - $2,000+",
+      "service_fee": 100.0,
+      "handling_instructions": "State/county specific. NY most expensive. Must use approved newspapers.",
+      "requires_pre_approval": false,
+      "turnaround_time": "4-8 weeks"
+    },
+    {
+      "category": "EIN",
+      "filing_type": "EIN Application",
+      "description": "Obtain federal Employer Identification Number from IRS",
+      "common_states": "Federal (IRS)",
+      "state_fee_range": "$0",
+      "service_fee": 75.0,
+      "handling_instructions": "Apply via IRS.gov (online instant) or Form SS-4. Need SSN/ITIN of responsible party.",
+      "requires_pre_approval": false,
+      "turnaround_time": "Same day (online)"
+    },
+    {
+      "category": "BOI Report",
+      "filing_type": "Beneficial Ownership Information",
+      "description": "File BOI report with FinCEN",
+      "common_states": "Federal (FinCEN)",
+      "state_fee_range": "$0",
+      "service_fee": 100.0,
+      "handling_instructions": "File via FinCEN BOI reporting system. Verify current requirements.",
+      "requires_pre_approval": false,
+      "turnaround_time": "Same day (online)"
+    },
+    {
+      "category": "Custom / Other",
+      "filing_type": "Ad-Hoc Filing",
+      "description": "Any filing not covered by standard categories",
+      "common_states": "Varies",
+      "state_fee_range": "Varies",
+      "service_fee": null,
+      "handling_instructions": "Assess filing, research state requirements, provide custom quote before proceeding.",
+      "requires_pre_approval": true,
+      "turnaround_time": "Varies"
+    }
+  ],
+  "nocharge_rules": [
+    {
+      "scenario_category": "Error Correction",
+      "scenario_description": "Elite RA made an error on a filing",
+      "waive_service_fee": true,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "Document error in incident log. Refile at no cost. Track for QA.",
+      "billing_code": "COMP-ERROR"
+    },
+    {
+      "scenario_category": "Error Correction",
+      "scenario_description": "State rejected filing due to our prep error",
+      "waive_service_fee": true,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "Refile at no charge. If additional state fee from our error, we absorb it.",
+      "billing_code": "COMP-ERROR"
+    },
+    {
+      "scenario_category": "Goodwill / Retention",
+      "scenario_description": "Long-term customer (3+ yrs) with complaint",
+      "waive_service_fee": true,
+      "waive_state_fee": false,
+      "approval_required": true,
+      "approval_authority": "Manager",
+      "conditions": "Active RA service required. Limit 1 per calendar year. Max value $150.",
+      "billing_code": "COMP-GOODWILL"
+    },
+    {
+      "scenario_category": "Goodwill / Retention",
+      "scenario_description": "Customer referral credit",
+      "waive_service_fee": false,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "Credit applied to next invoice when referred customer signs up for RA.",
+      "billing_code": "COMP-REFERRAL"
+    },
+    {
+      "scenario_category": "Bundled Service",
+      "scenario_description": "Change of Agent with new RA signup",
+      "waive_service_fee": true,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "New RA client gets free change of agent filing. State fee still applies.",
+      "billing_code": "COMP-BUNDLE-COA"
+    },
+    {
+      "scenario_category": "Bundled Service",
+      "scenario_description": "CoGS included with Foreign Qualification",
+      "waive_service_fee": true,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "Foreign qual orders include CoGS from home state at no service fee.",
+      "billing_code": "COMP-BUNDLE-COGS"
+    },
+    {
+      "scenario_category": "Bundled Service",
+      "scenario_description": "Annual Report included with RA (first year)",
+      "waive_service_fee": true,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "First AR filing free with RA signup. State fee still applies.",
+      "billing_code": "COMP-BUNDLE-AR"
+    },
+    {
+      "scenario_category": "Promotional",
+      "scenario_description": "New customer / seasonal promotion",
+      "waive_service_fee": true,
+      "waive_state_fee": false,
+      "approval_required": true,
+      "approval_authority": "Director",
+      "conditions": "Must be approved marketing campaign. Time-limited. Track promo code.",
+      "billing_code": "COMP-PROMO"
+    },
+    {
+      "scenario_category": "Operational",
+      "scenario_description": "Agent resignation (internal process)",
+      "waive_service_fee": false,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "Internal filing when we resign. Not customer-facing.",
+      "billing_code": "OPS-RESIGN"
+    },
+    {
+      "scenario_category": "Operational",
+      "scenario_description": "State fee is $0",
+      "waive_service_fee": false,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "Still charge service fee. Show \"$0 state fee\" line item for transparency.",
+      "billing_code": "STD-ZEROFEE"
+    },
+    {
+      "scenario_category": "Courtesy",
+      "scenario_description": "Quick compliance question (no filing)",
+      "waive_service_fee": false,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "Phone/email questions about deadlines, requirements. Part of RA relationship.",
+      "billing_code": "N/A"
+    },
+    {
+      "scenario_category": "Courtesy",
+      "scenario_description": "Compliance reminder/notification",
+      "waive_service_fee": false,
+      "waive_state_fee": false,
+      "approval_required": false,
+      "approval_authority": "N/A",
+      "conditions": "Proactive deadline reminders are part of RA service.",
+      "billing_code": "N/A"
+    },
+    {
+      "scenario_category": "Dispute Resolution",
+      "scenario_description": "Customer disputes charge (valid concern)",
+      "waive_service_fee": false,
+      "waive_state_fee": false,
+      "approval_required": true,
+      "approval_authority": "Manager",
+      "conditions": "Review case-by-case. Offer credit toward future service rather than refund.",
+      "billing_code": "COMP-DISPUTE"
+    },
+    {
+      "scenario_category": "Volume Discount",
+      "scenario_description": "Client with 5+ entities",
+      "waive_service_fee": false,
+      "waive_state_fee": false,
+      "approval_required": true,
+      "approval_authority": "Manager",
+      "conditions": "5-9 entities=10% off; 10-24=15% off; 25+=20% off. State fees at cost.",
+      "billing_code": "DISC-VOLUME"
+    }
+  ]
+}

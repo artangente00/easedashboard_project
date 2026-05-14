@@ -1,0 +1,45 @@
+{
+  "jurisdiction": "NY",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ny-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 225,
+      "total_state_fee": 225,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard fee for foreign corporations; no online filing available."
+    },
+    {
+      "key": "ny-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 250,
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLCs must submit a recent Certificate of Existence."
+    },
+    {
+      "key": "ny-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 135,
+      "total_state_fee": 135,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee required for all foreign nonprofits; Certificate of Existence required."
+    }
+  ]
+}

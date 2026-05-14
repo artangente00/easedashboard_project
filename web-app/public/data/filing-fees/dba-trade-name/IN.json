@@ -1,0 +1,45 @@
+{
+  "jurisdiction": "IN",
+  "filing_type": "DBA_TRADE_NAME",
+  "scenarios": [
+    {
+      "key": "in-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 26,
+      "total_state_fee": 26,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Certificate of Assumed Business Name for nonprofit entities"
+    },
+    {
+      "key": "in-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 30,
+      "total_state_fee": 30,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Certificate of Assumed Business Name for all other entities"
+    },
+    {
+      "key": "in-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 30,
+      "total_state_fee": 30,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Certificate of Assumed Business Name for all other entities"
+    }
+  ]
+}

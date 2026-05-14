@@ -1,0 +1,141 @@
+name: PR Checks
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # ── Secret Scanning ──────────────────────────────────────────
+      - name: TruffleHog secret scan
+        uses: trufflesecurity/trufflehog@main
+        with:
+          extra_args: --only-verified
+
+      # ── Python ───────────────────────────────────────────────────
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Python syntax check
+        run: |
+          cd backend
+          python3 -c "
+          import ast, glob, sys
+          bad = []
+          for f in glob.glob('app/**/*.py', recursive=True):
+              try: ast.parse(open(f).read())
+              except SyntaxError as e: bad.append(f'{f}: {e}')
+          if bad:
+              for b in bad: print(b)
+              sys.exit(1)
+          print('Python OK')
+          "
+      - name: Lint — no current_user.sub on FK'd user columns
+        run: cd backend && python3 scripts/lint_user_id_fks.py
+      - name: Python dependency audit
+        run: |
+          pip install pip-audit --quiet
+          # python-multipart bumped to 0.0.27 (closes CVE-2026-40347 and
+          # CVE-2026-42561). Other ignores below are framework-level CVEs
+          # we accept (see commit 0fc4a1db / audit memo for context).
+          pip-audit -r backend/requirements.txt \
+            --ignore-vuln PYSEC-2023-212 \
+            --ignore-vuln CVE-2024-23342 \
+            --ignore-vuln CVE-2026-24486
+
+      # ── Node / TypeScript ────────────────────────────────────────
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Install dependencies
+        run: cd web-app && npm ci --prefer-offline
+      - name: TypeScript type check
+        run: cd web-app && npx tsc --noEmit
+      - name: Next.js build
+        run: cd web-app && npm run build
+        env:
+          # Match the Dockerfile build — Sentry's source-map generation pushes
+          # the default 2GB node heap past the limit on CI runners.
+          NODE_OPTIONS: --max-old-space-size=4096
+
+  # ── Alembic Migration Validation ─────────────────────────────────
+  migration-validate:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        # Matches prod (RDS PostgreSQL 17.6). The baseline.sql loaded by
+        # migration 001 uses pg17-specific session parameters (e.g.
+        # transaction_timeout, \restrict pragmas) that don't parse on pg15.
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: ease
+          POSTGRES_PASSWORD: ease
+          POSTGRES_DB: ease_dashboard_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U ease -d ease_dashboard_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      # The app's create_async_engine needs asyncpg; alembic uses sync psycopg.
+      DATABASE_URL: postgresql+asyncpg://ease:ease@localhost:5432/ease_dashboard_test
+      ALEMBIC_DATABASE_URL: postgresql://ease:ease@localhost:5432/ease_dashboard_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Install backend dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt
+          # requirements-dev pulls in pytest + httpx + pytest-asyncio for the
+          # integration-test step below. Missed when commit 30bd9809 added
+          # the pytest step — older PRs predated this workflow change so it
+          # never actually ran until now.
+          pip install -r backend/requirements-dev.txt
+      - name: Wait for Postgres
+        run: |
+          for i in $(seq 1 30); do
+            pg_isready -h localhost -p 5432 -U ease -d ease_dashboard_test && exit 0
+            sleep 2
+          done
+          exit 1
+      - name: Bootstrap alembic_version (mirror deploy.yml)
+        working-directory: backend
+        run: python fix_alembic_heads.py
+      - name: alembic upgrade head (fresh DB)
+        working-directory: backend
+        run: alembic upgrade head
+      # Reversibility probe removed: migration 001 (prod baseline squash) is
+      # intentionally non-reversible — squashing many prior migrations into
+      # a single replay means downgrade would need to restore cumulative DROPs
+      # we don't maintain. CI teardown happens by dropping the DB container
+      # entirely, which is the correct reset for a disposable env.
+      - name: Verify single head
+        working-directory: backend
+        run: |
+          heads=$(alembic heads | grep -c '(head)' || true)
+          if [ "$heads" != "1" ]; then
+            echo "ERROR: expected 1 head, got $heads"; alembic heads; exit 1
+          fi
+
+      # ── Smoke step: fail fast if test collection breaks (driver mismatch,
+      # import-time engine misconfig, missing dep). Runs in <1s; if this is
+      # red, the suite never had a chance — don't bother running it.
+      - name: Pytest — collection smoke
+        working-directory: backend
+        timeout-minutes: 2
+        run: pytest --collect-only -q
+
+      # ── Pytest — runs against the same Postgres used for migration validation.
+      # Integration tests POST to the 5 client sub-resource create endpoints
+      # with realistic wizard payloads and assert the handler returns 2xx / 4xx
+      # (never 500). Catches the class of bugs that shipped this week: missing
+      # handlers, schema mismatches, asyncpg type errors, FK violations.
+      - name: Pytest — integration tests
+        working-directory: backend
+        timeout-minutes: 10
+        run: pytest -q --no-header

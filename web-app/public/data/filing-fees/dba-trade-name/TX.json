@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "TX",
+  "filing_type": "DBA_TRADE_NAME",
+  "scenarios": [
+    {
+      "key": "tx-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Assumed name certificate filing"
+    },
+    {
+      "key": "tx-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Assumed name certificate filing"
+    }
+  ]
+}

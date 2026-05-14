@@ -1,0 +1,134 @@
+{
+  "jurisdiction": "AZ",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "az-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 0,
+      "total_state_fee": 0,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Form states 'Filing Fee: None (regular processing)'. :contentReference[oaicite:5]{index=5}"
+    },
+    {
+      "key": "az-corporation-expedited-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 0,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 35
+        }
+      ],
+      "total_state_fee": 35,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Form states 'Filing Fee: None (regular processing)'. :contentReference[oaicite:5]{index=5} Corporation fee schedule lists 'Statement of Change of Known Place of Business Address, Principal Office Address or Statutory Agent – Expedited $35.00'. Same-day/next-day services are available at higher additional fees per the general expedite schedule but are referenced generically in the form instructions. :contentReference[oaicite:6]{index=6}"
+    },
+    {
+      "key": "az-corporation-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 0,
+      "total_state_fee": 0,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Form states 'Filing Fee: None (regular processing)'. :contentReference[oaicite:5]{index=5}"
+    },
+    {
+      "key": "az-corporation-expedited-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 0,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 35
+        }
+      ],
+      "total_state_fee": 35,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Form states 'Filing Fee: None (regular processing)'. :contentReference[oaicite:5]{index=5} Corporation fee schedule lists 'Statement of Change of Known Place of Business Address, Principal Office Address or Statutory Agent – Expedited $35.00'. Same-day/next-day services are available at higher additional fees per the general expedite schedule but are referenced generically in the form instructions. :contentReference[oaicite:6]{index=6}"
+    },
+    {
+      "key": "az-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Form states 'Filing Fee: $5.00 (regular processing)'. :contentReference[oaicite:7]{index=7}"
+    },
+    {
+      "key": "az-llc-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 35
+        }
+      ],
+      "total_state_fee": 40,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Form states 'Filing Fee: $5.00 (regular processing)'. :contentReference[oaicite:7]{index=7} LLC fee schedule lists 'LLC Statement of Change of Principal Address or Statutory Agent – Expedited $40.00', which is regular fee ($5) plus $35 expedite; we record the $35 expedite add-on as a separate variable. Form instructions also reference additional Same Day/Next Day services at higher prices via the general expedite schedule. :contentReference[oaicite:8]{index=8}"
+    },
+    {
+      "key": "az-llc-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Form states 'Filing Fee: $5.00 (regular processing)'. :contentReference[oaicite:7]{index=7}"
+    },
+    {
+      "key": "az-llc-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 5,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 35
+        }
+      ],
+      "total_state_fee": 40,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Form states 'Filing Fee: $5.00 (regular processing)'. :contentReference[oaicite:7]{index=7} LLC fee schedule lists 'LLC Statement of Change of Principal Address or Statutory Agent – Expedited $40.00', which is regular fee ($5) plus $35 expedite; we record the $35 expedite add-on as a separate variable. Form instructions also reference additional Same Day/Next Day services at higher prices via the general expedite schedule. :contentReference[oaicite:8]{index=8}"
+    }
+  ]
+}

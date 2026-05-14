@@ -1,0 +1,184 @@
+{
+  "jurisdiction": "LA",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "la-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "technology_surcharge",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard online filing via GeauxBiz for foreign corporations."
+    },
+    {
+      "key": "la-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper/mail filings do not include technology fees."
+    },
+    {
+      "key": "la-corporation-foreign-two_hour-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 180,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "24-hour expedite available only for walk-in filings."
+    },
+    {
+      "key": "la-corporation-foreign-two_hour-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 200,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "2-hour expedite available only in Baton Rouge SOS office."
+    },
+    {
+      "key": "la-corporation-foreign-expedited-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 75
+        }
+      ],
+      "total_state_fee": 225,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fastest expedite tier."
+    },
+    {
+      "key": "la-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "technology_surcharge",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 155,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC filing online."
+    },
+    {
+      "key": "la-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filings do not include online surcharge."
+    },
+    {
+      "key": "la-llc-foreign-two_hour-in_person",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 180,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "24-hour expedite level."
+    },
+    {
+      "key": "la-llc-foreign-two_hour-in_person",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 200,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "2-hour expedite level."
+    },
+    {
+      "key": "la-llc-foreign-expedited-in_person",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 150,
+      "additional_fees": [
+        {
+          "description": "expedite_fee",
+          "amount": 75
+        }
+      ],
+      "total_state_fee": 225,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fastest expedite level."
+    }
+  ]
+}

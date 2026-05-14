@@ -1,0 +1,228 @@
+{
+  "jurisdiction": "UT",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ut-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 59,
+      "total_state_fee": 59,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing fee for a Foreign Registration Statement for a foreign LLC; online filings generally process faster but at the same fee."
+    },
+    {
+      "key": "ut-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 59,
+      "total_state_fee": 59,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filings (mail or in-person drop-off) are accepted at the same base fee; standard processing time is typically 7–10 business days."
+    },
+    {
+      "key": "ut-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 59,
+      "additional_fees": [
+        {
+          "description": "other",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 64,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign Registration Statements can be submitted by fax with a small fax-handling fee in addition to the base filing fee."
+    },
+    {
+      "key": "ut-llc-foreign-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 59,
+      "additional_fees": [
+        {
+          "description": "expedite",
+          "amount": 75
+        }
+      ],
+      "total_state_fee": 134,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedite applies to mailed or in-person filings; same base fee plus 75.00 expedite surcharge."
+    },
+    {
+      "key": "ut-llc-foreign-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 59,
+      "additional_fees": [
+        {
+          "description": "expedite",
+          "amount": 75
+        },
+        {
+          "description": "other",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 139,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Faxed foreign LLC registrations can request expedited processing; total reflects base fee plus expedite and fax handling."
+    },
+    {
+      "key": "ut-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 59,
+      "total_state_fee": 59,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing fee for foreign profit corporations; same fee across profit and nonprofit corporations in Utah’s fee schedule."
+    },
+    {
+      "key": "ut-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 59,
+      "total_state_fee": 59,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filings accepted at the same statutory fee."
+    },
+    {
+      "key": "ut-corporation-foreign-expedited-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 59,
+      "additional_fees": [
+        {
+          "description": "expedite",
+          "amount": 75
+        }
+      ],
+      "total_state_fee": 134,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedite option is added to the base filing fee for faster processing."
+    },
+    {
+      "key": "ut-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 59,
+      "total_state_fee": 59,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee schedule lists foreign nonprofit corporation registration at 59.00; same whether filed online or by mail."
+    },
+    {
+      "key": "ut-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 59,
+      "total_state_fee": 59,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "No fee difference between online and paper filings."
+    },
+    {
+      "key": "ut-nonprofit-foreign-expedited-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 59,
+      "additional_fees": [
+        {
+          "description": "expedite",
+          "amount": 75
+        }
+      ],
+      "total_state_fee": 134,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedite available for nonprofit foreign registration filings at the standard 75.00 expedite fee."
+    },
+    {
+      "key": "ut-lp-foreign-standard-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 70,
+      "total_state_fee": 70,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Utah fee schedule lists 70.00 for foreign LP and LLP registrations; applies whether filed online or via paper."
+    },
+    {
+      "key": "ut-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "total_state_fee": 70,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same fee as online filings."
+    },
+    {
+      "key": "ut-lp-foreign-expedited-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "expedite",
+          "amount": 75
+        }
+      ],
+      "total_state_fee": 145,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited processing available by adding the 75.00 expedite fee to the 70.00 base filing fee."
+    }
+  ]
+}

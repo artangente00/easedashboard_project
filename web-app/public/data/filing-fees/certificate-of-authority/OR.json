@@ -1,0 +1,45 @@
+{
+  "jurisdiction": "OR",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "or-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 275,
+      "total_state_fee": 275,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Corporations must provide a Certificate of Good Standing dated ≤60 days."
+    },
+    {
+      "key": "or-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 275,
+      "total_state_fee": 275,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLCs must include a Certificate of Existence from their home state."
+    },
+    {
+      "key": "or-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Nonprofits pay a reduced qualification fee."
+    }
+  ]
+}

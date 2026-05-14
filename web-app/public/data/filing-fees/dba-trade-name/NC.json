@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "NC",
+  "filing_type": "DBA_TRADE_NAME",
+  "scenarios": [
+    {
+      "key": "nc-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 26,
+      "total_state_fee": 26,
+      "quote_required": false,
+      "county_level": true,
+      "publication_required": false,
+      "notes": "Assumed name, sample county fee"
+    },
+    {
+      "key": "nc-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 26,
+      "total_state_fee": 26,
+      "quote_required": false,
+      "county_level": true,
+      "publication_required": false,
+      "notes": "Assumed name, sample county fee"
+    }
+  ]
+}

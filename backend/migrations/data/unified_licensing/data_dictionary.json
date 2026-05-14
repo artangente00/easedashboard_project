@@ -1,0 +1,1282 @@
+[
+  {
+    "field_name": "state_code",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "State Code"
+  },
+  {
+    "field_name": "state_name",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "State Name"
+  },
+  {
+    "field_name": "license_type",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "License Type"
+  },
+  {
+    "field_name": "license_category",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "License Category"
+  },
+  {
+    "field_name": "license_name",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "License Name"
+  },
+  {
+    "field_name": "regulatory_agency",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Regulatory Agency"
+  },
+  {
+    "field_name": "agency_website",
+    "sheet": "Company_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Agency Website"
+  },
+  {
+    "field_name": "nmls_filing_url",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Nmls Filing Url"
+  },
+  {
+    "field_name": "statute_reference",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Statute Reference"
+  },
+  {
+    "field_name": "application_fee",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Application Fee"
+  },
+  {
+    "field_name": "license_registration_fee",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "License Registration Fee"
+  },
+  {
+    "field_name": "nmls_processing_fee",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Nmls Processing Fee"
+  },
+  {
+    "field_name": "total_est_new_app_cost",
+    "sheet": "Company_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Total Est New App Cost"
+  },
+  {
+    "field_name": "surety_bond_required",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Surety Bond Required"
+  },
+  {
+    "field_name": "bond_min_amount",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Bond Min Amount"
+  },
+  {
+    "field_name": "esb_allowed",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Esb Allowed"
+  },
+  {
+    "field_name": "esb_required",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Esb Required"
+  },
+  {
+    "field_name": "net_worth_requirement",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Net Worth Requirement"
+  },
+  {
+    "field_name": "new_app_financial_statement_req",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "New App Financial Statement Req"
+  },
+  {
+    "field_name": "annual_fs_requirement",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Annual Fs Requirement"
+  },
+  {
+    "field_name": "fs_guidance",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Fs Guidance"
+  },
+  {
+    "field_name": "mu2_credit_report_direct_owners",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu2 Credit Report Direct Owners"
+  },
+  {
+    "field_name": "mu2_credit_report_qualified_individuals",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu2 Credit Report Qualified Individuals"
+  },
+  {
+    "field_name": "mu2_credit_report_indirect_owners",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu2 Credit Report Indirect Owners"
+  },
+  {
+    "field_name": "mu2_cbc_direct_owner_exec_officers",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu2 Cbc Direct Owner Exec Officers"
+  },
+  {
+    "field_name": "mu2_cbc_indirect_owners",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu2 Cbc Indirect Owners"
+  },
+  {
+    "field_name": "mu2_cbc_qualified_individuals",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu2 Cbc Qualified Individuals"
+  },
+  {
+    "field_name": "mu2_credit_report_explanations_required",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu2 Credit Report Explanations Required"
+  },
+  {
+    "field_name": "mcr_required",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mcr Required"
+  },
+  {
+    "field_name": "mu1_form_required",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu1 Form Required"
+  },
+  {
+    "field_name": "mu2_form_required",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu2 Form Required"
+  },
+  {
+    "field_name": "mu3_form_required",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Mu3 Form Required"
+  },
+  {
+    "field_name": "processing_time_days",
+    "sheet": "Company_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Processing Time Days"
+  },
+  {
+    "field_name": "ease_score",
+    "sheet": "Company_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Ease Score"
+  },
+  {
+    "field_name": "first_wave_candidate",
+    "sheet": "Company_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "First Wave Candidate"
+  },
+  {
+    "field_name": "est_total_initial_cost",
+    "sheet": "Company_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Est Total Initial Cost"
+  },
+  {
+    "field_name": "notes",
+    "sheet": "Company_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. New Application",
+    "description": "Notes"
+  },
+  {
+    "field_name": "state_code",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "State Code"
+  },
+  {
+    "field_name": "state_name",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "State Name"
+  },
+  {
+    "field_name": "license_type",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "License Type"
+  },
+  {
+    "field_name": "license_category",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "License Category"
+  },
+  {
+    "field_name": "license_name",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "License Name"
+  },
+  {
+    "field_name": "renewal_fee",
+    "sheet": "Company_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Renewal Fee"
+  },
+  {
+    "field_name": "nmls_renewal_processing_fee",
+    "sheet": "Company_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Nmls Renewal Processing Fee"
+  },
+  {
+    "field_name": "total_est_annual_renewal_cost",
+    "sheet": "Company_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Total Est Annual Renewal Cost"
+  },
+  {
+    "field_name": "renewal_window_start",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Renewal Window Start"
+  },
+  {
+    "field_name": "renewal_window_end",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Renewal Window End"
+  },
+  {
+    "field_name": "late_renewal_allowed",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Late Renewal Allowed"
+  },
+  {
+    "field_name": "late_renewal_deadline",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Late Renewal Deadline"
+  },
+  {
+    "field_name": "reinstatement_process",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Reinstatement Process"
+  },
+  {
+    "field_name": "surety_bond_must_be_maintained",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Surety Bond Must Be Maintained"
+  },
+  {
+    "field_name": "bond_amount_for_renewal",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Bond Amount For Renewal"
+  },
+  {
+    "field_name": "net_worth_min_for_renewal",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Net Worth Min For Renewal"
+  },
+  {
+    "field_name": "annual_fs_required_for_renewal",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Annual Fs Required For Renewal"
+  },
+  {
+    "field_name": "fs_deadline",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Fs Deadline"
+  },
+  {
+    "field_name": "annual_report_required_beyond_nmls",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Annual Report Required Beyond Nmls"
+  },
+  {
+    "field_name": "mcr_required",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Mcr Required"
+  },
+  {
+    "field_name": "mcr_filing_deadlines",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Mcr Filing Deadlines"
+  },
+  {
+    "field_name": "registered_agent_must_be_current",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Registered Agent Must Be Current"
+  },
+  {
+    "field_name": "dba_must_be_current",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Dba Must Be Current"
+  },
+  {
+    "field_name": "renewal_attestation_required",
+    "sheet": "Company_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Renewal Attestation Required"
+  },
+  {
+    "field_name": "notes",
+    "sheet": "Company_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Co. Renewal",
+    "description": "Notes"
+  },
+  {
+    "field_name": "state_code",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "State Code"
+  },
+  {
+    "field_name": "state_name",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "State Name"
+  },
+  {
+    "field_name": "license_type",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "License Type"
+  },
+  {
+    "field_name": "license_name",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "License Name"
+  },
+  {
+    "field_name": "application_fee",
+    "sheet": "MLO_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Application Fee"
+  },
+  {
+    "field_name": "nmls_processing_fee",
+    "sheet": "MLO_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Nmls Processing Fee"
+  },
+  {
+    "field_name": "total_est_new_app_cost",
+    "sheet": "MLO_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Total Est New App Cost"
+  },
+  {
+    "field_name": "pre_license_ed_hours_federal_min",
+    "sheet": "MLO_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Pre License Ed Hours Federal Min"
+  },
+  {
+    "field_name": "federal_required_topics",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Federal Required Topics"
+  },
+  {
+    "field_name": "state_specific_pre_license_hours",
+    "sheet": "MLO_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "State Specific Pre License Hours"
+  },
+  {
+    "field_name": "state_specific_pre_license_topics",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "State Specific Pre License Topics"
+  },
+  {
+    "field_name": "approved_education_providers",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Approved Education Providers"
+  },
+  {
+    "field_name": "safe_mlo_test_required",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Safe Mlo Test Required"
+  },
+  {
+    "field_name": "national_component_pass_score",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "National Component Pass Score"
+  },
+  {
+    "field_name": "state_specific_test_required",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "State Specific Test Required"
+  },
+  {
+    "field_name": "state_specific_test_topics",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "State Specific Test Topics"
+  },
+  {
+    "field_name": "state_test_pass_score",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "State Test Pass Score"
+  },
+  {
+    "field_name": "fbi_cbc_required",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Fbi Cbc Required"
+  },
+  {
+    "field_name": "credit_report_required",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Credit Report Required"
+  },
+  {
+    "field_name": "credit_report_disqualifying_factors",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Credit Report Disqualifying Factors"
+  },
+  {
+    "field_name": "individual_surety_bond_required",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Individual Surety Bond Required"
+  },
+  {
+    "field_name": "individual_bond_amount",
+    "sheet": "MLO_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Individual Bond Amount"
+  },
+  {
+    "field_name": "sponsorship_required",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Sponsorship Required"
+  },
+  {
+    "field_name": "can_hold_license_without_sponsorship",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Can Hold License Without Sponsorship"
+  },
+  {
+    "field_name": "temp_authority_while_pending",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Temp Authority While Pending"
+  },
+  {
+    "field_name": "mu4_form_required",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Mu4 Form Required"
+  },
+  {
+    "field_name": "additional_state_forms",
+    "sheet": "MLO_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Additional State Forms"
+  },
+  {
+    "field_name": "minimum_age",
+    "sheet": "MLO_New_License",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Minimum Age"
+  },
+  {
+    "field_name": "felony_disqualification_period",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Felony Disqualification Period"
+  },
+  {
+    "field_name": "typical_processing_timeline",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Typical Processing Timeline"
+  },
+  {
+    "field_name": "notes",
+    "sheet": "MLO_New_License",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO New Application",
+    "description": "Notes"
+  },
+  {
+    "field_name": "state_code",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "State Code"
+  },
+  {
+    "field_name": "state_name",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "State Name"
+  },
+  {
+    "field_name": "license_type",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "License Type"
+  },
+  {
+    "field_name": "license_name",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "License Name"
+  },
+  {
+    "field_name": "renewal_fee",
+    "sheet": "MLO_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Renewal Fee"
+  },
+  {
+    "field_name": "nmls_renewal_processing_fee",
+    "sheet": "MLO_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Nmls Renewal Processing Fee"
+  },
+  {
+    "field_name": "total_est_annual_renewal_cost",
+    "sheet": "MLO_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Total Est Annual Renewal Cost"
+  },
+  {
+    "field_name": "renewal_window_start",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Renewal Window Start"
+  },
+  {
+    "field_name": "renewal_window_end",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Renewal Window End"
+  },
+  {
+    "field_name": "late_renewal_allowed",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Late Renewal Allowed"
+  },
+  {
+    "field_name": "late_renewal_deadline",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Late Renewal Deadline"
+  },
+  {
+    "field_name": "late_renewal_penalty_fee",
+    "sheet": "MLO_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Late Renewal Penalty Fee"
+  },
+  {
+    "field_name": "reinstatement_process",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Reinstatement Process"
+  },
+  {
+    "field_name": "ce_total_hours_required",
+    "sheet": "MLO_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Ce Total Hours Required"
+  },
+  {
+    "field_name": "federal_required_ce_topics",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Federal Required Ce Topics"
+  },
+  {
+    "field_name": "state_specific_ce_hours",
+    "sheet": "MLO_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "State Specific Ce Hours"
+  },
+  {
+    "field_name": "state_specific_ce_topics",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "State Specific Ce Topics"
+  },
+  {
+    "field_name": "ce_completion_deadline",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Ce Completion Deadline"
+  },
+  {
+    "field_name": "approved_ce_providers",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Approved Ce Providers"
+  },
+  {
+    "field_name": "updated_background_check_at_renewal",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Updated Background Check At Renewal"
+  },
+  {
+    "field_name": "updated_credit_report_at_renewal",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Updated Credit Report At Renewal"
+  },
+  {
+    "field_name": "sponsorship_must_be_active",
+    "sheet": "MLO_Renewal",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Sponsorship Must Be Active"
+  },
+  {
+    "field_name": "state_specific_renewal_forms",
+    "sheet": "MLO_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "State Specific Renewal Forms"
+  },
+  {
+    "field_name": "notes",
+    "sheet": "MLO_Renewal",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "MLO Renewal",
+    "description": "Notes"
+  },
+  {
+    "field_name": "state_name",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "State Name"
+  },
+  {
+    "field_name": "license_name",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "License Name"
+  },
+  {
+    "field_name": "applies_to",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Applies To"
+  },
+  {
+    "field_name": "requirement_type",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Requirement Type"
+  },
+  {
+    "field_name": "required_bond_amount",
+    "sheet": "Bond_Requirements",
+    "data_type": "numeric",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Required Bond Amount"
+  },
+  {
+    "field_name": "tier_metric_name",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Tier Metric Name"
+  },
+  {
+    "field_name": "tier_metric_definition",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Tier Metric Definition"
+  },
+  {
+    "field_name": "tier_metric_period",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Tier Metric Period"
+  },
+  {
+    "field_name": "tier_condition",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Tier Condition"
+  },
+  {
+    "field_name": "filing_method",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Filing Method"
+  },
+  {
+    "field_name": "renewal_cycle",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Renewal Cycle"
+  },
+  {
+    "field_name": "statute_citation",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Statute Citation"
+  },
+  {
+    "field_name": "notes",
+    "sheet": "Bond_Requirements",
+    "data_type": "text",
+    "source_file": "Bond Audit Research",
+    "source_sheet": "Bond Audit Research - Company / Individual / Servicing",
+    "description": "Notes"
+  },
+  {
+    "field_name": "state_code",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "State Code"
+  },
+  {
+    "field_name": "primary_regulatory_agency",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Primary Regulatory Agency"
+  },
+  {
+    "field_name": "agency_division",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Agency Division"
+  },
+  {
+    "field_name": "agency_phone",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Agency Phone"
+  },
+  {
+    "field_name": "agency_email",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Agency Email"
+  },
+  {
+    "field_name": "agency_website",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Agency Website"
+  },
+  {
+    "field_name": "nmls_state_page_url",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Nmls State Page Url"
+  },
+  {
+    "field_name": "online_filing_url",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Online Filing Url"
+  },
+  {
+    "field_name": "secretary_of_state_website",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Secretary Of State Website"
+  },
+  {
+    "field_name": "sos_business_filing_url",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Sos Business Filing Url"
+  },
+  {
+    "field_name": "registered_agent_filing_office",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Registered Agent Filing Office"
+  },
+  {
+    "field_name": "dba_trade_name_filing_office",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Dba Trade Name Filing Office"
+  },
+  {
+    "field_name": "notes",
+    "sheet": "State_Agency_Directory",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "State Agency Directory",
+    "description": "Notes"
+  },
+  {
+    "field_name": "state_code",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "State Code"
+  },
+  {
+    "field_name": "license_type",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "License Type"
+  },
+  {
+    "field_name": "workflow",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Workflow"
+  },
+  {
+    "field_name": "obligation_type",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Obligation Type"
+  },
+  {
+    "field_name": "obligation_description",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Obligation Description"
+  },
+  {
+    "field_name": "trigger",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Trigger"
+  },
+  {
+    "field_name": "due_date_rule",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Due Date Rule"
+  },
+  {
+    "field_name": "reminder_cadence_days_before",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Reminder Cadence Days Before"
+  },
+  {
+    "field_name": "filing_fee",
+    "sheet": "Obligation_Templates",
+    "data_type": "numeric",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Filing Fee"
+  },
+  {
+    "field_name": "required_documents",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Required Documents"
+  },
+  {
+    "field_name": "filing_method",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Filing Method"
+  },
+  {
+    "field_name": "filing_url",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Filing Url"
+  },
+  {
+    "field_name": "priority",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Priority"
+  },
+  {
+    "field_name": "is_recurring",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Is Recurring"
+  },
+  {
+    "field_name": "recurrence",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Recurrence"
+  },
+  {
+    "field_name": "depends_on",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Depends On"
+  },
+  {
+    "field_name": "notes",
+    "sheet": "Obligation_Templates",
+    "data_type": "text",
+    "source_file": "Combined_NMLS_Database",
+    "source_sheet": "Obligation Templates",
+    "description": "Notes"
+  }
+]

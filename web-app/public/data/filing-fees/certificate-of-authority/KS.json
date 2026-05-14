@@ -1,0 +1,58 @@
+{
+  "jurisdiction": "KS",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ks-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 115,
+      "total_state_fee": 115,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign corporation (profit, nonprofit or professional) application filed by mail or in-person per Kansas securities. Filing fee is $115. No online filing available. :contentReference[oaicite:1]{index=1}"
+    },
+    {
+      "key": "ks-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 165,
+      "total_state_fee": 165,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC/LP/LLLP/LLP application filed by mail or in-person; fee per Kansas SOS schedule is $165. No online filing for foreign LLC. :contentReference[oaicite:2]{index=2}"
+    },
+    {
+      "key": "ks-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 135,
+      "total_state_fee": 135,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Corp foreign application by fax — state fee per SOS instructions is $135. :contentReference[oaicite:3]{index=3}"
+    },
+    {
+      "key": "ks-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 185,
+      "total_state_fee": 185,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC/LP/LLLP/LLP application by fax — fee is $185 per public guidelines. :contentReference[oaicite:4]{index=4}"
+    }
+  ]
+}

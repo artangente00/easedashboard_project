@@ -1,0 +1,439 @@
+{
+    "state_corp_registration_fees": [
+      {
+        "state": "Alabama",
+        "domestic_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 191.0,
+            "details": "$191 Standard 28 days(paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 291.0,
+            "details": "$291 Expedited 7 days (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 236.0,
+            "details": "$236 Standard 2 days (Online)"
+          }
+        ],
+        "foreign_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 182.0,
+            "details": "$182 Standard 14 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 278.0,
+            "details": "$278 Expedited 3 days (paper)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 184.0,
+            "details": "$184 Standard 2 days (Online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 60.0,
+              "details": "$60.00"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 60.0,
+              "details": "$60.00"
+            }
+          ]
+        }
+      },
+      {
+        "state": "Alaska",
+        "domestic_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 250.0,
+            "details": "250 Standard Same day (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 250.0,
+            "details": "$250 Standard 10 day (Paper)"
+          }
+        ],
+        "foreign_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 350.0,
+            "details": "$350 Standard same day (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 350.0,
+            "details": "$350 Standard 10 day (Paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 100.0,
+              "details": "$100.00"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 200.0,
+              "details": "$200.00"
+            }
+          ]
+        }
+      },
+      {
+        "state": "Arizona",
+        "domestic_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 60.0,
+            "details": "$60 Standard 20 days (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 95.0,
+            "details": "$95 expedited 8 days (Online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 60.0,
+            "details": "$60 Standard 50 days (Paper)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 95.0,
+            "details": "$95 Expedited 24 days (paper)"
+          }
+        ],
+        "foreign_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 175.0,
+            "details": "$175 Standard 20 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 210.0,
+            "details": "$210 Expedited 5 days (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 45.0,
+              "details": "$45.00"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 45.0,
+              "details": "$45.00"
+            }
+          ]
+        }
+      },
+      {
+        "state": "Arkansas",
+        "domestic_corp_filings": [
+          {
+            "id": "option_1",
+              "fee_usd": 45.0,
+              "details": "$45 Standard 7 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 50.0,
+            "details": "$50 Standard 2 days (paper)"
+          }
+        ],
+        "foreign_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 270.0,
+            "details": "$270 Standard 7 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 300.0,
+            "details": "$300 Standard 2 days  (paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 150.0,
+              "details": "$150 minimum"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 150.0,
+              "details": "$150 minimum"
+            }
+          ]
+        }
+      },
+      {
+        "state": "California",
+        "domestic_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 125.0,
+            "details": "$125 Standard 6 days (online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 450.0,
+            "details": "$450 Expedited 1 day (Online)"
+          }
+        ],
+        "foreign_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "$100.00"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 15.0,
+            "details": "+$15 (in-person)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 350.0,
+            "details": "+$350 (24 hours)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 500.0,
+            "details": "+ $500 (4 hours)"
+          },
+          {
+            "id": "option_5",
+            "fee_usd": 750.0,
+            "details": "+ $750 (same day)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 25.0,
+              "details": "$25.00"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 25.0,
+              "details": "$25.00"
+            }
+          ]
+        }
+      },
+      {
+        "state": "Colorado",
+        "domestic_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 50.0,
+            "details": "$50 Standard Same day (online)"
+          }
+        ],
+        "foreign_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "$100 Standard Same day (online)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 10.0,
+              "details": "$10.00"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 10.0,
+              "details": "$10.00"
+            }
+          ]
+        }
+      },
+      {
+        "state": "Connecticut",
+        "domestic_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 400.0,
+            "details": "$400 Standard 7 days (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 450.0,
+            "details": "$450 Expedited 1 day (online)"
+          },
+          {
+            "id": "option_3",
+            "fee_usd": 400.0,
+            "details": "$400 Standard 5 days (fax)"
+          },
+          {
+            "id": "option_4",
+            "fee_usd": 450.0,
+            "details": "$450 Expedited Same day(Fax)"
+          },
+          {
+            "id": "option_5",
+            "fee_usd": 400.0,
+            "details": "$400 Standard 10 days (Paper)"
+          },
+          {
+            "id": "option_6",
+            "fee_usd": 450.0,
+            "details": "$450 Expedited Same Day (paper)"
+          }
+        ],
+        "foreign_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 385.0,
+            "details": "$385 Standard 3 days (Online)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 385.0,
+            "details": "$385 Standard 7 days (Paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 150.0,
+              "details": "$150.00"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 435.0,
+              "details": "$435.00"
+            }
+          ]
+        }
+      },
+
+      {
+        "state": "Wyoming",
+        "domestic_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 100.0,
+            "details": "$100 Standard 7 days (paper)"
+          },
+          {
+            "id": "option_2",
+            "fee_usd": 102.0,
+            "details": "$102 Same day (online)"
+          }
+        ],
+        "foreign_corp_filings": [
+          {
+            "id": "option_1",
+            "fee_usd": 150.0,
+            "details": "$150 Standard 15 days (paper)"
+          }
+        ],
+        "domestic_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 60.0,
+              "details": "$60 minimum"
+            }
+          ]
+        },
+        "foreign_annual_report": {
+          "required": true,
+          "type": "fixed",
+          "scenarios": [
+            {
+              "id": "standard",
+              "fee_usd": 60.0,
+              "details": "$60 minimum"
+            }
+          ]
+        }
+      }
+    ]
+  }
+  
+  

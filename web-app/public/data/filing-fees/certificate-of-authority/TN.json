@@ -1,0 +1,123 @@
+{
+  "jurisdiction": "TN",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "tn-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 600,
+      "total_state_fee": 600,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same statutory fee whether filed online or via paper; professional corporations use the same form and fee."
+    },
+    {
+      "key": "tn-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 600,
+      "total_state_fee": 600,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same statutory fee as online filings."
+    },
+    {
+      "key": "tn-corporation-foreign-standard-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 600,
+      "total_state_fee": 600,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Counter filings use the same 600.00 filing fee; no separate expedite tier published for this filing."
+    },
+    {
+      "key": "tn-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 600,
+      "total_state_fee": 600,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same statutory fee whether filed online, by mail, or in person."
+    },
+    {
+      "key": "tn-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 600,
+      "total_state_fee": 600,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filings processed at the same fee level as online filings."
+    },
+    {
+      "key": "tn-nonprofit-foreign-standard-in_person",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 600,
+      "total_state_fee": 600,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Counter service available; no separate statutory expedite fee published for this filing type."
+    },
+    {
+      "key": "tn-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Statutory fee is 50.00 per member, with a minimum fee of 300.00 and a maximum of 3000.00. Total fee = base_fee × number_of_members, subject to the min/max cap. Example total shown is the minimum fee of 300.00 (1–6 members)."
+    },
+    {
+      "key": "tn-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same per-member formula for paper filings: 50.00 per member, minimum 300.00, maximum 3000.00."
+    },
+    {
+      "key": "tn-llc-foreign-standard-in_person",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Counter filings use the same 50.00 per-member formula with the same 300.00 / 3000.00 caps; no separate published expedite tier."
+    }
+  ]
+}

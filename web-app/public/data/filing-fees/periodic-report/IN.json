@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "IN",
+  "filing_type": "PERIODIC_REPORT",
+  "scenarios": [
+    {
+      "key": "in-llc-domestic-annual-report-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 32,
+      "total_state_fee": 32,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Annual report filing"
+    },
+    {
+      "key": "in-llc-foreign-annual-report-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 32,
+      "total_state_fee": 32,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Annual report filing"
+    }
+  ]
+}

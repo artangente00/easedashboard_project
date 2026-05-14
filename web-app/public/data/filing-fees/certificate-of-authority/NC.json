@@ -1,0 +1,45 @@
+{
+  "jurisdiction": "NC",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "nc-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 250,
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same fee for profit and professional corporations."
+    },
+    {
+      "key": "nc-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 250,
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee is the same for domestic and foreign LLC filings."
+    },
+    {
+      "key": "nc-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 125,
+      "total_state_fee": 125,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "NC charges reduced fees for nonprofits."
+    }
+  ]
+}

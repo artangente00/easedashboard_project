@@ -1,0 +1,114 @@
+[
+  {
+    "jurisdiction": "California",
+    "entityType": "LLC",
+    "hasAnnualFiling": true,
+    "filingType": "PERIODIC_REPORT",
+    "dueDateRuleType": "fixed_month_day",
+    "dueDateRuleConfig": {
+      "month": 5,
+      "day": 15,
+      "evenOddLogic": "even"
+    },
+    "earliestFilingDateRuleType": "days_before_due",
+    "earliestFilingDateRuleConfig": {
+      "daysBefore": 60
+    },
+    "reportName": "Statement of Information (LLCs)",
+    "notes": "Biennial Statement of Information due May 15 in even-numbered years"
+  },
+  {
+    "jurisdiction": "California",
+    "entityType": "Corporation",
+    "hasAnnualFiling": true,
+    "filingType": "PERIODIC_REPORT",
+    "dueDateRuleType": "anniversary",
+    "dueDateRuleConfig": {
+      "offsetMonths": 0,
+      "offsetDays": 0
+    },
+    "earliestFilingDateRuleType": "days_before_due",
+    "earliestFilingDateRuleConfig": {
+      "daysBefore": 60
+    },
+    "reportName": "Statement of Information",
+    "notes": "Annual Statement of Information due on formation anniversary"
+  },
+  {
+    "jurisdiction": "Delaware",
+    "entityType": "LLC",
+    "hasAnnualFiling": true,
+    "filingType": "PERIODIC_REPORT",
+    "dueDateRuleType": "fixed_month_day",
+    "dueDateRuleConfig": {
+      "month": 6,
+      "day": 1
+    },
+    "earliestFilingDateRuleType": "days_before_due",
+    "earliestFilingDateRuleConfig": {
+      "daysBefore": 90
+    },
+    "reportName": "Annual Report",
+    "notes": "Annual Report due June 1"
+  },
+  {
+    "jurisdiction": "Delaware",
+    "entityType": "Corporation",
+    "hasAnnualFiling": true,
+    "filingType": "PERIODIC_REPORT",
+    "dueDateRuleType": "fixed_month_day",
+    "dueDateRuleConfig": {
+      "month": 3,
+      "day": 1
+    },
+    "earliestFilingDateRuleType": "days_before_due",
+    "earliestFilingDateRuleConfig": {
+      "daysBefore": 90
+    },
+    "reportName": "Annual Report",
+    "notes": "Annual Report due March 1"
+  },
+  {
+    "jurisdiction": "Texas",
+    "entityType": "LLC",
+    "hasAnnualFiling": true,
+    "filingType": "PERIODIC_REPORT",
+    "dueDateRuleType": "anniversary",
+    "dueDateRuleConfig": {
+      "offsetMonths": 0,
+      "offsetDays": 0
+    },
+    "earliestFilingDateRuleType": "days_before_due",
+    "earliestFilingDateRuleConfig": {
+      "daysBefore": 60
+    },
+    "reportName": "Public Information Report",
+    "notes": "Annual Public Information Report due on formation anniversary"
+  },
+  {
+    "jurisdiction": "Nevada",
+    "entityType": "LLC",
+    "hasAnnualFiling": false,
+    "notes": "No periodic report required for LLCs in Nevada"
+  },
+  {
+    "jurisdiction": "Nevada",
+    "entityType": "Corporation",
+    "hasAnnualFiling": true,
+    "filingType": "PERIODIC_REPORT",
+    "dueDateRuleType": "fixed_month_day",
+    "dueDateRuleConfig": {
+      "month": 3,
+      "day": 31
+    },
+    "earliestFilingDateRuleType": "days_before_due",
+    "earliestFilingDateRuleConfig": {
+      "daysBefore": 60
+    },
+    "reportName": "Annual List",
+    "notes": "Annual List due March 31"
+  }
+]
+
+
+

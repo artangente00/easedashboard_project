@@ -1,0 +1,312 @@
+{
+  "jurisdiction": "LA",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "la-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 27.5,
+      "total_state_fee": 27.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-corporation-next_day-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 27.5,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 57.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-corporation-two_hour-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 27.5,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 77.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-corporation-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 27.5,
+      "total_state_fee": 27.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-corporation-next_day-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 27.5,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 57.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-corporation-two_hour-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "PAPER",
+      "base_fee": 27.5,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 77.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-llc-next_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 55,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-llc-two_hour-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-llc-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-llc-next_day-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 25,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 55,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-llc-two_hour-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "PAPER",
+      "base_fee": 25,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 15,
+      "total_state_fee": 15,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-nonprofit-next_day-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 15,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 45,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-nonprofit-two_hour-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 15,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 65,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-nonprofit-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 15,
+      "total_state_fee": 15,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-nonprofit-next_day-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 15,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 30
+        }
+      ],
+      "total_state_fee": 45,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    },
+    {
+      "key": "la-nonprofit-two_hour-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "PAPER",
+      "base_fee": 15,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 65,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Louisiana offers multiple expedite tiers and charges different fees by entity type. All changes may be filed online via geauxBIZ."
+    }
+  ]
+}

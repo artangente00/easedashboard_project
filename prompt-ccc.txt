@@ -1,0 +1,327 @@
+You are a senior engineer building the EASE Compliance Platform. Your task is to build THREE things:
+
+## 1. Migration 013 — Three missing tables
+
+File: `backend/migrations/versions/013_alerts_mlo_persons.py`
+revision = '013', down_revision = '012'
+
+### A. Alerts + Alert Rules
+```sql
+CREATE TABLE alert_rules (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    client_id UUID REFERENCES clients(id) ON DELETE CASCADE,  -- NULL = global rule
+    name TEXT NOT NULL,
+    description TEXT,
+    rule_type TEXT DEFAULT 'plain_english',  -- plain_english, threshold, schedule
+    condition_text TEXT,   -- plain English rule evaluated by Claude
+    entity_type TEXT,      -- license, obligation, mlo, examination, etc.
+    severity TEXT DEFAULT 'medium',  -- critical, high, medium, low
+    channels JSONB DEFAULT '["in_app"]',  -- in_app, email, sms
+    is_active BOOLEAN DEFAULT TRUE,
+    is_global BOOLEAN DEFAULT FALSE,  -- EASE-defined rules vs client-specific
+    created_by UUID REFERENCES public_users(id) ON DELETE SET NULL,
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+CREATE TABLE alerts (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    client_id UUID NOT NULL REFERENCES clients(id) ON DELETE CASCADE,
+    rule_id UUID REFERENCES alert_rules(id) ON DELETE SET NULL,
+    entity_type TEXT,      -- license, obligation, mlo, examination, task, etc.
+    entity_id TEXT,        -- UUID of the related entity
+    title TEXT NOT NULL,
+    message TEXT,
+    severity TEXT DEFAULT 'medium',  -- critical, high, medium, low
+    status TEXT DEFAULT 'open',      -- open, acknowledged, resolved, dismissed
+    acknowledged_by UUID REFERENCES public_users(id) ON DELETE SET NULL,
+    acknowledged_at TIMESTAMPTZ,
+    resolved_at TIMESTAMPTZ,
+    is_internal BOOLEAN DEFAULT FALSE,  -- TRUE = EASE team only, FALSE = client can see
+    channels_sent JSONB DEFAULT '[]',
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW(),
+    deleted_at TIMESTAMPTZ
+);
+
+CREATE INDEX idx_alerts_client_id ON alerts(client_id);
+CREATE INDEX idx_alerts_status ON alerts(status);
+CREATE INDEX idx_alerts_entity ON alerts(entity_type, entity_id);
+CREATE INDEX idx_alert_rules_client_id ON alert_rules(client_id);
+```
+
+RLS on both tables:
+- EASE team: full access
+- Client portal: alerts WHERE client_id = current_client_id AND is_internal = FALSE AND status != 'dismissed'
+
+### B. MLO Persons (first-class entity)
+```sql
+CREATE TABLE mlo_persons (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    client_id UUID NOT NULL REFERENCES clients(id) ON DELETE CASCADE,
+    branch_id UUID REFERENCES client_branches(id) ON DELETE SET NULL,
+    dba_team_id UUID REFERENCES dba_teams(id) ON DELETE SET NULL,
+    -- Identity
+    first_name TEXT NOT NULL,
+    last_name TEXT NOT NULL,
+    nmls_id TEXT,
+    email TEXT,
+    phone TEXT,
+    -- Employment
+    employment_type TEXT DEFAULT 'w2',  -- w2, contractor_1099
+    employment_status TEXT DEFAULT 'active',  -- active, on_leave, terminated, pending
+    employment_start_date DATE,
+    employment_end_date DATE,
+    termination_reason TEXT,
+    -- NMLS data
+    licensed_states TEXT[] DEFAULT '{}',
+    total_licenses INTEGER DEFAULT 0,
+    open_alerts INTEGER DEFAULT 0,
+    ce_status TEXT DEFAULT 'unknown',  -- current, due_soon, overdue, exempt
+    ce_hours_completed INTEGER DEFAULT 0,
+    last_nmls_check TIMESTAMPTZ,
+    -- Metadata
+    version INTEGER DEFAULT 0,
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW(),
+    deleted_at TIMESTAMPTZ
+);
+
+CREATE INDEX idx_mlo_persons_client_id ON mlo_persons(client_id);
+CREATE INDEX idx_mlo_persons_nmls_id ON mlo_persons(nmls_id);
+
+-- Add FK from mlo_state_licenses to mlo_persons
+ALTER TABLE mlo_state_licenses ADD COLUMN IF NOT EXISTS mlo_person_id UUID REFERENCES mlo_persons(id) ON DELETE SET NULL;
+CREATE INDEX IF NOT EXISTS idx_mlo_state_licenses_person ON mlo_state_licenses(mlo_person_id);
+```
+
+RLS on mlo_persons: same dual-policy pattern as other client-scoped tables.
+
+### C. Control Person MU2 fields
+```sql
+ALTER TABLE control_persons
+    ADD COLUMN IF NOT EXISTS mu2_filing_status TEXT DEFAULT 'not_filed',
+    ADD COLUMN IF NOT EXISTS mu2_last_filed DATE,
+    ADD COLUMN IF NOT EXISTS mu2_next_due DATE,
+    ADD COLUMN IF NOT EXISTS background_check_status TEXT DEFAULT 'pending',
+    ADD COLUMN IF NOT EXISTS background_check_date DATE,
+    ADD COLUMN IF NOT EXISTS credit_report_date DATE,
+    ADD COLUMN IF NOT EXISTS ownership_pct NUMERIC(5,2),
+    ADD COLUMN IF NOT EXISTS role_type TEXT DEFAULT 'officer';
+```
+
+---
+
+## 2. FastAPI endpoints
+
+### A. Alerts endpoint
+File: `backend/app/api/v1/endpoints/alerts.py`
+
+```python
+router = APIRouter(prefix="/clients/{client_id}/alerts", tags=["alerts"])
+
+GET  /clients/{client_id}/alerts  — list with filters: status, severity, entity_type, is_internal
+POST /clients/{client_id}/alerts  — create alert (internal use / cascade engine)
+PATCH /clients/{client_id}/alerts/{alert_id}  — acknowledge or resolve
+DELETE /clients/{client_id}/alerts/{alert_id}  — soft delete
+
+router2 = APIRouter(prefix="/alert-rules", tags=["alert-rules"])
+GET  /alert-rules  — list all (global + client-specific)
+POST /alert-rules  — create rule
+PATCH /alert-rules/{rule_id}  — update rule
+DELETE /alert-rules/{rule_id}  — deactivate
+```
+
+All use `set_tenant_context` dependency. Explicit column selects, bound params, no f-string SQL.
+
+### B. MLO Persons endpoint
+File: `backend/app/api/v1/endpoints/mlo_persons.py`
+
+```python
+router = APIRouter(prefix="/clients/{client_id}/mlo-persons", tags=["mlo-persons"])
+
+GET    /clients/{client_id}/mlo-persons  — list with filters: status, branch_id, dba_team_id
+POST   /clients/{client_id}/mlo-persons  — create
+GET    /clients/{client_id}/mlo-persons/{mlo_id}  — detail
+PATCH  /clients/{client_id}/mlo-persons/{mlo_id}  — update (optimistic locking on version)
+DELETE /clients/{client_id}/mlo-persons/{mlo_id}  — soft delete (set employment_status=terminated)
+GET    /clients/{client_id}/mlo-persons/{mlo_id}/licenses  — their state licenses
+```
+
+On PATCH employment_status → 'terminated': call `fire_triggers(db, 'mlo', mlo_id, client_id, old_status, 'terminated', user_sub)` from cascade engine.
+
+### C. Register both routers in `backend/app/api/v1/router.py`
+
+---
+
+## 3. Compliance Command Center UI
+
+### The main component
+File: `web-app/components/client/ComplianceCommandCenter.tsx`
+
+This replaces the Licensing tab. It is the centerpiece of the client profile.
+
+**Design language:**
+- EASE design system: navy #1B3A5C, blue #2E75B6, teal #4BACC6
+- Status colors: green #28A745, amber #D97706, red #DC2626, pending #2563EB
+- Font: Inter, dense professional table layout
+- Lucide icons ONLY — no emojis
+- NO markdown tables in JSX — use proper HTML table elements
+- Cards with subtle shadow, rounded-xl borders
+
+**Layout — three sections:**
+
+### Section 1: Program Header (full width card)
+```
+[Licensing Program badge: ACTIVE/INACTIVE]
+Company name — X States Licensed | Health: [score badge] | X Active Orders | X Open Obligations
+[Last NMLS check: date] [Trigger Manual Check button]
+```
+Fetches: `GET /api/v1/clients/{id}/licensing-programs` (first result)
+
+### Section 2: State Compliance Matrix (the money view)
+A dense, sortable table. One row per state where the client has a license OR an active order.
+
+Columns:
+1. **State** — 2-letter code + full name, flag if has issues
+2. **License** — type + NMLS # (badge: Active/Expired/Pending/Surrendered)
+3. **Expires** — date, color-coded (red <30d, amber <90d, green >90d)
+4. **RA** — Registered Agent status (EASE RA badge if EASE handles it, warning if missing)
+5. **DBA** — count of DBA teams in this state + gap indicator (red if gap)
+6. **Obligations** — X current / Y overdue (mini badge)
+7. **MLOs** — count of MLOs licensed in this state
+8. **Actions** — contextual CTAs: [Renew] if expiring, [Order RA] if missing, [View] always
+
+Clicking a row opens a slide-out panel (right side, 480px wide).
+
+**Filters above table:** All States | Issues Only | Expiring Soon | Active | Pending
+
+Data fetching:
+- `GET /api/v1/clients/{id}/licenses?per_page=100` for license data
+- Merge with obligations data from `GET /api/v1/clients/{id}/obligations?per_page=100`
+- Group by state
+
+### Section 3: Active Orders panel (collapsible, below matrix)
+Lists active licensing orders with progress.
+Fetches `GET /api/v1/clients/{id}/licenses` (use company_license_orders endpoint if available, otherwise skip)
+
+### The slide-out drill-down panel
+When a state row is clicked, a right-side slide-out panel opens (fixed position, z-50, 480px, shadow-2xl).
+
+Tabs inside panel:
+1. **Overview** — license detail, key dates, NMLS link
+2. **Obligations** — list of obligations for this state/license, fulfillment status
+3. **MLOs** — MLOs licensed in this state
+4. **History** — cascade trigger log entries for this state
+
+### Wire into ClientTabs
+In `web-app/components/ClientTabs.tsx`:
+- Change the `licensing` tab label from "Licensing" to "Compliance"
+- Wire `case 'licensing': return <ComplianceCommandCenter clientId={clientId} />`
+- Import ComplianceCommandCenter
+
+### TypeScript interfaces
+```typescript
+interface LicenseRow {
+  id: string
+  state: string
+  license_name_type: string
+  license_number: string
+  status: string
+  effective_date?: string
+  expires_date?: string
+  ease_ra?: boolean
+  ra_status?: string
+  dbas?: any[]
+  risk?: string
+  created_at: string
+}
+
+interface StateRow {
+  state: string
+  stateName: string
+  license?: LicenseRow
+  obligations: any[]
+  mloCount: number
+  dbaCount: number
+  dbaGap: boolean
+  hasIssues: boolean
+}
+```
+
+### State name mapping utility (inline)
+```typescript
+const STATE_NAMES: Record<string, string> = {
+  AL: 'Alabama', AK: 'Alaska', AZ: 'Arizona', AR: 'Arkansas', CA: 'California',
+  CO: 'Colorado', CT: 'Connecticut', DE: 'Delaware', FL: 'Florida', GA: 'Georgia',
+  HI: 'Hawaii', ID: 'Idaho', IL: 'Illinois', IN: 'Indiana', IA: 'Iowa',
+  KS: 'Kansas', KY: 'Kentucky', LA: 'Louisiana', ME: 'Maine', MD: 'Maryland',
+  MA: 'Massachusetts', MI: 'Michigan', MN: 'Minnesota', MS: 'Mississippi', MO: 'Missouri',
+  MT: 'Montana', NE: 'Nebraska', NV: 'Nevada', NH: 'New Hampshire', NJ: 'New Jersey',
+  NM: 'New Mexico', NY: 'New York', NC: 'North Carolina', ND: 'North Dakota', OH: 'Ohio',
+  OK: 'Oklahoma', OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina',
+  SD: 'South Dakota', TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont',
+  VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming',
+  DC: 'Washington DC'
+}
+```
+
+---
+
+## Rules
+- No new npm packages
+- Use `apiClient` from `@/lib/api-client` for all frontend fetches
+- All SQL uses bound params (`:param` style with sqlalchemy text())
+- Explicit column lists — no SELECT *
+- Every new table gets `CREATE INDEX` on `client_id`
+- RLS on every new table — dual policy pattern (ease_team + client_portal)
+- TypeScript strict — no implicit any
+- Graceful loading/error/empty states on every data fetch
+- Commit with message: "feat: Migration 013 + Compliance Command Center"
+
+When done, run: `git add -A && git commit -m "feat: Migration 013 + Compliance Command Center"`
+
+---
+
+## IMPORTANT ADDITION: Dual-view architecture
+
+The ComplianceCommandCenter component must accept an `isClientPortal` prop:
+
+```typescript
+interface ComplianceCommandCenterProps {
+  clientId: string
+  isClientPortal?: boolean  // true = client portal view, false/undefined = EASE internal
+}
+```
+
+**EASE internal view** (isClientPortal=false):
+- Full state matrix with all columns including Actions (Renew, Order RA CTAs)
+- Cascade trigger log visible in drill-down
+- Internal notes visible
+- Edit/action buttons active
+
+**Client portal view** (isClientPortal=true):
+- Same state matrix but Actions column replaced with read-only status indicator
+- No cascade trigger log tab in drill-down
+- No internal notes
+- No pricing/cost data
+- "Contact EASE" button instead of action CTAs
+
+Also: The client portal will use a LEFT SIDEBAR layout (not top tabs).
+Create a separate layout file:
+`web-app/components/portal/ClientPortalLayout.tsx`
+
+This is a shell layout with left sidebar nav items:
+- Dashboard
+- Compliance  
+- Licenses
+- Calendar
+- Documents
+- Filings
+- Support
+- Training
+- Resources (with sub-links: NMLS Consumer Access, State Regulator Links, EASE Forms Library)
+
+Use the same EASE design system (navy #1B3A5C sidebar, white content area).
+This layout is used when `user.isClientPortal === true` after login.

@@ -1,0 +1,216 @@
+{
+  "jurisdiction": "DE",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "de-corporation-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Delaware fee schedule lists 'Certificate of Change of Registered Agent/Office' with a fee of $50.00 for most corporations. :contentReference[oaicite:32]{index=32}"
+    },
+    {
+      "key": "de-corporation-next_day-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Delaware fee schedule lists 'Certificate of Change of Registered Agent/Office' with a fee of $50.00 for most corporations. :contentReference[oaicite:32]{index=32} General expedite options in the Division of Corporations fee schedule provide a 24-hour expedite service at $100.00 in addition to the filing fee. :contentReference[oaicite:34]{index=34}"
+    },
+    {
+      "key": "de-corporation-same_day-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Delaware fee schedule lists 'Certificate of Change of Registered Agent/Office' with a fee of $50.00 for most corporations. :contentReference[oaicite:32]{index=32} Fee schedule lists same-day service at $200.00 in addition to the filing fee. :contentReference[oaicite:35]{index=35}"
+    },
+    {
+      "key": "de-corporation-two_hour-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 500
+        }
+      ],
+      "total_state_fee": 550,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Delaware fee schedule lists 'Certificate of Change of Registered Agent/Office' with a fee of $50.00 for most corporations. :contentReference[oaicite:32]{index=32} Expedite chart lists 2-hour service at $500.00 in addition to the filing fee. :contentReference[oaicite:36]{index=36}"
+    },
+    {
+      "key": "de-nonprofit-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee schedule includes a separate line for 'Certificate of Change of Registered Agent/Office for Exempt Corporation' at $5.00. :contentReference[oaicite:33]{index=33}"
+    },
+    {
+      "key": "de-nonprofit-next_day-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 5,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 105,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee schedule includes a separate line for 'Certificate of Change of Registered Agent/Office for Exempt Corporation' at $5.00. :contentReference[oaicite:33]{index=33} General expedite options in the Division of Corporations fee schedule provide a 24-hour expedite service at $100.00 in addition to the filing fee. :contentReference[oaicite:34]{index=34}"
+    },
+    {
+      "key": "de-nonprofit-same_day-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 5,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 205,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee schedule includes a separate line for 'Certificate of Change of Registered Agent/Office for Exempt Corporation' at $5.00. :contentReference[oaicite:33]{index=33} Fee schedule lists same-day service at $200.00 in addition to the filing fee. :contentReference[oaicite:35]{index=35}"
+    },
+    {
+      "key": "de-nonprofit-two_hour-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "PAPER",
+      "base_fee": 5,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 500
+        }
+      ],
+      "total_state_fee": 505,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee schedule includes a separate line for 'Certificate of Change of Registered Agent/Office for Exempt Corporation' at $5.00. :contentReference[oaicite:33]{index=33} Expedite chart lists 2-hour service at $500.00 in addition to the filing fee. :contentReference[oaicite:36]{index=36}"
+    },
+    {
+      "key": "de-llc-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Delaware LLC fee schedule lists a 'Certificate of Amendment Changing Only the Registered Office or Registered Agent' with a $50.00 filing fee. :contentReference[oaicite:39]{index=39}"
+    },
+    {
+      "key": "de-llc-next_day-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Delaware LLC fee schedule lists a 'Certificate of Amendment Changing Only the Registered Office or Registered Agent' with a $50.00 filing fee. :contentReference[oaicite:39]{index=39} LLC filings share the same expedite tiers as corporate filings – 24-hour at $100.00. :contentReference[oaicite:40]{index=40}"
+    },
+    {
+      "key": "de-llc-same_day-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Delaware LLC fee schedule lists a 'Certificate of Amendment Changing Only the Registered Office or Registered Agent' with a $50.00 filing fee. :contentReference[oaicite:39]{index=39} Same-day expedite listed at $200.00 in the general fee schedule; applies to LLC certificates as well. :contentReference[oaicite:41]{index=41}"
+    },
+    {
+      "key": "de-llc-two_hour-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "additional_fees": [
+        {
+          "description": "Expedited processing",
+          "amount": 500
+        }
+      ],
+      "total_state_fee": 550,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Delaware LLC fee schedule lists a 'Certificate of Amendment Changing Only the Registered Office or Registered Agent' with a $50.00 filing fee. :contentReference[oaicite:39]{index=39} Two-hour service is $500.00 in addition to the filing fee. :contentReference[oaicite:42]{index=42}"
+    }
+  ]
+}

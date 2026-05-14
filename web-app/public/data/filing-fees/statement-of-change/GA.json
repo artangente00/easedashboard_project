@@ -1,0 +1,123 @@
+{
+  "jurisdiction": "GA",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "ga-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "RA/RO changes can be made during annual registration."
+    },
+    {
+      "key": "ga-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "RA/RO changes can be made during annual registration."
+    },
+    {
+      "key": "ga-lp-standard-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "RA/RO changes can be made during annual registration."
+    },
+    {
+      "key": "ga-llp-standard-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "RA/RO changes can be made during annual registration."
+    },
+    {
+      "key": "ga-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "RA/RO changes can be made during annual registration."
+    },
+    {
+      "key": "ga-corporation-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Used when outside the annual registration period."
+    },
+    {
+      "key": "ga-llc-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Used when outside the annual registration period."
+    },
+    {
+      "key": "ga-lp-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Used when outside the annual registration period."
+    },
+    {
+      "key": "ga-llp-standard-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Used when outside the annual registration period."
+    }
+  ]
+}

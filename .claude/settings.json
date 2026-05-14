@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git status *)",
+      "Bash(git branch *)",
+      "Bash(git checkout -b *)",
+      "Bash(cd backend && pytest *)",
+      "Bash(cd web-app && npm run lint *)",
+      "Bash(cd web-app && npm run build *)",
+      "Bash(cd web-app && npx tsc *)",
+      "Bash(cd backend && alembic *)",
+      "Bash(gh pr *)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(git reset --hard *)"
+    ]
+  },
+  "model": "opus",
+  "autoCompactPercentage": 85
+}

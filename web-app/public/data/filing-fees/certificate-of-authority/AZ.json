@@ -1,0 +1,172 @@
+{
+  "jurisdiction": "AZ",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "az-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 175,
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Regular processing fee per Arizona Corporation Commission corporate fee schedule; available by mail, fax, in person, and eCorp online; same fee regardless of submission channel."
+    },
+    {
+      "key": "az-corporation-foreign-expedited-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 210,
+      "total_state_fee": 210,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited processing as listed in the 'Total Fee for Expedited Processing' column of the corporate fee schedule."
+    },
+    {
+      "key": "az-corporation-foreign-next_day-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 210,
+      "additional_fees": [
+        {
+          "description": "accelerated_processing_next_day",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 310,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total reflects expedited filing fee plus Next Day accelerated processing service."
+    },
+    {
+      "key": "az-corporation-foreign-same_day-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 210,
+      "additional_fees": [
+        {
+          "description": "accelerated_processing_same_day",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 410,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total reflects expedited filing fee plus Same Day accelerated processing service."
+    },
+    {
+      "key": "az-corporation-foreign-two_hour-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 210,
+      "additional_fees": [
+        {
+          "description": "accelerated_processing_2_hour",
+          "amount": 400
+        }
+      ],
+      "total_state_fee": 610,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total reflects expedited filing fee plus 2-Hour accelerated processing service."
+    },
+    {
+      "key": "az-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 150,
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Regular processing fee for LLC Foreign Registration Statement per ACC LLC fee schedule; applies to traditional, professional, and series foreign LLCs."
+    },
+    {
+      "key": "az-llc-foreign-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 185,
+      "total_state_fee": 185,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited processing per ACC LLC fee schedule; available for filings submitted via eCorp or by mail/fax with expedite request."
+    },
+    {
+      "key": "az-llc-foreign-next_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 185,
+      "additional_fees": [
+        {
+          "description": "accelerated_processing_next_day",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 285,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total reflects expedited LLC fee plus Next Day accelerated processing service."
+    },
+    {
+      "key": "az-llc-foreign-same_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 185,
+      "additional_fees": [
+        {
+          "description": "accelerated_processing_same_day",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 385,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total reflects expedited LLC fee plus Same Day accelerated processing service."
+    },
+    {
+      "key": "az-llc-foreign-two_hour-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 185,
+      "additional_fees": [
+        {
+          "description": "accelerated_processing_2_hour",
+          "amount": 400
+        }
+      ],
+      "total_state_fee": 585,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total reflects expedited LLC fee plus 2-Hour accelerated processing service."
+    }
+  ]
+}

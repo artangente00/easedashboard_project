@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "AK",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ak-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 250,
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Single statutory filing fee for foreign business corporations and professional corporations; no separate expedited option published."
+    },
+    {
+      "key": "ak-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing fee for foreign nonprofit corporations; no online vs. paper differential listed and no separate expedite option published."
+    },
+    {
+      "key": "ak-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 350,
+      "total_state_fee": 350,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing via Corporations Division portal; same fee as PDF filing."
+    },
+    {
+      "key": "ak-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 350,
+      "total_state_fee": 350,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper/PDF submission by mail or in person. Fee schedule lists a single fee that applies regardless of submission method."
+    },
+    {
+      "key": "ak-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee listed as a single amount without differentiation by mode or expedite level."
+    },
+    {
+      "key": "ak-llp-foreign-standard-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 150,
+      "total_state_fee": 150,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Used to qualify a foreign limited liability partnership to transact business in Alaska; single standard fee."
+    }
+  ]
+}

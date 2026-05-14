@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "MI",
+  "filing_type": "STATE_REGISTRATION",
+  "scenarios": [
+    {
+      "key": "mi-llc-domestic-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 30 days (paper)"
+    },
+    {
+      "key": "mi-llc-domestic-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited 5 days (paper)"
+    },
+    {
+      "key": "mi-llc-domestic-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 10 days (online)"
+    },
+    {
+      "key": "mi-llc-domestic-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited Same day (online)"
+    },
+    {
+      "key": "mi-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 10,
+      "total_state_fee": 10,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 10 Days( paper)"
+    },
+    {
+      "key": "mi-llc-foreign-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 110,
+      "total_state_fee": 110,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited 3 days (paper)"
+    }
+  ]
+}

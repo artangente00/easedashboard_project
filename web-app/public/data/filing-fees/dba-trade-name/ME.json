@@ -1,0 +1,58 @@
+{
+  "jurisdiction": "ME",
+  "filing_type": "DBA_TRADE_NAME",
+  "scenarios": [
+    {
+      "key": "me-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 125,
+      "total_state_fee": 125,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard assumed/fictitious name filing"
+    },
+    {
+      "key": "me-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 125,
+      "total_state_fee": 125,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard assumed/fictitious name filing"
+    },
+    {
+      "key": "me-llc-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 175,
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited assumed/fictitious name filing"
+    },
+    {
+      "key": "me-corporation-expedited-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 175,
+      "total_state_fee": 175,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited assumed/fictitious name filing"
+    }
+  ]
+}

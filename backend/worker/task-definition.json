@@ -1,0 +1,36 @@
+{
+  "family": "ease-dashboard-worker",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "runtimePlatform": {
+    "operatingSystemFamily": "LINUX",
+    "cpuArchitecture": "ARM64"
+  },
+  "executionRoleArn": "arn:aws:iam::038329057502:role/ease-dashboard-ecs-execution",
+  "taskRoleArn": "arn:aws:iam::038329057502:role/ease-dashboard-ecs-task",
+  "containerDefinitions": [
+    {
+      "name": "worker",
+      "image": "038329057502.dkr.ecr.us-east-1.amazonaws.com/ease-dashboard-worker:latest",
+      "essential": true,
+      "environment": [
+        { "name": "AWS_DEFAULT_REGION", "value": "us-east-1" },
+        { "name": "NMLS_S3_BUCKET", "value": "ease-dashboard-nmls-uploads" },
+        { "name": "NMLS_SQS_QUEUE_URL", "value": "https://sqs.us-east-1.amazonaws.com/038329057502/ease-dashboard-nmls-processing" }
+      ],
+      "secrets": [
+        { "name": "DATABASE_URL", "valueFrom": "arn:aws:secretsmanager:us-east-1:038329057502:secret:ease-dashboard/database-url" }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/ease-dashboard-worker",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "worker"
+        }
+      }
+    }
+  ]
+}

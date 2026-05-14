@@ -1,0 +1,128 @@
+{
+  "jurisdiction": "MA",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ma-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 400,
+      "total_state_fee": 400,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard foreign corporate registration filed by mail or walk-in; no separate expedite fee listed."
+    },
+    {
+      "key": "ma-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 375,
+      "total_state_fee": 375,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Reduced fee when registration is submitted by fax, per Corporations Division fee schedule."
+    },
+    {
+      "key": "ma-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 500,
+      "total_state_fee": 500,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard foreign LLC registration by mail or walk-in."
+    },
+    {
+      "key": "ma-llc-foreign-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 500,
+      "additional_fees": [
+        {
+          "description": "expedite_service",
+          "amount": 20
+        }
+      ],
+      "total_state_fee": 520,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC registration submitted by fax or online; fee includes Corporations Division expedited service surcharge."
+    },
+    {
+      "key": "ma-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 200,
+      "total_state_fee": 200,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard foreign limited partnership registration fee."
+    },
+    {
+      "key": "ma-lp-foreign-expedited-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 200,
+      "additional_fees": [
+        {
+          "description": "expedite_service",
+          "amount": 15
+        }
+      ],
+      "total_state_fee": 215,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LP registration filed by fax/online with expedited service surcharge applied."
+    },
+    {
+      "key": "ma-llp-foreign-standard-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 500,
+      "total_state_fee": 500,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard registration fee for a foreign LLP."
+    },
+    {
+      "key": "ma-llp-foreign-expedited-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 500,
+      "additional_fees": [
+        {
+          "description": "expedite_service",
+          "amount": 20
+        }
+      ],
+      "total_state_fee": 520,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLP registration filed by fax/online with expedited service."
+    }
+  ]
+}

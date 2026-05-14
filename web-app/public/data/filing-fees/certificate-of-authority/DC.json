@@ -1,0 +1,102 @@
+{
+  "jurisdiction": "DC",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "dc-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 220,
+      "additional_fees": [
+        {
+          "description": "technology_surcharge",
+          "amount": 0
+        }
+      ],
+      "total_state_fee": 220,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard fee for foreign for-profit corporations and LLCs registering to do business in DC."
+    },
+    {
+      "key": "dc-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 80,
+      "total_state_fee": 80,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Reduced statutory rate for foreign nonprofit corporations and nonprofit LLC types."
+    },
+    {
+      "key": "dc-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 220,
+      "total_state_fee": 220,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper and in-person submissions use same statutory fee as online filings."
+    },
+    {
+      "key": "dc-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 80,
+      "total_state_fee": 80,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "No surcharge for paper filings; same as online nonprofit rate."
+    },
+    {
+      "key": "dc-corporation-foreign-expedited-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 0,
+      "additional_fees": [
+        {
+          "description": "expedite_fee_3_day",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedite fee is added ON TOP of the base filing fee (80 or 220 depending on entity)."
+    },
+    {
+      "key": "dc-corporation-foreign-expedited-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 0,
+      "additional_fees": [
+        {
+          "description": "expedite_fee_1_day",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same surcharge rules as 3-day expedite; charged on top of base filing fee."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "jurisdiction": "MT",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "mt-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 70,
+      "total_state_fee": 70,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard foreign-corporation registration filed online via Montana SOS."
+    },
+    {
+      "key": "mt-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 70,
+      "total_state_fee": 70,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard foreign-LLC registration via Montana SOS online filing."
+    },
+    {
+      "key": "mt-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 20,
+      "total_state_fee": 20,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard foreign nonprofit registration fee via online filing."
+    }
+  ]
+}

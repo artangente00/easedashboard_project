@@ -1,0 +1,58 @@
+{
+  "jurisdiction": "OH",
+  "filing_type": "STATE_REGISTRATION",
+  "scenarios": [
+    {
+      "key": "oh-llc-domestic-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard 7 day (online, Paper)"
+    },
+    {
+      "key": "oh-llc-domestic-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 199,
+      "total_state_fee": 199,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited 3 day (online, Paper)"
+    },
+    {
+      "key": "oh-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard 7 day (online, Paper)"
+    },
+    {
+      "key": "oh-llc-foreign-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 199,
+      "total_state_fee": 199,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Expedited 3 day (online, Paper)"
+    }
+  ]
+}

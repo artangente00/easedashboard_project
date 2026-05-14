@@ -1,0 +1,144 @@
+{
+  "title": "Compliance News Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "url": {
+      "title": "Source URL",
+      "type": "string",
+      "editor": "textfield",
+      "description": "URL of the compliance news source to scrape"
+    },
+    "sourceName": {
+      "title": "Source Name",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Name of the source (e.g., 'CFPB Press Releases')"
+    },
+    "sourceType": {
+      "title": "Source Type",
+      "type": "string",
+      "editor": "select",
+      "enum": ["news", "enforcement"],
+      "default": "news",
+      "description": "Type of source: news or enforcement"
+    },
+    "selectorConfig": {
+      "title": "Selector Configuration",
+      "type": "object",
+      "editor": "json",
+      "description": "CSS selectors and scraping configuration",
+      "properties": {
+        "itemSelector": {
+          "title": "Item Selector",
+          "type": "string",
+          "editor": "textfield",
+          "default": "article, .news-item",
+          "description": "CSS selector for news items"
+        },
+        "titleSelector": {
+          "title": "Title Selector",
+          "type": "string",
+          "editor": "textfield",
+          "default": "h1, h2, h3, .title, a",
+          "description": "CSS selector for item titles"
+        },
+        "linkSelector": {
+          "title": "Link Selector",
+          "type": "string",
+          "editor": "textfield",
+          "default": "a",
+          "description": "CSS selector for item links"
+        },
+        "dateSelector": {
+          "title": "Date Selector",
+          "type": "string",
+          "editor": "textfield",
+          "default": ".date, time, .published",
+          "description": "CSS selector for publication dates"
+        },
+        "summarySelector": {
+          "title": "Summary Selector",
+          "type": "string",
+          "editor": "textfield",
+          "default": ".summary, .excerpt, p",
+          "description": "CSS selector for item summaries"
+        },
+        "waitForSelector": {
+          "title": "Wait For Selector",
+          "type": "string",
+          "editor": "textfield",
+          "description": "CSS selector to wait for before scraping"
+        },
+        "loadMoreButton": {
+          "title": "Load More Button",
+          "type": "string",
+          "editor": "textfield",
+          "description": "CSS selector for 'load more' button"
+        },
+        "paginationSelector": {
+          "title": "Pagination Selector",
+          "type": "string",
+          "editor": "textfield",
+          "description": "CSS selector for pagination links"
+        },
+        "searchForm": {
+          "title": "Search Form",
+          "type": "object",
+          "editor": "json",
+          "description": "Search form configuration"
+        },
+        "filterKeywords": {
+          "title": "Filter Keywords",
+          "type": "array",
+          "editor": "stringList",
+          "items": {
+            "type": "string"
+          },
+          "description": "Keywords to filter content (mortgage, lending, etc.)"
+        },
+        "relevanceThreshold": {
+          "title": "Relevance Threshold",
+          "type": "number",
+          "editor": "number",
+          "default": 20,
+          "description": "Minimum relevance score (0-100) to include item"
+        },
+        "clickIntoItems": {
+          "title": "Click Into Items",
+          "type": "boolean",
+          "editor": "checkbox",
+          "default": false,
+          "description": "Whether to click into each item for full details"
+        },
+        "yearBased": {
+          "title": "Year Based",
+          "type": "boolean",
+          "editor": "checkbox",
+          "default": false,
+          "description": "Whether URL is year-based and should be updated"
+        },
+        "currentYear": {
+          "title": "Current Year",
+          "type": "number",
+          "editor": "number",
+          "description": "Current year for year-based URLs"
+        },
+        "urlPattern": {
+          "title": "URL Pattern",
+          "type": "string",
+          "editor": "textfield",
+          "description": "URL pattern with {year} placeholder for year-based URLs"
+        }
+      }
+    },
+    "maxItems": {
+      "title": "Max Items",
+      "type": "number",
+      "editor": "number",
+      "default": 50,
+      "description": "Maximum number of items to scrape"
+    }
+  },
+  "required": ["url", "sourceName"]
+}

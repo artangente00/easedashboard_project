@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EASE Task Board</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #035f9e;
+            --accent: #a3cf58;
+            --bg: #f9f9f7;
+            --card: #fff;
+            --border: #e5e7eb;
+            --text: #0f172a;
+            --muted: #6b7280;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --destructive: #ef4444;
+            --font: "Plus Jakarta Sans", -apple-system, system-ui, sans-serif;
+            --sidebar-active-bg: #eff6ff;
+            --sidebar-active-text: #035f9e;
+            --shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        [data-theme="dark"] {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --border: #334155;
+            --text: #f1f5f9;
+            --muted: #94a3b8;
+            --sidebar-active-bg: #1e3a5f;
+            --sidebar-active-text: #93c5fd;
+        }
+
+        html, body {
+            font-family: var(--font);
+            color: var(--text);
+            background-color: var(--bg);
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        body {
+            overflow: hidden;
+        }
+
+        .app {
+            display: flex;
+            height: 100vh;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 280px;
+            background-color: var(--card);
+            border-right: 1px solid var(--border);
+            padding: 24px 16px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .logo-subtitle {
+            font-size: 12px;
+            color: var(--muted);
+            font-weight: 500;
+        }
+
+        .logo-img {
+            width: 180px;
+            height: auto;
+            margin-bottom: 4px;
+        }
+
+        [data-theme="dark"] .logo-img {
+            filter: brightness(1.3) saturate(1.1);
+        }
+
+
+        .nav-section {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .nav-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--muted);
+            padding: 0 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-item {
+            padding: 10px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+        }
+
+        .nav-item:hover {
+            background-color: var(--sidebar-active-bg);
+            color: var(--sidebar-active-text);
+        }
+
+        .nav-item.active {
+            background-color: var(--sidebar-active-bg);
+            color: var(--sidebar-active-text);
+            border-color: var(--primary);
+        }
+
+        .theme-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 10px 12px;
+            background-color: var(--border);
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text);
+            transition: all 0.2s ease;
+            border: none;
+            margin-top: auto;
+        }
+
+        .theme-toggle:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        /* MAIN CONTENT */
+        .main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .header {
+            padding: 24px 32px;
+            border-bottom: 1px solid var(--border);
+            background-color: var(--card);
+            box-shadow: var(--shadow);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-title {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .header-controls {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .search-input {
+            padding: 10px 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-family: var(--font);
+            font-size: 14px;
+            background-color: var(--bg);
+            color: var(--text);
+            transition: all 0.2s ease;
+            min-width: 250px;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(3, 95, 158, 0.1);
+        }
+
+        .view-toggle {
+            display: flex;
+            gap: 8px;
+        }
+
+        .toggle-btn {
+            padding: 8px 16px;
+            border: 1px solid var(--border);
+            background-color: var(--card);
+            color: var(--text);
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: var(--font);
+            font-size: 13px;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+        .toggle-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .toggle-btn.active {
+            background-color: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .btn-primary {
+            padding: 10px 20px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: var(--font);
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #034580;
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* CONTENT AREA */
+        .content {
+            flex: 1;
+            padding: 24px 32px;
+            overflow-y: auto;
+            display: flex;
+            gap: 24px;
+        }
+
+        /* STATS PANEL */
+        .stats-panel {
+            width: 280px;
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .stats-card {
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .stats-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-2px);
+        }
+
+        .stat-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+
+        .stat-value {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-subtitle {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .progress-ring-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .progress-ring {
+            width: 100px;
+            height: 100px;
+        }
+
+        .progress-ring-bg {
+            fill: none;
+            stroke: var(--border);
+            stroke-width: 4;
+        }
+
+        .progress-ring-fill {
+            fill: none;
+            stroke: var(--accent);
+            stroke-width: 4;
+            stroke-linecap: round;
+            transition: stroke-dashoffset 0.5s ease;
+        }
+
+        .progress-ring-text {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background-color: var(--border);
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 8px;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            background-color: var(--accent);
+            transition: width 0.3s ease;
+            border-radius: 4px;
+        }
+
+        .breakdown-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .breakdown-label {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text);
+        }
+
+        .breakdown-count {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* KANBAN BOARD */
+        .board-container {
+            flex: 1;
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding-right: 8px;
+        }
+
+        .column {
+            flex: 0 0 300px;
+            display: flex;
+            flex-direction: column;
+            background-color: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            animation: slideInUp 0.3s ease;
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .column-header {
+            padding: 16px;
+            background-color: var(--card);
+            border-bottom: 2px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .column-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .column-count {
+            font-size: 12px;
+            font-weight: 600;
+            background-color: var(--border);
+            color: var(--muted);
+            padding: 2px 8px;
+            border-radius: 12px;
+        }
+
+        .column-content {
+            flex: 1;
+            overflow-y: auto;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .card {
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 14px;
+            cursor: grab;
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow);
+            animation: fadeIn 0.2s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .card.dragging {
+            opacity: 0.5;
+            cursor: grabbing;
+        }
+
+        .card-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .card-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 10px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .badge.priority-high {
+            background-color: rgba(239, 68, 68, 0.1);
+            color: var(--destructive);
+        }
+
+        .badge.priority-medium {
+            background-color: rgba(245, 158, 11, 0.1);
+            color: var(--warning);
+        }
+
+        .badge.priority-low {
+            background-color: rgba(107, 114, 128, 0.1);
+            color: var(--muted);
+        }
+
+        .badge.status-overdue {
+            background-color: rgba(239, 68, 68, 0.15);
+            color: var(--destructive);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+        }
+
+        .badge.tag {
+            background-color: rgba(3, 95, 158, 0.1);
+            color: var(--primary);
+            text-transform: none;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .badge.tag:hover {
+            background-color: rgba(3, 95, 158, 0.2);
+        }
+
+        .card-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            color: var(--muted);
+            margin-bottom: 10px;
+            padding-top: 8px;
+            border-top: 1px solid var(--border);
+        }
+
+        .card-time {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .card-days {
+            font-size: 11px;
+            color: var(--muted);
+            background-color: var(--border);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card-subtask-progress {
+            flex: 1;
+            font-size: 11px;
+            color: var(--muted);
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 6px;
+        }
+
+        .card-action-btn {
+            background: none;
+            border: none;
+            color: var(--muted);
+            cursor: pointer;
+            font-size: 14px;
+            transition: color 0.2s ease;
+            padding: 4px;
+        }
+
+        .card-action-btn:hover {
+            color: var(--primary);
+        }
+
+        /* LIST VIEW */
+        .list-view {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .list-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .list-header {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr 1fr 150px;
+            gap: 16px;
+            padding: 12px 16px;
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px 14px 0 0;
+            font-weight: 700;
+            font-size: 13px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .list-row {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr 1fr 150px;
+            gap: 16px;
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--border);
+            background-color: var(--card);
+            align-items: center;
+            transition: all 0.2s ease;
+        }
+
+        .list-row:hover {
+            background-color: var(--bg);
+        }
+
+        .list-row:last-child {
+            border-radius: 0 0 14px 14px;
+            border-bottom: none;
+        }
+
+        .list-title {
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .list-column {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+        }
+
+        .list-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .list-action-btn {
+            padding: 6px 10px;
+            background-color: var(--border);
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 12px;
+            color: var(--muted);
+            transition: all 0.2s ease;
+            font-family: var(--font);
+        }
+
+        .list-action-btn:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        /* MODALS */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            animation: fadeIn 0.2s ease;
+        }
+
+        .modal {
+            background-color: var(--card);
+            border-radius: 14px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            animation: slideUp 0.3s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            padding: 24px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--muted);
+            transition: color 0.2s ease;
+        }
+
+        .modal-close:hover {
+            color: var(--text);
+        }
+
+        .modal-content {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-label {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-input,
+        .form-textarea,
+        .form-select {
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-family: var(--font);
+            font-size: 14px;
+            color: var(--text);
+            background-color: var(--bg);
+            transition: all 0.2s ease;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus,
+        .form-select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(3, 95, 158, 0.1);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 100px;
+            font-family: var(--font);
+        }
+
+        .form-select {
+            cursor: pointer;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .subtask-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .subtask-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px;
+            background-color: var(--bg);
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .subtask-checkbox {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: var(--primary);
+        }
+
+        .subtask-text {
+            flex: 1;
+            font-size: 14px;
+            color: var(--text);
+        }
+
+        .subtask-delete {
+            background: none;
+            border: none;
+            color: var(--muted);
+            cursor: pointer;
+            font-size: 16px;
+            transition: color 0.2s ease;
+        }
+
+        .subtask-delete:hover {
+            color: var(--destructive);
+        }
+
+        .modal-footer {
+            padding: 20px 24px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            gap: 12px;
+            justify-content: flex-end;
+        }
+
+        .btn-secondary {
+            padding: 10px 20px;
+            background-color: var(--border);
+            color: var(--text);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: var(--font);
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--muted);
+            color: white;
+        }
+
+        .btn-delete {
+            padding: 10px 20px;
+            background-color: var(--destructive);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: var(--font);
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .btn-delete:hover {
+            background-color: #dc2626;
+        }
+
+        /* FOOTER */
+        .footer {
+            padding: 16px 32px;
+            border-top: 1px solid var(--border);
+            background-color: var(--card);
+            text-align: center;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 1400px) {
+            .stats-panel {
+                width: 240px;
+            }
+        }
+
+        @media (max-width: 1200px) {
+            .content {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .stats-panel {
+                width: 100%;
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+
+            .stats-card {
+                flex: 1;
+                min-width: 200px;
+            }
+
+            .board-container {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 200px;
+                padding: 16px 12px;
+            }
+
+            .header {
+                padding: 16px 20px;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            .header-title {
+                font-size: 20px;
+                flex: 1;
+            }
+
+            .header-controls {
+                flex-direction: column;
+                width: 100%;
+                gap: 12px;
+            }
+
+            .search-input {
+                min-width: 100%;
+            }
+
+            .view-toggle {
+                width: 100%;
+                justify-content: space-between;
+            }
+
+            .content {
+                padding: 16px 20px;
+            }
+
+            .column {
+                flex: 0 0 250px;
+            }
+
+            .list-header,
+            .list-row {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .app {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                max-height: 60px;
+                flex-direction: row;
+                padding: 12px 16px;
+                gap: 16px;
+                border-bottom: 1px solid var(--border);
+                border-right: none;
+                overflow-x: auto;
+            }
+
+            .nav-section {
+                flex-direction: row;
+                gap: 4px;
+            }
+
+            .theme-toggle {
+                margin-top: 0;
+                margin-left: auto;
+            }
+
+            .column {
+                flex: 0 0 280px;
+            }
+        }
+
+        /* SCROLLBAR STYLING */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect, useRef } = React;
+
+        // Initial data
+        const INITIAL_TASKS = [
+            // DONE
+            { id: '1', title: 'TalentLMS - Core Sync', column: 'done', priority: 'high', dueDate: '2026-02-28', timeLogged: 16, tags: ['lms', 'sync'], subtasks: [{ id: 's1', text: 'API integration', done: true }, { id: 's2', text: 'Data mapping', done: true }, { id: 's3', text: 'Testing', done: true }], notes: 'Completed successfully' },
+            { id: '2', title: 'Stripe - Customer & Portal', column: 'done', priority: 'high', dueDate: '2026-02-27', timeLogged: 20, tags: ['stripe', 'payment'], subtasks: [{ id: 's4', text: 'Customer module', done: true }, { id: 's5', text: 'Portal UI', done: true }, { id: 's6', text: 'Webhooks', done: true }], notes: '' },
+            { id: '3', title: 'CCC - UI & License Matrix', column: 'done', priority: 'high', dueDate: '2026-02-26', timeLogged: 18, tags: ['ccc', 'ui'], subtasks: [{ id: 's7', text: 'UI design', done: true }, { id: 's8', text: 'License matrix', done: true }], notes: '' },
+            { id: '4', title: 'Email - Resend & Mailgun', column: 'done', priority: 'medium', dueDate: '2026-02-25', timeLogged: 12, tags: ['email', 'integration'], subtasks: [{ id: 's9', text: 'Resend setup', done: true }, { id: 's10', text: 'Mailgun setup', done: true }], notes: '' },
+            { id: '5', title: 'RA - Core Module', column: 'done', priority: 'high', dueDate: '2026-02-24', timeLogged: 22, tags: ['ra', 'core'], subtasks: [{ id: 's11', text: 'Core functionality', done: true }, { id: 's12', text: 'Database schema', done: true }], notes: '' },
+
+            // TODO
+            { id: '6', title: 'TalentLMS - Phase 2 Rules & Alerts', column: 'todo', priority: 'high', dueDate: '2026-03-10', timeLogged: 4, tags: ['lms', 'rules'], subtasks: [{ id: 's13', text: 'Rules engine', done: false }, { id: 's14', text: 'Alert system', done: false }], notes: '' },
+            { id: '7', title: 'Stripe - Webhook Handler', column: 'todo', priority: 'high', dueDate: '2026-03-08', timeLogged: 3, tags: ['stripe', 'webhook'], subtasks: [{ id: 's15', text: 'Handler setup', done: false }, { id: 's16', text: 'Event mapping', done: false }], notes: '' },
+            { id: '8', title: 'Stripe - Checkout & Pricing', column: 'todo', priority: 'high', dueDate: '2026-03-12', timeLogged: 2, tags: ['stripe', 'checkout'], subtasks: [{ id: 's17', text: 'Checkout page', done: false }, { id: 's18', text: 'Pricing logic', done: false }], notes: '' },
+            { id: '9', title: 'CCC - Playbook Rules Engine Phase 2', column: 'todo', priority: 'high', dueDate: '2026-03-15', timeLogged: 1, tags: ['ccc', 'rules'], subtasks: [{ id: 's19', text: 'Phase 2 design', done: false }], notes: '' },
+            { id: '10', title: 'CCC - Detail Panel & Edit', column: 'todo', priority: 'medium', dueDate: '2026-03-14', timeLogged: 5, tags: ['ccc', 'ui'], subtasks: [{ id: 's20', text: 'Detail panel', done: false }, { id: 's21', text: 'Edit functionality', done: false }], notes: '' },
+            { id: '11', title: 'Claude Review of Website', column: 'todo', priority: 'medium', dueDate: '2026-03-05', timeLogged: 0, tags: ['review', 'website'], subtasks: [{ id: 's22', text: 'Code review', done: false }, { id: 's23', text: 'Documentation', done: false }], notes: '' },
+            { id: '12', title: 'Email - Templates & Batch', column: 'todo', priority: 'medium', dueDate: '2026-03-11', timeLogged: 2, tags: ['email', 'templates'], subtasks: [{ id: 's24', text: 'Template system', done: false }, { id: 's25', text: 'Batch send', done: false }], notes: '' },
+            { id: '13', title: 'RA - Charging & Payment Flow', column: 'todo', priority: 'high', dueDate: '2026-03-09', timeLogged: 6, tags: ['ra', 'payment'], subtasks: [{ id: 's26', text: 'Charging logic', done: false }, { id: 's27', text: 'Payment integration', done: false }], notes: '' },
+            { id: '14', title: 'BUG: Clients Page Shows 0', column: 'todo', priority: 'high', dueDate: '2026-03-02', timeLogged: 0, tags: ['bug', 'critical'], subtasks: [{ id: 's28', text: 'Reproduce bug', done: false }, { id: 's29', text: 'Fix implementation', done: false }], notes: '' },
+            { id: '15', title: '4 States Missing Reg. Agent', column: 'todo', priority: 'medium', dueDate: '2026-03-07', timeLogged: 3, tags: ['ra', 'states'], subtasks: [{ id: 's30', text: 'Identify states', done: false }, { id: 's31', text: 'Add agents', done: false }], notes: '' },
+
+            // NEW SECURITY/PERF TASKS
+            { id: '16', title: 'SECURITY: Move tokens to HttpOnly cookies', column: 'todo', priority: 'high', dueDate: '2026-03-03', timeLogged: 0, tags: ['security', 'p0'], subtasks: [{ id: 's32', text: 'Implementation', done: false }, { id: 's33', text: 'Testing', done: false }], notes: '' },
+            { id: '17', title: 'SECURITY: Add CSP + security headers', column: 'todo', priority: 'high', dueDate: '2026-03-04', timeLogged: 0, tags: ['security', 'p0'], subtasks: [{ id: 's34', text: 'CSP rules', done: false }, { id: 's35', text: 'Header config', done: false }], notes: '' },
+            { id: '18', title: 'SECURITY: Remove /api/debug from public routes', column: 'todo', priority: 'high', dueDate: '2026-03-02', timeLogged: 0, tags: ['security', 'p0'], subtasks: [{ id: 's36', text: 'Remove routes', done: false }, { id: 's37', text: 'Verify removal', done: false }], notes: '' },
+            { id: '19', title: 'PERF: Fix TypeScript ignoreBuildErrors', column: 'todo', priority: 'high', dueDate: '2026-03-06', timeLogged: 1, tags: ['code-quality', 'p1'], subtasks: [{ id: 's38', text: 'Fix TS errors', done: false }], notes: '' },
+            { id: '20', title: 'PERF: Add route-level code splitting', column: 'todo', priority: 'medium', dueDate: '2026-03-13', timeLogged: 0, tags: ['performance', 'p1'], subtasks: [{ id: 's39', text: 'Implement splitting', done: false }], notes: '' },
+            { id: '21', title: 'INFRA: Add error tracking (Sentry)', column: 'todo', priority: 'medium', dueDate: '2026-03-16', timeLogged: 2, tags: ['observability', 'p1'], subtasks: [{ id: 's40', text: 'Sentry setup', done: false }, { id: 's41', text: 'Integration', done: false }], notes: '' },
+            { id: '22', title: 'DB: Fix connection pool sizing', column: 'todo', priority: 'high', dueDate: '2026-03-05', timeLogged: 0, tags: ['scalability', 'p0'], subtasks: [{ id: 's42', text: 'Analyze pool', done: false }, { id: 's43', text: 'Optimize', done: false }], notes: '' },
+            { id: '23', title: 'SECURITY: Rotate exposed DB credentials', column: 'todo', priority: 'high', dueDate: '2026-03-01', timeLogged: 0, tags: ['security', 'p0'], subtasks: [{ id: 's44', text: 'Rotate credentials', done: false }, { id: 's45', text: 'Update services', done: false }], notes: '' },
+
+            // BACKLOG
+            { id: '24', title: 'Stripe - Invoice & Metered Billing', column: 'backlog', priority: 'medium', dueDate: '2026-04-01', timeLogged: 0, tags: ['stripe', 'billing'], subtasks: [{ id: 's46', text: 'Invoice system', done: false }, { id: 's47', text: 'Metered billing', done: false }], notes: '' },
+            { id: '25', title: 'Email - Notification Prefs', column: 'backlog', priority: 'low', dueDate: '2026-04-15', timeLogged: 0, tags: ['email', 'preferences'], subtasks: [{ id: 's48', text: 'UI design', done: false }, { id: 's49', text: 'Backend logic', done: false }], notes: '' },
+            { id: '26', title: 'RA - Multi-State & Portal', column: 'backlog', priority: 'low', dueDate: '2026-05-01', timeLogged: 0, tags: ['ra', 'multi-state'], subtasks: [{ id: 's50', text: 'Multi-state support', done: false }, { id: 's51', text: 'Portal UI', done: false }], notes: '' },
+        ];
+
+        const COLUMNS = ['backlog', 'todo', 'in-progress', 'review', 'done'];
+        const COLUMN_LABELS = {
+            backlog: 'Backlog',
+            todo: 'To Do',
+            'in-progress': 'In Progress',
+            review: 'Review',
+            done: 'Done'
+        };
+
+        function TaskBoard() {
+            const [tasks, setTasks] = useState([]);
+            const [view, setView] = useState('kanban');
+            const [searchTerm, setSearchTerm] = useState('');
+            const [selectedTags, setSelectedTags] = useState([]);
+            const [darkMode, setDarkMode] = useState(false);
+            const [showModal, setShowModal] = useState(false);
+            const [editingTask, setEditingTask] = useState(null);
+            const [draggedTask, setDraggedTask] = useState(null);
+            const [compactMode, setCompactMode] = useState(false);
+
+            // Load data from localStorage
+            useEffect(() => {
+                const saved = localStorage.getItem('ease_tasks');
+                const savedTheme = localStorage.getItem('ease_theme');
+                const savedCompact = localStorage.getItem('ease_compact');
+
+                if (saved) {
+                    setTasks(JSON.parse(saved));
+                } else {
+                    setTasks(INITIAL_TASKS);
+                }
+
+                if (savedTheme) {
+                    setDarkMode(JSON.parse(savedTheme));
+                }
+
+                if (savedCompact) {
+                    setCompactMode(JSON.parse(savedCompact));
+                }
+            }, []);
+
+            // Save tasks to localStorage
+            useEffect(() => {
+                if (tasks.length > 0) {
+                    localStorage.setItem('ease_tasks', JSON.stringify(tasks));
+                }
+            }, [tasks]);
+
+            // Save theme
+            useEffect(() => {
+                localStorage.setItem('ease_theme', JSON.stringify(darkMode));
+                document.documentElement.setAttribute('data-theme', darkMode ? 'dark' : 'light');
+            }, [darkMode]);
+
+            // Save compact mode
+            useEffect(() => {
+                localStorage.setItem('ease_compact', JSON.stringify(compactMode));
+            }, [compactMode]);
+
+            const filteredTasks = tasks.filter(task => {
+                const matchesSearch = task.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                                     task.notes.toLowerCase().includes(searchTerm.toLowerCase());
+                const matchesTags = selectedTags.length === 0 || selectedTags.some(tag => task.tags.includes(tag));
+                return matchesSearch && matchesTags;
+            });
+
+            const allTags = [...new Set(tasks.flatMap(t => t.tags))].sort();
+
+            const handleAddTask = () => {
+                setEditingTask(null);
+                setShowModal(true);
+            };
+
+            const handleEditTask = (task) => {
+                setEditingTask(task);
+                setShowModal(true);
+            };
+
+            const handleDeleteTask = (taskId) => {
+                setTasks(tasks.filter(t => t.id !== taskId));
+                setShowModal(false);
+            };
+
+            const handleSaveTask = (taskData) => {
+                if (editingTask) {
+                    setTasks(tasks.map(t => t.id === editingTask.id ? { ...taskData, id: t.id } : t));
+                } else {
+                    setTasks([...tasks, { ...taskData, id: Date.now().toString() }]);
+                }
+                setShowModal(false);
+            };
+
+            const handleDragStart = (e, task) => {
+                setDraggedTask(task);
+                e.dataTransfer.effectAllowed = 'move';
+            };
+
+            const handleDragOver = (e) => {
+                e.preventDefault();
+                e.dataTransfer.dropEffect = 'move';
+            };
+
+            const handleDrop = (e, column) => {
+                e.preventDefault();
+                if (draggedTask) {
+                    setTasks(tasks.map(t => t.id === draggedTask.id ? { ...t, column } : t));
+                    setDraggedTask(null);
+                }
+            };
+
+            const isOverdue = (dueDate) => {
+                return new Date(dueDate) < new Date('2026-03-01');
+            };
+
+            const getDaysInColumn = (task) => {
+                if (!task.createdAt) return 0;
+                const created = new Date(task.createdAt);
+                const now = new Date('2026-03-01');
+                return Math.floor((now - created) / (1000 * 60 * 60 * 24));
+            };
+
+            const getStats = () => {
+                const total = filteredTasks.length;
+                const done = filteredTasks.filter(t => t.column === 'done').length;
+                const progress = total === 0 ? 0 : Math.round((done / total) * 100);
+                const overdue = filteredTasks.filter(t => isOverdue(t.dueDate)).length;
+                const hoursLogged = filteredTasks.reduce((sum, t) => sum + (t.timeLogged || 0), 0);
+
+                return { total, done, progress, overdue, hoursLogged };
+            };
+
+            const stats = getStats();
+
+            const columnBreakdown = COLUMNS.map(col => ({
+                label: COLUMN_LABELS[col],
+                count: filteredTasks.filter(t => t.column === col).length
+            }));
+
+            const tagBreakdown = allTags.map(tag => ({
+                tag,
+                count: filteredTasks.filter(t => t.tags.includes(tag)).length
+            })).filter(t => t.count > 0).sort((a, b) => b.count - a.count);
+
+            return (
+                <div className="app">
+                    <style>{darkMode ? '' : ''}</style>
+
+                    <div className="sidebar">
+                        <div>
+                            <img src="data:image/png;base64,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" alt="EASE Compliance Advisors" className="logo-img" />
+                            <div className="logo-subtitle">Task Board</div>
+                        </div>
+                        <div className="nav-section">
+                            <div className="nav-label">Views</div>
+                            <div className="nav-item" onClick={() => setView('kanban')} style={{cursor: 'pointer'}} className={view === 'kanban' ? 'nav-item active' : 'nav-item'}>
+                                📊 Kanban
+                            </div>
+                            <div className="nav-item" onClick={() => setView('list')} style={{cursor: 'pointer'}} className={view === 'list' ? 'nav-item active' : 'nav-item'}>
+                                📋 List
+                            </div>
+                        </div>
+                        <button className="theme-toggle" onClick={() => setDarkMode(!darkMode)}>
+                            {darkMode ? '☀️' : '🌙'} {darkMode ? 'Light' : 'Dark'}
+                        </button>
+                    </div>
+
+                    <div className="main">
+                        <div className="header">
+                            <div className="header-title">EASE Task Board</div>
+                            <div className="header-controls">
+                                <input
+                                    type="text"
+                                    className="search-input"
+                                    placeholder="Search tasks..."
+                                    value={searchTerm}
+                                    onChange={(e) => setSearchTerm(e.target.value)}
+                                />
+                                <div className="view-toggle">
+                                    <button
+                                        className={`toggle-btn ${compactMode ? '' : 'active'}`}
+                                        onClick={() => setCompactMode(false)}
+                                    >
+                                        Full
+                                    </button>
+                                    <button
+                                        className={`toggle-btn ${compactMode ? 'active' : ''}`}
+                                        onClick={() => setCompactMode(true)}
+                                    >
+                                        Compact
+                                    </button>
+                                </div>
+                                <button className="btn-primary" onClick={handleAddTask}>
+                                    + New Task
+                                </button>
+                            </div>
+                        </div>
+
+                        <div className="content">
+                            <div className="stats-panel">
+                                <div className="stats-card">
+                                    <div className="stat-title">Overall Progress</div>
+                                    <div className="progress-ring-container">
+                                        <svg className="progress-ring" viewBox="0 0 100 100">
+                                            <circle className="progress-ring-bg" cx="50" cy="50" r="45" />
+                                            <circle
+                                                className="progress-ring-fill"
+                                                cx="50"
+                                                cy="50"
+                                                r="45"
+                                                style={{
+                                                    strokeDasharray: `${2 * Math.PI * 45}`,
+                                                    strokeDashoffset: `${2 * Math.PI * 45 * (1 - stats.progress / 100)}`
+                                                }}
+                                            />
+                                        </svg>
+                                        <div className="progress-ring-text">{stats.progress}%</div>
+                                    </div>
+                                    <div className="stat-subtitle">{stats.done} of {stats.total} tasks</div>
+                                </div>
+
+                                <div className="stats-card">
+                                    <div className="stat-title">Column Breakdown</div>
+                                    {columnBreakdown.map(col => (
+                                        <div key={col.label}>
+                                            <div className="breakdown-item">
+                                                <div className="breakdown-label">{col.label}</div>
+                                                <div className="breakdown-count">{col.count}</div>
+                                            </div>
+                                            <div className="progress-bar">
+                                                <div
+                                                    className="progress-bar-fill"
+                                                    style={{
+                                                        width: `${stats.total === 0 ? 0 : (col.count / stats.total) * 100}%`
+                                                    }}
+                                                />
+                                            </div>
+                                        </div>
+                                    ))}
+                                </div>
+
+                                <div className="stats-card">
+                                    <div className="stat-title">Key Metrics</div>
+                                    <div className="breakdown-item">
+                                        <div className="breakdown-label">Hours Logged</div>
+                                        <div className="stat-value" style={{ fontSize: '20px', marginBottom: '0' }}>
+                                            {stats.hoursLogged}h
+                                        </div>
+                                    </div>
+                                    <div className="breakdown-item" style={{ marginTop: '8px' }}>
+                                        <div className="breakdown-label">Overdue Tasks</div>
+                                        <div className="breakdown-count" style={{ color: stats.overdue > 0 ? '#ef4444' : '#10b981' }}>
+                                            {stats.overdue}
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="stats-card">
+                                    <div className="stat-title">Top Tags</div>
+                                    {tagBreakdown.slice(0, 5).map(item => (
+                                        <div key={item.tag} className="breakdown-item">
+                                            <div className="breakdown-label">{item.tag}</div>
+                                            <div className="breakdown-count">{item.count}</div>
+                                        </div>
+                                    ))}
+                                </div>
+
+                                {allTags.length > 0 && (
+                                    <div className="stats-card">
+                                        <div className="stat-title">Filter by Tag</div>
+                                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                                            {allTags.map(tag => (
+                                                <button
+                                                    key={tag}
+                                                    className={`badge tag`}
+                                                    onClick={() => {
+                                                        if (selectedTags.includes(tag)) {
+                                                            setSelectedTags(selectedTags.filter(t => t !== tag));
+                                                        } else {
+                                                            setSelectedTags([...selectedTags, tag]);
+                                                        }
+                                                    }}
+                                                    style={{
+                                                        opacity: selectedTags.includes(tag) ? 1 : 0.6,
+                                                        fontWeight: selectedTags.includes(tag) ? '700' : '500'
+                                                    }}
+                                                >
+                                                    {tag}
+                                                </button>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
+                            </div>
+
+                            {view === 'kanban' ? (
+                                <div className="board-container">
+                                    {COLUMNS.map(column => (
+                                        <div
+                                            key={column}
+                                            className="column"
+                                            onDragOver={handleDragOver}
+                                            onDrop={(e) => handleDrop(e, column)}
+                                        >
+                                            <div className="column-header">
+                                                <div className="column-title">
+                                                    {column === 'backlog' && '📦'}
+                                                    {column === 'todo' && '📝'}
+                                                    {column === 'in-progress' && '🚀'}
+                                                    {column === 'review' && '👀'}
+                                                    {column === 'done' && '✅'}
+                                                    {COLUMN_LABELS[column]}
+                                                </div>
+                                                <div className="column-count">
+                                                    {filteredTasks.filter(t => t.column === column).length}
+                                                </div>
+                                            </div>
+                                            <div className="column-content">
+                                                {filteredTasks.filter(t => t.column === column).map(task => (
+                                                    <div
+                                                        key={task.id}
+                                                        className={`card ${draggedTask?.id === task.id ? 'dragging' : ''}`}
+                                                        draggable
+                                                        onDragStart={(e) => handleDragStart(e, task)}
+                                                        onClick={() => handleEditTask(task)}
+                                                        style={{ cursor: 'pointer' }}
+                                                    >
+                                                        <div className="card-title">{task.title}</div>
+                                                        <div className="card-badges">
+                                                            {task.priority === 'high' && <div className="badge priority-high">High</div>}
+                                                            {task.priority === 'medium' && <div className="badge priority-medium">Medium</div>}
+                                                            {task.priority === 'low' && <div className="badge priority-low">Low</div>}
+                                                            {isOverdue(task.dueDate) && task.column !== 'done' && (
+                                                                <div className="badge status-overdue">⚠️ Overdue</div>
+                                                            )}
+                                                            {!compactMode && task.tags.map(tag => (
+                                                                <div key={tag} className="badge tag" style={{ pointerEvents: 'none' }}>
+                                                                    {tag}
+                                                                </div>
+                                                            ))}
+                                                        </div>
+                                                        {!compactMode && (
+                                                            <div className="card-meta">
+                                                                <div className="card-time">
+                                                                    ⏱️ {task.timeLogged}h
+                                                                </div>
+                                                                <div className="card-days">
+                                                                    {new Date(task.dueDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
+                                                                </div>
+                                                            </div>
+                                                        )}
+                                                        {!compactMode && task.subtasks && (
+                                                            <div className="card-footer">
+                                                                <div className="card-subtask-progress">
+                                                                    {task.subtasks.filter(s => s.done).length}/{task.subtasks.length} subtasks
+                                                                </div>
+                                                            </div>
+                                                        )}
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    ))}
+                                </div>
+                            ) : (
+                                <div className="list-view">
+                                    <div className="list-header">
+                                        <div>Task</div>
+                                        <div>Priority</div>
+                                        <div>Due Date</div>
+                                        <div>Time</div>
+                                        <div>Status</div>
+                                        <div>Actions</div>
+                                    </div>
+                                    {filteredTasks.map(task => (
+                                        <div key={task.id} className="list-row">
+                                            <div className="list-title">{task.title}</div>
+                                            <div className="list-column">
+                                                <div className={`badge priority-${task.priority}`}>
+                                                    {task.priority}
+                                                </div>
+                                            </div>
+                                            <div className="list-column">
+                                                {new Date(task.dueDate).toLocaleDateString()}
+                                            </div>
+                                            <div className="list-column">
+                                                {task.timeLogged}h
+                                            </div>
+                                            <div className="list-column">
+                                                {COLUMN_LABELS[task.column]}
+                                            </div>
+                                            <div className="list-actions">
+                                                <button
+                                                    className="list-action-btn"
+                                                    onClick={() => handleEditTask(task)}
+                                                >
+                                                    Edit
+                                                </button>
+                                            </div>
+                                        </div>
+                                    ))}
+                                </div>
+                            )}
+                        </div>
+
+                        <div className="footer">
+                            Built for EASE Compliance Advisors • {new Date('2026-03-01').toLocaleDateString()}
+                        </div>
+                    </div>
+
+                    {showModal && (
+                        <TaskModal
+                            task={editingTask}
+                            onClose={() => setShowModal(false)}
+                            onSave={handleSaveTask}
+                            onDelete={handleDeleteTask}
+                        />
+                    )}
+                </div>
+            );
+        }
+
+        function TaskModal({ task, onClose, onSave, onDelete }) {
+            const [formData, setFormData] = useState(task || {
+                title: '',
+                description: '',
+                column: 'todo',
+                priority: 'medium',
+                dueDate: new Date('2026-03-01').toISOString().split('T')[0],
+                timeLogged: 0,
+                notes: '',
+                subtasks: [],
+                tags: []
+            });
+
+            const [newSubtask, setNewSubtask] = useState('');
+            const [newTag, setNewTag] = useState('');
+
+            const handleInputChange = (field, value) => {
+                setFormData({ ...formData, [field]: value });
+            };
+
+            const handleAddSubtask = () => {
+                if (newSubtask.trim()) {
+                    setFormData({
+                        ...formData,
+                        subtasks: [...(formData.subtasks || []), { id: Date.now().toString(), text: newSubtask, done: false }]
+                    });
+                    setNewSubtask('');
+                }
+            };
+
+            const handleRemoveSubtask = (id) => {
+                setFormData({
+                    ...formData,
+                    subtasks: (formData.subtasks || []).filter(s => s.id !== id)
+                });
+            };
+
+            const handleToggleSubtask = (id) => {
+                setFormData({
+                    ...formData,
+                    subtasks: (formData.subtasks || []).map(s => s.id === id ? { ...s, done: !s.done } : s)
+                });
+            };
+
+            const handleAddTag = () => {
+                if (newTag.trim() && !formData.tags.includes(newTag)) {
+                    setFormData({
+                        ...formData,
+                        tags: [...(formData.tags || []), newTag]
+                    });
+                    setNewTag('');
+                }
+            };
+
+            const handleRemoveTag = (tag) => {
+                setFormData({
+                    ...formData,
+                    tags: (formData.tags || []).filter(t => t !== tag)
+                });
+            };
+
+            return (
+                <div className="modal-overlay" onClick={onClose}>
+                    <div className="modal" onClick={(e) => e.stopPropagation()}>
+                        <div className="modal-header">
+                            <div className="modal-title">
+                                {task ? 'Edit Task' : 'Create New Task'}
+                            </div>
+                            <button className="modal-close" onClick={onClose}>✕</button>
+                        </div>
+
+                        <div className="modal-content">
+                            <div className="form-group">
+                                <label className="form-label">Task Title</label>
+                                <input
+                                    type="text"
+                                    className="form-input"
+                                    value={formData.title}
+                                    onChange={(e) => handleInputChange('title', e.target.value)}
+                                    placeholder="Enter task title"
+                                />
+                            </div>
+
+                            <div className="form-group">
+                                <label className="form-label">Description</label>
+                                <textarea
+                                    className="form-textarea"
+                                    value={formData.description || ''}
+                                    onChange={(e) => handleInputChange('description', e.target.value)}
+                                    placeholder="Enter description"
+                                />
+                            </div>
+
+                            <div className="form-row">
+                                <div className="form-group">
+                                    <label className="form-label">Status</label>
+                                    <select
+                                        className="form-select"
+                                        value={formData.column}
+                                        onChange={(e) => handleInputChange('column', e.target.value)}
+                                    >
+                                        <option value="backlog">Backlog</option>
+                                        <option value="todo">To Do</option>
+                                        <option value="in-progress">In Progress</option>
+                                        <option value="review">Review</option>
+                                        <option value="done">Done</option>
+                                    </select>
+                                </div>
+
+                                <div className="form-group">
+                                    <label className="form-label">Priority</label>
+                                    <select
+                                        className="form-select"
+                                        value={formData.priority}
+                                        onChange={(e) => handleInputChange('priority', e.target.value)}
+                                    >
+                                        <option value="low">Low</option>
+                                        <option value="medium">Medium</option>
+                                        <option value="high">High</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div className="form-row">
+                                <div className="form-group">
+                                    <label className="form-label">Due Date</label>
+                                    <input
+                                        type="date"
+                                        className="form-input"
+                                        value={formData.dueDate}
+                                        onChange={(e) => handleInputChange('dueDate', e.target.value)}
+                                    />
+                                </div>
+
+                                <div className="form-group">
+                                    <label className="form-label">Hours Logged</label>
+                                    <input
+                                        type="number"
+                                        className="form-input"
+                                        value={formData.timeLogged}
+                                        onChange={(e) => handleInputChange('timeLogged', parseInt(e.target.value) || 0)}
+                                        min="0"
+                                    />
+                                </div>
+                            </div>
+
+                            <div className="form-group">
+                                <label className="form-label">Notes</label>
+                                <textarea
+                                    className="form-textarea"
+                                    value={formData.notes || ''}
+                                    onChange={(e) => handleInputChange('notes', e.target.value)}
+                                    placeholder="Additional notes"
+                                    style={{ minHeight: '60px' }}
+                                />
+                            </div>
+
+                            <div className="form-group">
+                                <label className="form-label">Subtasks</label>
+                                <div style={{ display: 'flex', gap: '8px', marginBottom: '12px' }}>
+                                    <input
+                                        type="text"
+                                        className="form-input"
+                                        value={newSubtask}
+                                        onChange={(e) => setNewSubtask(e.target.value)}
+                                        onKeyPress={(e) => e.key === 'Enter' && handleAddSubtask()}
+                                        placeholder="Add a subtask..."
+                                        style={{ flex: 1, marginBottom: '0' }}
+                                    />
+                                    <button
+                                        className="btn-primary"
+                                        onClick={handleAddSubtask}
+                                        style={{ padding: '10px 16px' }}
+                                    >
+                                        Add
+                                    </button>
+                                </div>
+                                <div className="subtask-list">
+                                    {(formData.subtasks || []).map(subtask => (
+                                        <div key={subtask.id} className="subtask-item">
+                                            <input
+                                                type="checkbox"
+                                                className="subtask-checkbox"
+                                                checked={subtask.done}
+                                                onChange={() => handleToggleSubtask(subtask.id)}
+                                            />
+                                            <div className="subtask-text" style={{
+                                                textDecoration: subtask.done ? 'line-through' : 'none',
+                                                opacity: subtask.done ? 0.6 : 1
+                                            }}>
+                                                {subtask.text}
+                                            </div>
+                                            <button
+                                                className="subtask-delete"
+                                                onClick={() => handleRemoveSubtask(subtask.id)}
+                                            >
+                                                ×
+                                            </button>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+
+                            <div className="form-group">
+                                <label className="form-label">Tags</label>
+                                <div style={{ display: 'flex', gap: '8px', marginBottom: '12px' }}>
+                                    <input
+                                        type="text"
+                                        className="form-input"
+                                        value={newTag}
+                                        onChange={(e) => setNewTag(e.target.value)}
+                                        onKeyPress={(e) => e.key === 'Enter' && handleAddTag()}
+                                        placeholder="Add a tag..."
+                                        style={{ flex: 1, marginBottom: '0' }}
+                                    />
+                                    <button
+                                        className="btn-primary"
+                                        onClick={handleAddTag}
+                                        style={{ padding: '10px 16px' }}
+                                    >
+                                        Add
+                                    </button>
+                                </div>
+                                {(formData.tags || []).length > 0 && (
+                                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                                        {formData.tags.map(tag => (
+                                            <div key={tag} className="badge tag" style={{ pointerEvents: 'all' }}>
+                                                {tag}
+                                                <button
+                                                    style={{
+                                                        background: 'none',
+                                                        border: 'none',
+                                                        color: 'inherit',
+                                                        cursor: 'pointer',
+                                                        fontSize: '14px',
+                                                        marginLeft: '4px'
+                                                    }}
+                                                    onClick={() => handleRemoveTag(tag)}
+                                                >
+                                                    ×
+                                                </button>
+                                            </div>
+                                        ))}
+                                    </div>
+                                )}
+                            </div>
+                        </div>
+
+                        <div className="modal-footer">
+                            <button className="btn-secondary" onClick={onClose}>
+                                Cancel
+                            </button>
+                            {task && (
+                                <button
+                                    className="btn-delete"
+                                    onClick={() => {
+                                        if (confirm('Are you sure you want to delete this task?')) {
+                                            onDelete(task.id);
+                                        }
+                                    }}
+                                >
+                                    Delete
+                                </button>
+                            )}
+                            <button
+                                className="btn-primary"
+                                onClick={() => onSave(formData)}
+                            >
+                                {task ? 'Update Task' : 'Create Task'}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<TaskBoard />);
+    </script>
+</body>
+</html>

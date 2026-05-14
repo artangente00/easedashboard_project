@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "MN",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "mn-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 200,
+      "total_state_fee": 200,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing by mail for foreign business and nonprofit corporations."
+    },
+    {
+      "key": "mn-corporation-foreign-expedited-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 220,
+      "total_state_fee": 220,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Higher fee for in-person and online filings; includes expedited processing per Minnesota SOS fee schedule."
+    },
+    {
+      "key": "mn-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 185,
+      "total_state_fee": 185,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing by mail for foreign LLCs."
+    },
+    {
+      "key": "mn-llc-foreign-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 205,
+      "total_state_fee": 205,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "In-person and online filings include expedited processing at the higher fee."
+    },
+    {
+      "key": "mn-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard foreign LP filing by mail."
+    },
+    {
+      "key": "mn-lp-foreign-expedited-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 120,
+      "total_state_fee": 120,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Higher fee for in-person/online filings, which include expedited processing."
+    }
+  ]
+}

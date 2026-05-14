@@ -1,0 +1,58 @@
+{
+  "jurisdiction": "MO",
+  "filing_type": "STATE_REGISTRATION",
+  "scenarios": [
+    {
+      "key": "mo-llc-domestic-same_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 52,
+      "total_state_fee": 52,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing Same day(online)"
+    },
+    {
+      "key": "mo-llc-domestic-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 105,
+      "total_state_fee": 105,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 5 days (paper)"
+    },
+    {
+      "key": "mo-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 105,
+      "total_state_fee": 105,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 5 days (paper)"
+    },
+    {
+      "key": "mo-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 108,
+      "total_state_fee": 108,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 7 days (online)"
+    }
+  ]
+}

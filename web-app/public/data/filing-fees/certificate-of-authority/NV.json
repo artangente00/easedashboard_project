@@ -1,0 +1,52 @@
+{
+  "jurisdiction": "NV",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "nv-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 75,
+      "additional_fees": [
+        {
+          "description": "initial_list_fee",
+          "amount": 150
+        },
+        {
+          "description": "state_business_license_fee",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 425,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Combined fee for foreign LLC registration (state law requirement)."
+    },
+    {
+      "key": "nv-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 75,
+      "additional_fees": [
+        {
+          "description": "initial_list_fee",
+          "amount": 150
+        },
+        {
+          "description": "state_business_license_fee",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 425,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Base fee + list + license fee as standard minimum for foreign corp qualification."
+    }
+  ]
+}

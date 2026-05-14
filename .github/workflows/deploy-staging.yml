@@ -1,0 +1,246 @@
+name: Build & Deploy to ECS (staging)
+
+# Sibling of deploy.yml that fires on `staging` branch pushes and targets
+# the staging ECS services + RDS. Kept as a separate workflow (rather than
+# conditional logic inside deploy.yml) so prod and staging can evolve
+# independently and one can't accidentally deploy across environments.
+
+on:
+  push:
+    branches: [staging]
+
+env:
+  AWS_REGION: us-east-1
+  ECR_REGISTRY: 038329057502.dkr.ecr.us-east-1.amazonaws.com
+  ECS_CLUSTER: ease-dashboard
+  STAGING_URL: https://staging.easecompliance.ai
+  STAGING_DB_SECRET: ease-dashboard/staging-db-password
+  STAGING_DB_HOST: ease-dashboard-staging-db.co98uum24e3s.us-east-1.rds.amazonaws.com
+  STAGING_DB_NAME: ease_dashboard_staging
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  syntax-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Python syntax check
+        run: |
+          cd backend
+          python3 - << 'PYEOF'
+          import ast, glob, sys
+          bad = []
+          files = list(glob.glob('app/**/*.py', recursive=True))
+          for f in files:
+              try:
+                  ast.parse(open(f).read())
+              except SyntaxError as e:
+                  bad.append(str(f) + ': ' + str(e))
+          if bad:
+              for b in bad:
+                  print(b)
+              sys.exit(1)
+          print('All ' + str(len(files)) + ' Python files OK')
+          PYEOF
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: TypeScript check
+        run: cd web-app && npm ci --prefer-offline && npx tsc --noEmit || true
+
+  build-deploy-staging:
+    needs: syntax-check
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+
+      - name: Login to ECR
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Build and push API (staging tags)
+        uses: docker/build-push-action@v5
+        with:
+          context: backend
+          platforms: linux/arm64
+          push: true
+          tags: |
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-api:staging-${{ github.sha }}
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-api:staging-latest
+          cache-from: type=registry,ref=${{ env.ECR_REGISTRY }}/ease-dashboard-api:staging-latest
+          cache-to: type=inline
+
+      - name: Build and push Frontend (staging tags)
+        uses: docker/build-push-action@v5
+        with:
+          context: web-app
+          platforms: linux/arm64
+          push: true
+          # Bake staging NEXT_PUBLIC_* values into the bundle. Next.js inlines
+          # these at build time in both client + server code — runtime env
+          # override doesn't work, which is why we pass them as build-args.
+          build-args: |
+            NEXT_PUBLIC_API_BASE=https://staging.easecompliance.ai/api/v1
+            NEXT_PUBLIC_API_URL=https://staging.easecompliance.ai/api/v1
+            NEXT_PUBLIC_COGNITO_USER_POOL_ID=us-east-1_or6HqBkEg
+            NEXT_PUBLIC_COGNITO_CLIENT_ID=1opd40cvnfrsrgmlt5d5th23bn
+            NEXT_PUBLIC_COGNITO_DOMAIN=https://ease-dashboard-staging.auth.us-east-1.amazoncognito.com
+            NEXT_PUBLIC_SENTRY_ENV=staging
+            NEXT_PUBLIC_GIT_SHA=${{ github.sha }}
+          tags: |
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-frontend:staging-${{ github.sha }}
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-frontend:staging-latest
+          cache-from: type=registry,ref=${{ env.ECR_REGISTRY }}/ease-dashboard-frontend:staging-latest
+          cache-to: type=inline
+
+      - name: Build and push Worker (staging tags)
+        uses: docker/build-push-action@v5
+        with:
+          context: backend
+          file: backend/Dockerfile.worker
+          platforms: linux/arm64
+          push: true
+          tags: |
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-worker:staging-${{ github.sha }}
+            ${{ env.ECR_REGISTRY }}/ease-dashboard-worker:staging-latest
+          cache-from: type=registry,ref=${{ env.ECR_REGISTRY }}/ease-dashboard-worker:staging-latest
+          cache-to: type=inline
+
+      - name: Run Alembic migration against staging DB
+        run: |
+          python3 - << 'PYEOF'
+          import boto3, json, os, time, sys
+          secrets = boto3.client('secretsmanager', region_name='us-east-1')
+          pw = json.loads(secrets.get_secret_value(SecretId=os.environ['STAGING_DB_SECRET'])['SecretString'])['password']
+          staging_db_url = f"postgresql+asyncpg://easeadmin:{pw}@{os.environ['STAGING_DB_HOST']}:5432/{os.environ['STAGING_DB_NAME']}"
+          ecs = boto3.client('ecs', region_name='us-east-1')
+          logs_client = boto3.client('logs', region_name='us-east-1')
+          resp = ecs.run_task(
+              cluster='ease-dashboard',
+              taskDefinition='ease-dashboard-staging-api',
+              launchType='FARGATE',
+              networkConfiguration={'awsvpcConfiguration': {
+                  'subnets': ['subnet-007fec31b0604c4c1', 'subnet-0cb9db2eaea4378f0'],
+                  'securityGroups': ['sg-00424b6658d40047b'],
+                  'assignPublicIp': 'DISABLED'
+              }},
+              overrides={'containerOverrides': [{
+                  'name': 'api',
+                  'command': ['sh', '-c', 'cd /app && python fix_alembic_heads.py && alembic upgrade head 2>&1'],
+                  'environment': [
+                      {'name': 'DATABASE_URL', 'value': staging_db_url},
+                      {'name': 'APP_ENV', 'value': 'staging'},
+                  ],
+              }]}
+          )
+          task_arn = resp['tasks'][0]['taskArn']
+          task_id = task_arn.split('/')[-1]
+          print('Migration task: ' + task_id)
+          for _ in range(36):
+              time.sleep(10)
+              t = ecs.describe_tasks(cluster='ease-dashboard', tasks=[task_arn])['tasks'][0]
+              if t['lastStatus'] == 'STOPPED':
+                  code = next((c.get('exitCode', 1) for c in t['containers'] if c['name'] == 'api'), 1)
+                  print('Migration exit=' + str(code))
+                  try:
+                      time.sleep(5)
+                      events = logs_client.get_log_events(
+                          logGroupName='/ecs/ease-dashboard-api',
+                          logStreamName='api/api/' + task_id,
+                          startFromHead=True, limit=150
+                      )
+                      print('=== Migration Logs ===')
+                      for ev in events.get('events', []):
+                          print(ev['message'].rstrip())
+                      print('=== End Migration Logs ===')
+                  except Exception as e:
+                      print('Could not fetch migration logs: ' + str(e))
+                  sys.exit(code)
+          print('Migration timed out after 360s')
+          sys.exit(1)
+          PYEOF
+
+      - name: Deploy staging API and Frontend services
+        run: |
+          python3 - << 'PYEOF'
+          import boto3
+          ecs = boto3.client('ecs', region_name='us-east-1')
+          # Re-register existing staging task defs (preserves env/secrets/role/image-tag)
+          # then force-new-deployment so services pull the freshly-tagged images.
+          for family in ['ease-dashboard-staging-api', 'ease-dashboard-staging-frontend', 'ease-dashboard-staging-worker']:
+              td = ecs.describe_task_definition(taskDefinition=family)['taskDefinition']
+              kwargs = {
+                  'family': family,
+                  'containerDefinitions': td['containerDefinitions'],
+                  'executionRoleArn': td['executionRoleArn'],
+                  'networkMode': td['networkMode'],
+                  'requiresCompatibilities': td['requiresCompatibilities'],
+                  'cpu': td['cpu'],
+                  'memory': td['memory'],
+              }
+              if td.get('taskRoleArn'):
+                  kwargs['taskRoleArn'] = td['taskRoleArn']
+              if td.get('runtimePlatform'):
+                  kwargs['runtimePlatform'] = td['runtimePlatform']
+              if td.get('volumes'):
+                  kwargs['volumes'] = td['volumes']
+              new = ecs.register_task_definition(**kwargs)
+              rev = new['taskDefinition']['revision']
+              ecs.update_service(
+                  cluster='ease-dashboard',
+                  service=family,
+                  taskDefinition=family + ':' + str(rev),
+                  forceNewDeployment=True
+              )
+              print(family + ':' + str(rev) + ' deploying')
+          PYEOF
+
+      - name: Wait for staging API service to stabilize
+        run: |
+          python3 - << 'PYEOF'
+          import boto3, time, sys
+          ecs = boto3.client('ecs', region_name='us-east-1')
+          deadline = time.time() + 600
+          while time.time() < deadline:
+              svc = ecs.describe_services(cluster='ease-dashboard', services=['ease-dashboard-staging-api'])['services'][0]
+              primary = [d for d in svc['deployments'] if d['status'] == 'PRIMARY'][0]
+              if primary.get('rolloutState') == 'COMPLETED' and primary['runningCount'] >= 1:
+                  print('staging API stable at ' + primary['taskDefinition'].split('/')[-1])
+                  sys.exit(0)
+              if primary.get('rolloutState') == 'FAILED':
+                  print('staging API rollout FAILED')
+                  sys.exit(1)
+              print('  waiting: state=' + primary.get('rolloutState', '?') + ' running=' + str(primary['runningCount']))
+              time.sleep(15)
+          print('staging API did not stabilize within 600s')
+          sys.exit(1)
+          PYEOF
+
+      - name: Preflight — staging /healthz/deep
+        run: |
+          for attempt in 1 2 3 4 5; do
+            body=$(curl -s "${STAGING_URL}/api/v1/healthz/deep")
+            code=$(curl -s -o /dev/null -w "%{http_code}" "${STAGING_URL}/api/v1/healthz/deep")
+            echo "attempt $attempt: HTTP $code"
+            echo "$body" | python3 -m json.tool 2>/dev/null || echo "$body"
+            if [ "$code" = "200" ]; then
+              echo "✓ staging preflight passed"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "✗ staging preflight failed after 5 attempts"
+          exit 1

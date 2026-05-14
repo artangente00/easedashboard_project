@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "NM",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "nm-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 0,
+      "total_state_fee": 0,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee is calculated based on number of authorized shares — $1.00 per 1,000 shares, minimum $200, maximum $1,000. :contentReference[oaicite:4]{index=4}"
+    },
+    {
+      "key": "nm-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Flat fee for foreign LLC registration per the official foreign-LLC application instructions. :contentReference[oaicite:6]{index=6}"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "jurisdiction": "VA",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "va-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "additional_fees": [
+        {
+          "description": "entrance_fee_stock_corporation",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Example scenario for a small foreign stock corporation (≤25,000 authorized shares). Total state fee = $25 filing fee + entrance fee based on authorized shares."
+    },
+    {
+      "key": "va-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "additional_fees": [
+        {
+          "description": "entrance_fee_stock_corporation",
+          "amount": 2000
+        }
+      ],
+      "total_state_fee": 2025,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Illustrative high-share scenario. In practice, corporate entrance fees scale with authorized shares according to SCC’s detailed schedule; implement the full schedule directly from SCC resources."
+    },
+    {
+      "key": "va-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "additional_fees": [
+        {
+          "description": "entrance_fee_nonstock_corporation",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 75,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign nonstock corporations pay fixed $25 filing fee plus $50 entrance fee, regardless of share concept."
+    },
+    {
+      "key": "va-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 25,
+      "additional_fees": [
+        {
+          "description": "entrance_fee_variable",
+          "amount": 0
+        }
+      ],
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Represents the base filing component only; implement share-based entrance fee logic separately per SCC guidance. Paper filings are processed without online expedite."
+    },
+    {
+      "key": "va-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Flat $100 state fee to register a foreign LLC in Virginia, regardless of method (online, mail, or in person), per SCC guidance and multiple practice summaries. :contentReference[oaicite:15]{index=15}"
+    },
+    {
+      "key": "va-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper submissions accepted at same base fee; paper filings do not qualify for online expedited services. :contentReference[oaicite:16]{index=16}"
+    },
+    {
+      "key": "va-lp-foreign-standard-online",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LPs, LLPs, and business trusts typically pay a $100 registration fee similar to foreign LLCs, using entity-specific SCC forms listed under Foreign Entities Forms and Fees. Exact form numbers vary by entity type. :contentReference[oaicite:18]{index=18}"
+    },
+    {
+      "key": "va-lp-foreign-standard-paper",
+      "entity_type": "LP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper filings accepted with same base fee; paper filings are not eligible for online expedited services."
+    }
+  ]
+}

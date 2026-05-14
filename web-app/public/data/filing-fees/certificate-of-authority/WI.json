@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "WI",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "wi-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Base fee per Wisconsin DFI foreign qualification fee schedule for foreign corporations. Online filing not currently supported for foreign qualification. :contentReference[oaicite:13]{index=13}"
+    },
+    {
+      "key": "wi-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Wisconsin DFI charges a flat $100 fee for foreign LLCs and other foreign entity types’ initial registration (foreign qualification). :contentReference[oaicite:15]{index=15}"
+    }
+  ]
+}

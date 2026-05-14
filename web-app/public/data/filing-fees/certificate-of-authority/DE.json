@@ -1,0 +1,184 @@
+{
+  "jurisdiction": "DE",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "de-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 245,
+      "total_state_fee": 245,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "State filing fee for foreign corporation qualification; certified copy fee is separate."
+    },
+    {
+      "key": "de-corporation-foreign-two_hour-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 245,
+      "additional_fees": [
+        {
+          "description": "expedite_24_hour",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 295,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "24-hour expedite service in addition to the standard filing fee."
+    },
+    {
+      "key": "de-corporation-foreign-same_day-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 245,
+      "additional_fees": [
+        {
+          "description": "expedite_same_day",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 345,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same-day expedite service in addition to the standard filing fee."
+    },
+    {
+      "key": "de-corporation-foreign-two_hour-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 245,
+      "additional_fees": [
+        {
+          "description": "expedite_2_hour",
+          "amount": 500
+        }
+      ],
+      "total_state_fee": 745,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Priority 2 expedited service; typically requested in addition to or in place of same-day/24-hour options."
+    },
+    {
+      "key": "de-corporation-foreign-expedited-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 245,
+      "additional_fees": [
+        {
+          "description": "expedite_1_hour",
+          "amount": 1000
+        }
+      ],
+      "total_state_fee": 1245,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fastest service level; subject to availability and standards set by the Division of Corporations."
+    },
+    {
+      "key": "de-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 200,
+      "total_state_fee": 200,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "State filing fee for foreign LLC registration."
+    },
+    {
+      "key": "de-llc-foreign-two_hour-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 200,
+      "additional_fees": [
+        {
+          "description": "expedite_24_hour",
+          "amount": 50
+        }
+      ],
+      "total_state_fee": 250,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "24-hour expedite service in addition to the standard filing fee."
+    },
+    {
+      "key": "de-llc-foreign-same_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 200,
+      "additional_fees": [
+        {
+          "description": "expedite_same_day",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same-day expedite service in addition to the standard filing fee."
+    },
+    {
+      "key": "de-llc-foreign-two_hour-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 200,
+      "additional_fees": [
+        {
+          "description": "expedite_2_hour",
+          "amount": 500
+        }
+      ],
+      "total_state_fee": 700,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Priority 2 expedited service; applies per document/request."
+    },
+    {
+      "key": "de-llc-foreign-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 200,
+      "additional_fees": [
+        {
+          "description": "expedite_1_hour",
+          "amount": 1000
+        }
+      ],
+      "total_state_fee": 1200,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fastest service level offered for filings; subject to availability."
+    }
+  ]
+}

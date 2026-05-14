@@ -1,0 +1,421 @@
+{
+  "jurisdiction": "OH",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "oh-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Filed online through Ohio Business Central with standard processing."
+    },
+    {
+      "key": "oh-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Regular service by mail; typical processing time approximately 3–7 business days."
+    },
+    {
+      "key": "oh-corporation-foreign-expedited-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_1",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 199,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign for-profit corporation application for license with 2-day expedited processing by mail."
+    },
+    {
+      "key": "oh-corporation-foreign-expedited-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_2",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 299,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign for-profit corporation application for license with 1-day expedited processing (mail or walk-in)."
+    },
+    {
+      "key": "oh-corporation-foreign-expedited-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_3",
+          "amount": 300
+        }
+      ],
+      "total_state_fee": 399,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign for-profit corporation application for license with 4-hour same-day expedited processing; in-person filing required."
+    },
+    {
+      "key": "oh-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Filed online through Ohio Business Central with standard processing."
+    },
+    {
+      "key": "oh-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Regular service by mail; typical processing time approximately 3–7 business days."
+    },
+    {
+      "key": "oh-nonprofit-foreign-expedited-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_1",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 199,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign nonprofit corporation application for license with 2-day expedited processing by mail."
+    },
+    {
+      "key": "oh-nonprofit-foreign-expedited-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_2",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 299,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign nonprofit corporation application for license with 1-day expedited processing (mail or walk-in)."
+    },
+    {
+      "key": "oh-nonprofit-foreign-expedited-in_person",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_3",
+          "amount": 300
+        }
+      ],
+      "total_state_fee": 399,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign nonprofit corporation application for license with 4-hour same-day expedited processing; in-person filing required."
+    },
+    {
+      "key": "oh-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Filed online through Ohio Business Central with standard processing."
+    },
+    {
+      "key": "oh-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Regular service by mail; typical processing time approximately 3–7 business days."
+    },
+    {
+      "key": "oh-llc-foreign-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_1",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 199,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC registration with 2-day expedited processing by mail."
+    },
+    {
+      "key": "oh-llc-foreign-expedited-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_2",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 299,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC registration with 1-day expedited processing (mail or walk-in)."
+    },
+    {
+      "key": "oh-llc-foreign-expedited-in_person",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_3",
+          "amount": 300
+        }
+      ],
+      "total_state_fee": 399,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Foreign LLC registration with 4-hour same-day expedited processing; in-person filing required."
+    },
+    {
+      "key": "oh-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Filed online through Ohio Business Central with standard processing."
+    },
+    {
+      "key": "oh-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Regular service by mail; typical processing time approximately 3–7 business days."
+    },
+    {
+      "key": "oh-corporation-foreign-expedited-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_1",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 199,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Certificate of Foreign Limited Partnership with 2-day expedited processing by mail."
+    },
+    {
+      "key": "oh-corporation-foreign-expedited-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_2",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 299,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Certificate of Foreign Limited Partnership with 1-day expedited processing (mail or walk-in)."
+    },
+    {
+      "key": "oh-corporation-foreign-expedited-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_3",
+          "amount": 300
+        }
+      ],
+      "total_state_fee": 399,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Certificate of Foreign Limited Partnership with 4-hour same-day expedited processing; in-person filing required."
+    },
+    {
+      "key": "oh-llp-foreign-standard-online",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Filed online through Ohio Business Central with standard processing."
+    },
+    {
+      "key": "oh-llp-foreign-standard-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "total_state_fee": 99,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Regular service by mail; typical processing time approximately 3–7 business days."
+    },
+    {
+      "key": "oh-llp-foreign-expedited-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_1",
+          "amount": 100
+        }
+      ],
+      "total_state_fee": 199,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Statement of Foreign Qualification (LLP) with 2-day expedited processing by mail."
+    },
+    {
+      "key": "oh-llp-foreign-expedited-paper",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "PAPER",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_2",
+          "amount": 200
+        }
+      ],
+      "total_state_fee": 299,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Statement of Foreign Qualification (LLP) with 1-day expedited processing (mail or walk-in)."
+    },
+    {
+      "key": "oh-llp-foreign-expedited-in_person",
+      "entity_type": "LLP",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 99,
+      "additional_fees": [
+        {
+          "description": "expedite_service_3",
+          "amount": 300
+        }
+      ],
+      "total_state_fee": 399,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Statement of Foreign Qualification (LLP) with 4-hour same-day expedited processing; in-person filing required."
+    }
+  ]
+}

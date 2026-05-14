@@ -1,0 +1,333 @@
+{
+  "jurisdiction": "CA",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ca-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 100,
+      "additional_fees": [
+        {
+          "description": "copy_per_page",
+          "amount": 1
+        },
+        {
+          "description": "copy_additional_page",
+          "amount": 0.5
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 106.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard mail filing fee for foreign stock corporations; no special handling fee when mailed."
+    },
+    {
+      "key": "ca-corporation-foreign-standard-in_person",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 100,
+      "additional_fees": [
+        {
+          "description": "special_handling_counter",
+          "amount": 15
+        },
+        {
+          "description": "copy_per_page",
+          "amount": 1
+        },
+        {
+          "description": "copy_additional_page",
+          "amount": 0.5
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 121.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Counter drop-off receives priority over mail; special handling fee required for in-person filings."
+    },
+    {
+      "key": "ca-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "total_state_fee": 100,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard online filing through bizfileOnline; no additional expedite fee when standard processing is selected."
+    },
+    {
+      "key": "ca-corporation-foreign-two_hour-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "additional_fees": [
+        {
+          "description": "expedite_24_hour",
+          "amount": 350
+        }
+      ],
+      "total_state_fee": 450,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "24-hour expedite available only for eligible online submissions via bizfileOnline."
+    },
+    {
+      "key": "ca-corporation-foreign-same_day-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 100,
+      "additional_fees": [
+        {
+          "description": "expedite_same_day",
+          "amount": 750
+        }
+      ],
+      "total_state_fee": 850,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same-day expedite available only for eligible online submissions via bizfileOnline."
+    },
+    {
+      "key": "ca-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 30,
+      "additional_fees": [
+        {
+          "description": "copy_per_page",
+          "amount": 1
+        },
+        {
+          "description": "copy_additional_page",
+          "amount": 0.5
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 36.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard mail filing fee for foreign nonprofit corporations."
+    },
+    {
+      "key": "ca-nonprofit-foreign-standard-in_person",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 30,
+      "additional_fees": [
+        {
+          "description": "special_handling_counter",
+          "amount": 15
+        },
+        {
+          "description": "copy_per_page",
+          "amount": 1
+        },
+        {
+          "description": "copy_additional_page",
+          "amount": 0.5
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 51.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Counter drop-off filings require the special handling fee."
+    },
+    {
+      "key": "ca-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 30,
+      "total_state_fee": 30,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard online filing through bizfileOnline."
+    },
+    {
+      "key": "ca-nonprofit-foreign-two_hour-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 30,
+      "additional_fees": [
+        {
+          "description": "expedite_24_hour",
+          "amount": 350
+        }
+      ],
+      "total_state_fee": 380,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "24-hour expedite available via bizfileOnline."
+    },
+    {
+      "key": "ca-nonprofit-foreign-same_day-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 30,
+      "additional_fees": [
+        {
+          "description": "expedite_same_day",
+          "amount": 750
+        }
+      ],
+      "total_state_fee": 780,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same-day expedite available via bizfileOnline."
+    },
+    {
+      "key": "ca-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "copy_per_page",
+          "amount": 1
+        },
+        {
+          "description": "copy_additional_page",
+          "amount": 0.5
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 76.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard mail filing fee for foreign LLC registration."
+    },
+    {
+      "key": "ca-llc-foreign-standard-in_person",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "IN_PERSON",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "special_handling_counter",
+          "amount": 15
+        },
+        {
+          "description": "copy_per_page",
+          "amount": 1
+        },
+        {
+          "description": "copy_additional_page",
+          "amount": 0.5
+        },
+        {
+          "description": "certified_copy_addon",
+          "amount": 5
+        }
+      ],
+      "total_state_fee": 91.5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Counter drop-off receives priority over mail; special handling fee required."
+    },
+    {
+      "key": "ca-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 70,
+      "total_state_fee": 70,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard online filing through bizfileOnline."
+    },
+    {
+      "key": "ca-llc-foreign-two_hour-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "TWO_HOUR",
+      "delivery_method": "ONLINE",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "expedite_24_hour",
+          "amount": 350
+        }
+      ],
+      "total_state_fee": 420,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "24-hour expedite available via bizfileOnline."
+    },
+    {
+      "key": "ca-llc-foreign-same_day-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "SAME_DAY",
+      "delivery_method": "ONLINE",
+      "base_fee": 70,
+      "additional_fees": [
+        {
+          "description": "expedite_same_day",
+          "amount": 750
+        }
+      ],
+      "total_state_fee": 820,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Same-day expedite available via bizfileOnline."
+    }
+  ]
+}

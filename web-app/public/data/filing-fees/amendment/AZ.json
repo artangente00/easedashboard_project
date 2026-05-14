@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "AZ",
+  "filing_type": "AMENDMENT",
+  "scenarios": [
+    {
+      "key": "az-llc-domestic-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee based on ACC LLC fee schedule for Articles of Amendment (regular processing)."
+    },
+    {
+      "key": "az-llc-domestic-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 60,
+      "total_state_fee": 60,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total expedited fee based on ACC LLC fee schedule (Articles of Amendment – expedited). ACC also offers higher-tier accelerated services (e.g., same-day/next-day) for additional surcharges; those amounts are not enumerated here and should be confirmed against the current ACC fee schedule."
+    },
+    {
+      "key": "az-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Fee based on ACC LLC fee schedule for Articles of Amendment to Foreign Registration Statement (regular processing)."
+    },
+    {
+      "key": "az-llc-foreign-expedited-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 60,
+      "total_state_fee": 60,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total expedited fee based on ACC LLC fee schedule (Articles of Amendment to Foreign Registration Statement – expedited). ACC also offers higher-tier accelerated services (e.g., same-day/next-day) for additional surcharges; those amounts are not enumerated here and should be confirmed against the current ACC fee schedule."
+    },
+    {
+      "key": "az-corporation-domestic-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Filing fee from Form C014 and ACC corporations fee schedule for Articles of Amendment (regular processing)."
+    },
+    {
+      "key": "az-corporation-domestic-expedited-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 60,
+      "total_state_fee": 60,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total expedited fee based on ACC fee schedule for corporations (Articles of Amendment or other documents – expedited). ACC guidance indicates additional accelerated tiers (Next Day, Same Day, Two-Hour) with separate surcharges; those are not numerically enumerated here and should be confirmed directly against the current ACC corporations fee schedule."
+    },
+    {
+      "key": "az-nonprofit-domestic-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Filing fee from Form C015 instructions and ACC corporations fee schedule for Articles of Amendment (regular processing)."
+    },
+    {
+      "key": "az-nonprofit-domestic-expedited-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "EXPEDITED",
+      "delivery_method": "ONLINE",
+      "base_fee": 60,
+      "total_state_fee": 60,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Total expedited fee based on ACC corporations fee schedule (Articles of Amendment or other documents – expedited). ACC also offers additional accelerated tiers (Next Day, Same Day, Two-Hour) at higher surcharges; those specific surcharges are not numerically enumerated here and should be confirmed directly against the current ACC corporations fee schedule."
+    }
+  ]
+}

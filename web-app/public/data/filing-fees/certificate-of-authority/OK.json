@@ -1,0 +1,45 @@
+{
+  "jurisdiction": "OK",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ok-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 300,
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Corporations must attach a Certificate of Good Standing dated ≤60 days."
+    },
+    {
+      "key": "ok-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 300,
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "LLCs must include a recent Certificate of Good Standing."
+    },
+    {
+      "key": "ok-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Nonprofits are charged a reduced fee."
+    }
+  ]
+}

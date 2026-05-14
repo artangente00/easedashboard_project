@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "AR",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "ar-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 270,
+      "total_state_fee": 270,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing via Arkansas Secretary of State portal (form F-01); lower fee for electronic filing."
+    },
+    {
+      "key": "ar-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 300,
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper/PDF submission delivered by mail or in person; higher fee for paper processing."
+    },
+    {
+      "key": "ar-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 270,
+      "total_state_fee": 270,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Online filing via Arkansas SOS portal; same online fee as foreign corporations for the registration application."
+    },
+    {
+      "key": "ar-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 300,
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper/PDF filing delivered by mail or in person; fee is higher than the online filing fee."
+    },
+    {
+      "key": "ar-business-trust-foreign-standard-paper",
+      "entity_type": "Business Trust",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 300,
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "No online filing option listed; only paper/PDF with a $300 fee."
+    },
+    {
+      "key": "ar-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 300,
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Only paper/PDF filing is available; online option is not provided on the forms/fees page."
+    }
+  ]
+}

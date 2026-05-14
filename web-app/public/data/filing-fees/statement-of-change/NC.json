@@ -1,0 +1,45 @@
+{
+  "jurisdiction": "NC",
+  "filing_type": "STATEMENT_OF_CHANGE",
+  "scenarios": [
+    {
+      "key": "nc-corporation-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "North Carolina charges one of the lowest RA/RO fees in the U.S. ($5)."
+    },
+    {
+      "key": "nc-llc-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "North Carolina charges one of the lowest RA/RO fees in the U.S. ($5)."
+    },
+    {
+      "key": "nc-nonprofit-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": null,
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 5,
+      "total_state_fee": 5,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "North Carolina charges one of the lowest RA/RO fees in the U.S. ($5)."
+    }
+  ]
+}

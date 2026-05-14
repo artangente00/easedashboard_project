@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "AR",
+  "filing_type": "STATE_REGISTRATION",
+  "scenarios": [
+    {
+      "key": "ar-llc-domestic-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 45,
+      "total_state_fee": 45,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 7 days (online)"
+    },
+    {
+      "key": "ar-llc-domestic-next_day-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 2 days(paper)"
+    },
+    {
+      "key": "ar-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 270,
+      "total_state_fee": 270,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard filing 7 days (Online only)"
+    },
+    {
+      "key": "ar-llc-foreign-next_day-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 300,
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Standard 2 days (Paper Only)"
+    },
+    {
+      "key": "ar-corporation-domestic-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 45,
+      "total_state_fee": 45,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "$45 Standard 7 days (online)"
+    },
+    {
+      "key": "ar-corporation-domestic-next_day-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "DOMESTIC",
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 50,
+      "total_state_fee": 50,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "$50 Standard 2 days (paper)"
+    },
+    {
+      "key": "ar-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 270,
+      "total_state_fee": 270,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "$270 Standard 7 days (online)"
+    },
+    {
+      "key": "ar-corporation-foreign-next_day-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "NEXT_DAY",
+      "delivery_method": "PAPER",
+      "base_fee": 300,
+      "total_state_fee": 300,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "$300 Standard 2 days  (paper)"
+    }
+  ]
+}

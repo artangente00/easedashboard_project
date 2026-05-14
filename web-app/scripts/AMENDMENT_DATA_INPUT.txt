@@ -1,0 +1,16 @@
+PASTE YOUR AMENDMENT FILING JSON DATA HERE
+===========================================
+
+You can paste:
+- Multiple JSON array chunks: [ {...} ] [ {...} ]
+- A single complete JSON array: [ {...}, {...}, ... ]
+- Text containing JSON arrays
+
+Then run:
+  node scripts/extract-amendment-data.js scripts/AMENDMENT_DATA_INPUT.txt
+
+Or save your data to any text file and run:
+  node scripts/extract-amendment-data.js <your-file.txt>
+
+
+

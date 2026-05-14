@@ -1,0 +1,134 @@
+{
+  "jurisdiction": "TX",
+  "filing_type": "CERTIFICATE_OF_AUTHORITY",
+  "scenarios": [
+    {
+      "key": "tx-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 750,
+      "additional_fees": [
+        {
+          "description": "convenience_fee_credit_card",
+          "amount": 0
+        }
+      ],
+      "total_state_fee": 750,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "State statutory filing fee per BOC § 9.001; applies regardless of profit or professional corporation status."
+    },
+    {
+      "key": "tx-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 750,
+      "total_state_fee": 750,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper or fax or in-person submission (duplicate copy required) accepted at same base fee. No published expedite surcharge for corporations."
+    },
+    {
+      "key": "tx-llc-foreign-standard-online",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 750,
+      "additional_fees": [
+        {
+          "description": "convenience_fee_credit_card",
+          "amount": 0
+        }
+      ],
+      "total_state_fee": 750,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "State statutory foreign LLC registration fee under BOC § 9.001. Applies to standard and series LLCs alike. :contentReference[oaicite:2]{index=2}"
+    },
+    {
+      "key": "tx-llc-foreign-standard-paper",
+      "entity_type": "LLC",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 750,
+      "total_state_fee": 750,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Paper/fax/in-person submission accepted; duplicate required, same fee, no separate expedite tier for LLC registration per SOS instructions. :contentReference[oaicite:3]{index=3}"
+    },
+    {
+      "key": "tx-nonprofit-foreign-standard-online",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 25,
+      "additional_fees": [
+        {
+          "description": "convenience_fee_credit_card",
+          "amount": 0
+        }
+      ],
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Reduced filing fee for nonprofit corporations under TX BOC; applies regardless of filing method. :contentReference[oaicite:5]{index=5}"
+    },
+    {
+      "key": "tx-nonprofit-foreign-standard-paper",
+      "entity_type": "Nonprofit",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 25,
+      "total_state_fee": 25,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Mail/fax/in-person submissions accepted with same base fee."
+    },
+    {
+      "key": "tx-corporation-foreign-standard-online",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "ONLINE",
+      "base_fee": 750,
+      "additional_fees": [
+        {
+          "description": "convenience_fee_credit_card",
+          "amount": 0
+        }
+      ],
+      "total_state_fee": 750,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Base statutory fee for foreign LPs, LLPs, trusts, etc., under BOC § 9.001. :contentReference[oaicite:7]{index=7}"
+    },
+    {
+      "key": "tx-corporation-foreign-standard-paper",
+      "entity_type": "Corporation",
+      "domestic_or_foreign": "FOREIGN",
+      "expedite_level": "STANDARD",
+      "delivery_method": "PAPER",
+      "base_fee": 750,
+      "total_state_fee": 750,
+      "quote_required": false,
+      "county_level": false,
+      "publication_required": false,
+      "notes": "Accepted by mail/fax/in-person; same fee."
+    }
+  ]
+}

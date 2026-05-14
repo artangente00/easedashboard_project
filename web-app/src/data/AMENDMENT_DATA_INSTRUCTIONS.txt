@@ -1,0 +1,19 @@
+# Amendment Filing Data
+
+The complete Amendment Filing JSON data from your query needs to be added to this directory.
+
+To complete the setup:
+1. Copy all JSON array chunks from your query
+2. Combine them into one JSON array (remove duplicate brackets)
+3. Save as: src/data/amendment_filings.json
+4. Run: node scripts/convert-amendment-filing.js
+
+The data structure should be:
+[
+  {
+    "jurisdiction": "State Name",
+    "filing_type": "Amendment-Based RA/RO Change",
+    "scenarios": [...]
+  },
+  ...
+]
